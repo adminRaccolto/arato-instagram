@@ -1,5 +1,5 @@
 # Roteiro: "Ampliando sua visão" (teste com vídeo gerado por IA)
-Status: **teste** (alternativa B: cenas geradas por IA de vídeo; trilha livre de direitos). Aprovação do Gino antes de publicar.
+Status: **PAUSADO (30/11/2026)** por decisão do Gino. Protótipo em `videos/visao-ampliada-prototipo.mp4`; aprendizados: pedir "single continuous pull-back reveal shot, no cuts", fases com tempo, soja madura marrom (não trigo), trator sai de cena aos 3 s.
 Formato: Reel 9:16, ~24 s. Fechamento: *"Viva tudo que a agricultura tem…"* → logo + **"Arato. Ampliando sua visão."** + CTA.
 
 ## Cenas e prompts
