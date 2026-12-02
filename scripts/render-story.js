@@ -1,6 +1,7 @@
 // Story de notícia (1080x1920) no padrão da marca. Voz: Arato (notícia que replica/desdobra fato), com fonte e data.
 // Uso: node scripts/render-story.js stories/AAAA-MM-DD-slug.json  → gera o .jpg ao lado do .json
-// JSON: { foto, pos, fonte, data, titulo (*mostarda*), pontos: [..], clareza }
+// JSON: { foto, pos, fonte, data, titulo (*mostarda*), pontos: [..], clareza, hashtags?: [..] }
+// Stories via API não têm legenda: hashtags vão escritas na imagem.
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -29,6 +30,7 @@ li:before{content:'';position:absolute;left:0;top:15px;width:14px;height:14px;bo
 .clareza{margin-top:44px;border-left:8px solid ${M};background:rgba(201,146,27,.14);border-radius:0 18px 18px 0;padding:26px 30px;font-size:36px;line-height:1.3;font-weight:700}
 .assina{margin-top:34px;font-size:30px;font-weight:700;color:#C7D6E6}
 .assina b{color:#fff}
+.tags{margin-top:14px;font-size:28px;font-weight:600;color:#C9921B}
 </style></head><body>
 <div class="foto"></div><div class="sombra"></div>
 <img class="logo" src="${LOGO}"><div class="tag">Notícia</div>
@@ -38,6 +40,7 @@ li:before{content:'';position:absolute;left:0;top:15px;width:14px;height:14px;bo
   <ul>${s.pontos.map(p => `<li>${md(p)}</li>`).join('')}</ul>
   <div class="clareza">${md(s.clareza)}</div>
   <div class="assina"><b>Arato.</b> Clareza para decidir.</div>
+  ${s.hashtags ? `<div class="tags">${s.hashtags.join(' ')}</div>` : ''}
 </div>
 </body></html>`;
   const b = await chromium.launch();
