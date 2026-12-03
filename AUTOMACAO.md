@@ -12,6 +12,14 @@
 Cada disparo abre uma sessão nova no ambiente `arato-instagram`. ⚠️ O conector **Windsor.ai** precisa estar adicionado em cada tarefa
 (pelo claude.ai, tela de tarefas agendadas); sem ele a sessão não publica nem lê comentários. Se faltar, produzir a peça e avisar o Gino.
 
+## Canais de publicação (03/12/2026)
+| Conteúdo | Ferramenta | Contas |
+|---|---|---|
+| Stories e posts de imagem/carrossel no Instagram | Windsor.ai (`instagram`, conta 17841415277073796) | @arato.agr |
+| **Vídeos**: Reels (Instagram), **TikTok**, YouTube Shorts | **HeyGen** (`publish_video_to_social_platforms`), com agendamento | Instagram "Arato \| Gestão de Fazendas" e TikTok "Arato" conectados na HeyGen |
+Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
+chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
+
 ## A. Rodada de notícias (07h, 13h, 17h)
 | Rodada | Publicação |
 |---|---|
