@@ -3,6 +3,15 @@
 > Conta Instagram no Windsor.ai: conector `instagram`, conta `17841415277073796`. Fuso: **America/Sao_Paulo**.
 > Regra de ouro: **nada é publicado sem o Gino responder "publica" nesta sessão.** Sem resposta até o horário → não publica.
 
+## Tarefas agendadas (criadas em 03/12/2026)
+| Tarefa | Quando (Brasília) | ID |
+|---|---|---|
+| Arato - rodada de noticias | 06:38, 12:38, 16:38 todos os dias | trig_011ayvcwus4jhcdKP9WRJvRz |
+| Arato - planejamento semanal | domingo 19:35 | trig_01KW5DW9aqBnYJfFr7bbvL3t |
+| Arato - relatorio semanal | segunda 07:38 | trig_017VALr2xynq8o59128sdoVx |
+Cada disparo abre uma sessão nova no ambiente `arato-instagram`. ⚠️ O conector **Windsor.ai** precisa estar adicionado em cada tarefa
+(pelo claude.ai, tela de tarefas agendadas); sem ele a sessão não publica nem lê comentários. Se faltar, produzir a peça e avisar o Gino.
+
 ## A. Rodada de notícias (07h, 13h, 17h)
 | Rodada | Publicação |
 |---|---|
