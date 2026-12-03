@@ -1,7 +1,16 @@
 # Manual da automação: @arato.agr
 > Seguido pelas tarefas agendadas. Antes de qualquer rotina: ler **CARTILHA.md** (regras), **BRIEFING.md** (funções reais do Arato) e **ESTRATEGIA.md**.
 > Conta Instagram no Windsor.ai: conector `instagram`, conta `17841415277073796`. Fuso: **America/Sao_Paulo**.
-> Regra de ouro: **nada é publicado sem o Gino responder "publica" nesta sessão.** Sem resposta até o horário → não publica.
+> Regra de ouro: **nada é publicado sem a aprovação do Gino nesta sessão.** Sem resposta até o horário → não publica.
+> **Valem como aprovação** (respondendo ao pedido de aprovação de uma peça): "publica", "aprovar", "aprovado", "aprovo", "pode publicar", "pode", "sim", "ok".
+> Se houver dúvida sobre a que pergunta o Gino respondeu, pergunte de novo de forma curta antes do horário.
+
+## Antes de começar qualquer rotina (obrigatório)
+1. Clonar/atualizar o repositório e **configurar a identidade do git ANTES do primeiro commit**:
+   `git config user.name "Claude" && git config user.email "noreply@anthropic.com"`.
+   **Nunca** usar o e-mail pessoal do Gino em commits (o repositório é público).
+2. Testar o push logo no início (`git push --dry-run origin main`). Se der 403 "not in this session's authorized repository set",
+   avisar o Gino na hora (PushNotification) que a tarefa agendada está sem o repositório nas fontes, e seguir produzindo a peça.
 
 ## Tarefas agendadas (criadas em 03/12/2026)
 | Tarefa | Quando (Brasília) | ID |
