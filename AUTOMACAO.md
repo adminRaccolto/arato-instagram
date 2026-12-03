@@ -72,6 +72,13 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
 seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e legenda com hashtags base `#Agro #agronegócios #gestaoagro #gestao`
 + as do tema. Mesma aprovação.
 
+## Avatar e voz do Gino (HeyGen)
+- **Visual padrão:** "Gino Mazarin Migotto in office" (look `82262c88c5a54c57828833864194e310`): escritório com logos Raccolto/Arato, polo Raccolto.
+  **Não usar** o gêmeo digital `c42d41be…` (feito de um Reel editado: repete textos, legendas e a logo de um podcast).
+- **Voz padrão:** "Gino - referência dez/2026" (`c59351185f924fa89de743ee572664e1`), clone feito em 03/12/2026 a partir de gravação limpa; aprovada pelo Gino.
+  Configuração no vídeo: `engine_type: heygen_voice`, `model: heygen-voice-1`.
+- Cenários: o Gino quer variar o cenário no futuro (discutir antes de criar novos visuais).
+
 ## Grade semanal de Reels (aprovada em 03/12/2026)
 3 Reels por semana, publicados juntos no **Instagram (Reels) e no TikTok** pela HeyGen:
 | Dia | Hora | Tipo |
