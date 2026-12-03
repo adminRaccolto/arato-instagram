@@ -29,6 +29,7 @@ Windsor.ai (`instagram`, conta id 17841415277073796) publica com `create_carouse
 - Pendente de resposta: a Raccolto tem Instagram? Pode usar a história dos nomes/oliveira?
 
 ## Publicados
+- **Story 1** (notícia: "O dólar mexeu. Sua margem mexeu junto.", fonte Canal Rural/Biond Agro): publicado em 02/12/2026 (media_id 18122527381785902). Confirma que o plano gratuito do Windsor.ai permite publicar. Stories via API não têm legenda: hashtags não vão no Story (decisão do Gino: não colocar na imagem).
 - **Post 1** (carrossel 6 slides, v2 com fotos): publicado em 29/10/2026 18:59 (horário de Brasília). https://www.instagram.com/p/DfGBz9YCHqA/ (media_id 18109428860579151)
 - Observação: `execute_action` do carrossel deu timeout de 60s no MCP, mas o post foi publicado. **Antes de tentar de novo após um timeout, confira `media_count`/`media_id` para não duplicar.**
 
