@@ -72,6 +72,17 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
 seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e legenda com hashtags base `#Agro #agronegócios #gestaoagro #gestao`
 + as do tema. Mesma aprovação.
 
+## Grade semanal de Reels (aprovada em 03/12/2026)
+3 Reels por semana, publicados juntos no **Instagram (Reels) e no TikTok** pela HeyGen:
+| Dia | Hora | Tipo |
+|---|---|---|
+| Terça | 11:30 | Notícia animada (voz do Arato) — `scripts/render-video.js` |
+| Quinta | 11:30 | Arato na prática (tela + locução da Olívia) — cortes da Série Implantação ou do banco de dúvidas |
+| Sábado | 10:00 | Consultor: clone do Gino na HeyGen (só temas técnicos/uso do Arato) ou Gino gravando |
+**Tema obrigatório de todo vídeo:** a importância da informação e o poder de decisão que ela dá. **Exemplos práticos são permitidos nos Reels**
+(autorização do Gino em 03/12/2026), sempre com o rótulo "exemplo" quando houver número ilustrativo.
+O 4º post semanal de feed (imagem ou carrossel) fica na segunda ou na sexta.
+
 ## B. Planejamento semanal (domingo à noite)
 1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`).
 2. Propor os **4 posts de feed** da semana (ter/qui/sáb + 1 livre), respeitando a proporção 40% notícias / 35% contexto / 25% produto e a
