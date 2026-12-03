@@ -12,14 +12,15 @@
 2. Testar o push logo no início (`git push --dry-run origin main`). Se der 403 "not in this session's authorized repository set",
    avisar o Gino na hora (PushNotification) que a tarefa agendada está sem o repositório nas fontes, e seguir produzindo a peça.
 
-## Tarefas agendadas (criadas em 03/12/2026)
+## Tarefas agendadas (atualizado em 03/12/2026)
+Todas disparam no **chat fixo "Arato · Aprovações"** (`session_01MKZCcXZD4CAjAoqD2kZmxc`), que já tem o repositório, o Windsor.ai e a HeyGen.
+O Gino aprova tudo nesse mesmo chat.
 | Tarefa | Quando (Brasília) | ID |
 |---|---|---|
-| Arato - rodada de noticias | 06:38, 12:38, 16:38 todos os dias | trig_011ayvcwus4jhcdKP9WRJvRz |
-| Arato - planejamento semanal | domingo 19:35 | trig_01KW5DW9aqBnYJfFr7bbvL3t |
-| Arato - relatorio semanal | segunda 07:38 | trig_017VALr2xynq8o59128sdoVx |
-Cada disparo abre uma sessão nova no ambiente `arato-instagram`. ⚠️ O conector **Windsor.ai** precisa estar adicionado em cada tarefa
-(pelo claude.ai, tela de tarefas agendadas); sem ele a sessão não publica nem lê comentários. Se faltar, produzir a peça e avisar o Gino.
+| Arato - rodada de noticias (chat aprovacoes) | 06:38, 12:38, 16:38 todos os dias | trig_01CijwNWLKJYEzAxAn3WpUDV |
+| Arato - planejamento semanal (chat aprovacoes) | domingo 19:35 | trig_01Ufa3hXgjNCUX3UNpSpProV |
+| Arato - relatorio semanal (chat aprovacoes) | segunda 07:38 | trig_01Gb9eky836vGAsyWyFFMkfz |
+As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_011ayvcwus4jhcdKP9WRJvRz, trig_01KW5DW9aqBnYJfFr7bbvL3t, trig_017VALr2xynq8o59128sdoVx.
 
 ## Canais de publicação (03/12/2026)
 | Conteúdo | Ferramenta | Contas |
