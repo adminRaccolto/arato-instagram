@@ -17,7 +17,7 @@ const md = s => s.replace(/\*(.+?)\*/g, '<em>$1</em>');
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;font-family:'Inter';color:#fff;background:#0B2D50}
 em{font-style:normal;color:${M}}
-.foto{position:absolute;inset:0;background:url(${uri('fotos/unsplash/' + s.foto + '.jpg', 'jpeg')}) ${s.pos || 'center'}/cover;filter:saturate(1.15) contrast(1.05)}
+.foto{position:absolute;inset:0;background:url(${uri('fotos/' + (s.foto.includes('/') ? s.foto : 'unsplash/' + s.foto) + '.jpg', 'jpeg')}) ${s.pos || 'center'}/cover;filter:saturate(1.15) contrast(1.05)}
 .sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,22,40,.7) 0%,rgba(6,22,40,.1) 16%,rgba(6,22,40,.6) 30%,rgba(6,22,40,.93) 42%,rgba(6,22,40,.97) 100%)}
 .logo{position:absolute;top:150px;left:80px;height:58px}
 .tag{position:absolute;top:156px;right:80px;font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:${M};color:#0B2D50;padding:10px 20px;border-radius:999px}

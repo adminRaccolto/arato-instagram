@@ -1,0 +1,71 @@
+# Manual da automação: @arato.agr
+> Seguido pelas tarefas agendadas. Antes de qualquer rotina: ler **CARTILHA.md** (regras), **BRIEFING.md** (funções reais do Arato) e **ESTRATEGIA.md**.
+> Conta Instagram no Windsor.ai: conector `instagram`, conta `17841415277073796`. Fuso: **America/Sao_Paulo**.
+> Regra de ouro: **nada é publicado sem o Gino responder "publica" nesta sessão.** Sem resposta até o horário → não publica.
+
+## A. Rodada de notícias (07h, 13h, 17h)
+| Rodada | Publicação |
+|---|---|
+| manhã (~07h) | 11:00 |
+| tarde (~13h) | 16:00 |
+| noite (~17h) | 20:00 |
+
+1. **Ler as fontes** (só as aprovadas):
+   - Canal Rural (RSS com texto completo): `https://www.canalrural.com.br/feed/`
+   - Notícias Agrícolas: `https://www.noticiasagricolas.com.br/` (o RSS é bloqueado; ler a capa e as páginas das matérias)
+   - Valor Agronegócios: `https://valor.globo.com/agronegocios/`
+   - (Barchart bloqueia robôs; Agrinvest aparece citada dentro das outras fontes.)
+   Use `curl -sSL -A 'Mozilla/5.0'`.
+2. **Escolher 1 notícia** com maior impacto no bolso do produtor de grãos (câmbio, juros, crédito, Plano Safra, frete/diesel, commodities,
+   tributação, clima, política econômica). Conferir `stories/REGISTRO.md` para **não repetir tema** do mesmo dia nem do dia anterior.
+3. **Ler a matéria inteira** e anotar fatos e números **com fonte e data**. Nada inventado.
+4. **Montar o Story**: criar `stories/AAAA-MM-DD-slug.json` e rodar `node scripts/render-story.js stories/AAAA-MM-DD-slug.json`.
+   - `foto`: escolher em `fotos/biblioteca.json` pelo tema (campo `arquivo`, ex.: `biblioteca/cambio-dolar-1` ou `unsplash/dc-plantadeira`).
+     Evitar a mesma foto usada nos últimos 3 Stories (ver REGISTRO).
+   - `fonte`: "Fonte: <veículo> / <quem fala>"; `data`: DD/MM/AAAA.
+   - `titulo`: curto, com a palavra-chave entre `*asteriscos*` (vira mostarda).
+   - `pontos`: 2 ou 3 fatos da matéria, com números do mercado quando houver.
+   - `clareza`: 1 frase ligando o fato a "quem conhece o próprio negócio decide melhor" (sem prometer função que o Arato não tem).
+   - **Sem hashtags** no Story.
+   - Conferir a imagem (abrir o .jpg) antes de seguir: texto legível, nada sobreposto.
+5. **Comentários**: ver seção D.
+6. **Commit + push** (mensagem curta em português). Montar a URL fixa:
+   `https://raw.githubusercontent.com/adminRaccolto/arato-instagram/<SHA>/stories/<arquivo>.jpg` e confirmar com `curl` que devolve 200 e image/jpeg.
+7. **Pedir aprovação**: `SendUserFile` com a imagem + `PushNotification` curta (ex.: "Arato 11h: Story 'O dólar mexeu…' pronto. Responda publica / ajusta / descarta").
+   Na mensagem ao Gino: a notícia escolhida, a fonte com link, e o horário em que será publicado.
+8. **Resposta do Gino**:
+   - **"publica"** → agendar com `send_later` para o horário da rodada (se já passou, publicar na hora) e, no horário, publicar com
+     `execute_action` `create_story` `{image_url}`.
+   - **"ajusta …"** → refazer e pedir aprovação de novo.
+   - **"descarta"** → não publicar.
+   - Sem resposta até o horário → não publicar.
+9. **Registrar** em `stories/REGISTRO.md` (data, rodada, tema, foto, status: publicado/descartado/sem aprovação, media_id) + commit/push.
+
+**Post de feed vindo de notícia:** só quando a notícia for forte **e** couber na semana (4 posts de feed, ~40% notícias, nunca dias
+seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e legenda com hashtags base `#Agro #agronegócios #gestaoagro #gestao`
++ as do tema. Mesma aprovação.
+
+## B. Planejamento semanal (domingo à noite)
+1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`).
+2. Propor os **4 posts de feed** da semana (ter/qui/sáb + 1 livre), respeitando a proporção 40% notícias / 35% contexto / 25% produto e a
+   regra de mistura. Formatos variados (imagem, carrossel, Reel quando houver material).
+3. Produzir as artes e legendas (com hashtags base), commit/push, enviar tudo junto para aprovação (SendUserFile + PushNotification).
+4. Itens aprovados → `send_later` para dia e hora (11h30 de Brasília, salvo outra orientação) e publicar com `create_image_post`/`create_carousel_post`.
+
+## C. Relatório semanal (segunda de manhã)
+1. Windsor `get_data` (`last_7dT`; o plano gratuito só tem os últimos 30 dias): seguidores, posts e Stories da semana, alcance/curtidas/salvamentos/comentários
+   (descobrir os campos com `get_fields`).
+2. Resumo curto: o que funcionou, o que não funcionou, 3 recomendações. Lembrar o Gino de informar os **leads** (WhatsApp/Directs).
+3. Salvar em `relatorios/AAAA-MM-DD.md`, commit/push, `PushNotification` com o destaque principal.
+
+## D. Comentários (a cada rodada)
+- Windsor `get_data` `instagram`: `comment_id, comment_text, comment_timestamp, comment_username, media_id`, `last_7dT`.
+- Responder **sem aprovação**, pelas regras da CARTILHA §14 (`execute_action` `reply_to_comment`): curto, tom da marca, levando à demonstração;
+  **preço nunca** (levar ao WhatsApp); só funções reais do BRIEFING.
+- **Não responder** críticas, ofensas, temas sensíveis/políticos → avisar o Gino. Spam → `hide_comment`.
+- Registrar respostas em `stories/REGISTRO.md` (seção Comentários).
+
+## Cuidados técnicos
+- Publicação que dá **timeout** pode ter sido feita: conferir `media_count`/`media_id` antes de tentar de novo.
+- Nunca gravar chaves no repositório (é público).
+- Sem a chave do Unsplash nas sessões automáticas: usar só a biblioteca `fotos/biblioteca.json`. Se nenhuma foto servir, avisar o Gino.
