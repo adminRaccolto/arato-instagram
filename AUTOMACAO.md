@@ -27,6 +27,7 @@ As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_01
 |---|---|---|
 | Stories e posts de imagem/carrossel no Instagram | Windsor.ai (`instagram`, conta 17841415277073796) | @arato.agr |
 | **Vídeos**: Reels (Instagram), **TikTok**, YouTube Shorts | **HeyGen** (`publish_video_to_social_platforms`), com agendamento | Instagram "Arato \| Gestão de Fazendas" e TikTok "Arato" conectados na HeyGen |
+| **LinkedIn**: vídeos no **perfil pessoal do Gino** | HeyGen (`publish_video_to_social_platforms`, plataforma `linkedin`; páginas de empresa ainda não são aceitas) | Gino Mazarin Migotto (linkedin.com/in/ginomigotto), conectado em 04/12/2026 |
 Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
 chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
 
@@ -106,6 +107,18 @@ seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e leg
 **Tema obrigatório de todo vídeo:** a importância da informação e o poder de decisão que ela dá. **Exemplos práticos são permitidos nos Reels**
 (autorização do Gino em 03/12/2026), sempre com o rótulo "exemplo" quando houver número ilustrativo.
 O 4º post semanal de feed (imagem ou carrossel) fica na segunda ou na sexta.
+
+## LinkedIn (desde 04/12/2026)
+- **Perfil do Gino** (consultor, empresário do agro; Raccolto Consultoria, Arato e O Conselho Agro): 2 a 3 posts por semana,
+  dias úteis de manhã (07:30–08:30 de Brasília). Reaproveitar o "Arato na prática" de quinta e o consultor de sábado
+  (no LinkedIn vai na segunda ou terça, porque sábado rende pouco lá).
+- Texto mais longo e analítico que no Instagram (até 3000 caracteres): gancho na 1ª linha, 3 a 6 parágrafos curtos,
+  pergunta no fim, 3 a 5 hashtags. Sem emoji em excesso.
+- **Vídeo com o avatar de IA do Gino: dizer no texto** ("vídeo feito com meu avatar de IA"); o LinkedIn não tem campo para isso.
+- **Notícias diárias do Instagram não vão para o LinkedIn.**
+- **Página do Arato:** a HeyGen ainda não publica em páginas; o Windsor publica (`linkedin_organic`: texto, imagem, carrossel em PDF, vídeo),
+  mas o plano gratuito tem 1 conta (o Instagram). Até lá, o Gino compartilha na página os posts do perfil.
+- Mesma regra de aprovação: nada sai sem o "sim" do Gino.
 
 ## B. Planejamento semanal (domingo à noite)
 1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`).
