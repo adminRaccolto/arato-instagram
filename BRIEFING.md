@@ -34,6 +34,8 @@ Windsor.ai (`instagram`, conta id 17841415277073796) publica com `create_carouse
 | ter 08/12 11:30 | Dinheiro caro (notícia animada) | Instagram + TikTok | f6102d2209bb4b5180a09b3fb0dce6a4 / 969699925bf84246ac1dc8735c9830e8 |
 | qui 10/12 11:30 | Arato na prática: cadastrando o produtor | Instagram + TikTok | c039a3f6cc804d9aa3e6de2d83f8b8bd / 3734ef6154914b3fb12a8e587ec69ecd |
 | sáb 12/12 10:00 | Produzir mais não garante lucro (avatar) | Instagram | debae3ef43c149d8a6e538490a1ab201 |
+| qui 10/12 08:00 | Arato na prática: cadastrando o produtor (texto longo) | LinkedIn (perfil do Gino) | 392fa978c4f34d98ba32af80ece01959 |
+| ter 15/12 08:00 | Produzir mais não garante lucro (avatar, "vídeo feito com meu avatar de IA") | LinkedIn (perfil do Gino) | fce562067d5d47ceb06de54f90955281 |
 Conferir com `get_social_post` (job id) depois do horário.
 
 ## Publicados
