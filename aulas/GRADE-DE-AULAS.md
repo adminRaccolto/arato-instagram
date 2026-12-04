@@ -20,7 +20,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 02 | Cadastrando a fazenda | Cadastros → Entidades → Fazendas e Talhões (+ Nova Fazenda) | ✅ |
 | 03 | Documentos da fazenda | Editar Fazenda → abas Matrículas, CAR, NIRF, ITR, CCIR | ✅ |
 | 04 | Talhões | Fazendas e Talhões → ▼ Talhões / Matrículas → + Novo Talhão (Mapa de Talhões fica para quando o GPS aceitar coordenadas negativas) | ✅ |
-| 05 | Culturas e produtos agrícolas | Cadastros → Agrícola → Culturas; Produtos Agrícolas (Carregar Padrões) | ⏳ |
+| 05 | Culturas e produtos agrícolas | Cadastros → Agrícola → Culturas; Produtos Agrícolas (Carregar Padrões) | ✅ |
 | 06 | Safras e ciclos | Produção → Planejamento → Safras e Ciclos | ⏳ |
 | 07 | Pessoas e entidades | Cadastros → Entidades → Pessoas e Entidades (fornecedor, comprador, proprietário de terra; busca na Receita) | ⏳ |
 | 08 | **Arrendamento (aula exclusiva)** | Editar Fazenda → Arrendamentos → Comercial & Logística → Contratos de Arrendamento (Gerar por Safra) → em sacas: Contrato de Grãos de comprometimento → Compromissos em Grãos; em R$: Contas a Pagar → Baixar | ⏳ |
