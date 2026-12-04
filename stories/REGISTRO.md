@@ -5,6 +5,7 @@
 | 02/12/2026 | teste | Dólar e margem (Canal Rural / Biond Agro) | unsplash/dc-plantadeira | publicado | 18122527381785902 |
 | 03/12/2026 | noite (pub. 20:00) | Diesel -6,3% na refinaria de Mataripe (Canal Rural / Estadão Conteúdo) | biblioteca/combustivel-diesel-1 | publicado (aprovado pelo Gino; publicado às ~17h, sem agendador) | 18032630006869862 |
 | 04/12/2026 | manhã (pub. 11:00) | Soja: produtor segura venda, dólar em alta (Canal Rural / Safras & Mercado) | biblioteca/silo-armazem-2 | publicado (aprovado pelo Gino) às 11:00 | 17938450467144764 |
+| 04/12/2026 | reel (manhã) | Reel da soja (vídeo do Story das 11h), só aba Reels | biblioteca/silo-armazem-2 | publicado ~11h20 (Instagram) + TikTok (aprovado pelo Gino) | IG https://www.instagram.com/reel/Dgh5U19quns/ · TikTok job b1a085771db04190b4ef271bc205d1bf |
 
 ## Comentários
 _(nenhum até 04/12/2026, rodada da manhã)_
