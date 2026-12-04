@@ -4,7 +4,7 @@
 > com uma safra de exemplo (selo "EXEMPLO · dados fictícios"). Abertura e fecho com o **clone do Gino** (HeyGen, look
 > "Gino Mazarin Migotto in office", voz "Gino - referência dez/2026", selo "conteúdo gerado com IA"); no meio, tela do
 > Arato com locução na voz do Gino. Fio condutor: **falta de clareza custa dinheiro; informação é poder de decisão.**
-> Status: **rascunho para aprovação do Gino.**
+> Status: **roteiro aprovado pelo Gino em 04/12/2026.** Conta de teste liberada para apagar/refazer dados.
 
 ## Linha do tempo
 | Tempo | Bloco | O que aparece na tela | Mensagem |
@@ -32,6 +32,7 @@
 - Financeiro: conta bancária, títulos pagos e a pagar, um custeio (contrato financeiro), conciliação.
 - Todos os valores são fictícios e marcados com **EXEMPLO**.
 
-## Falta definir (Gino)
-1. Link da **conta de teste grátis** e da página/WhatsApp **"fale com um consultor"** para o cartão final.
-2. Se o vídeo também vai no site/YouTube (afeta a capa e a descrição).
+## Cartão final (dados do site arato.agr.br, enviados pelo Gino)
+- Chamada: **"Comece o teste de 14 dias — gratuito, sem cartão"** · **arato.agr.br**
+- **"Ou fale com um consultor: (65) 9 9288-5434 · contato@raccolto.com.br"** · Instagram @raccolto.gestao
+- Assinatura do site: *"Da lavoura ao caixa."* (pode fechar a fala do Gino)
