@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__HeyGen__publish_video_to_social_platforms"
+    ]
+  }
+}

@@ -79,6 +79,7 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
    - Com o "sim", no horário da rodada (11:00, 16:00, 20:00): Story pelo Windsor e Reel pela HeyGen
      (`publish_video_to_social_platforms`, Instagram). **TikTok:** só o vídeo da rodada da noite (a notícia mais forte do dia),
      até o Gino pedir mais.
+   - Instagram: `share_to_feed: false` (só aba Reels; a grade fica para os posts), capa no 1º segundo (`thumbnail_at_seconds: 1`).
    - Campos padrão: todo mundo pode assistir, comentários liberados, dueto/stitch liberados, conteúdo comercial **não**,
      conteúdo gerado por IA **não** (foto real + trilha feita por código; "sim" só com avatar ou imagem de IA).
      Conferir com `get_social_post` depois do horário.
