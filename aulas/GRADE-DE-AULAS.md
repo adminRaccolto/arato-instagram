@@ -12,7 +12,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 |---|---|---|---|
 | 01 | Cadastrando o produtor | Cadastros → Entidades → Produtores | ✅ |
 | 02 | Cadastrando a fazenda | Cadastros → Entidades → Fazendas e Talhões (+ Nova Fazenda) | ✅ |
-| 03 | Documentos da fazenda | Editar Fazenda → abas Matrículas, CAR, NIRF, ITR, CCIR | 🔧 roteiro, locução e script prontos; aguardando correção da gravação de CAR/NIRF/ITR/CCIR (banco de dúvidas nº 13) |
+| 03 | Documentos da fazenda | Editar Fazenda → abas Matrículas, CAR, NIRF, ITR, CCIR | ✅ |
 | 04 | Talhões | Fazendas e Talhões → + Talhão; Produção → Monitoramento → Mapa de Talhões | ⏳ |
 | 05 | Culturas e produtos agrícolas | Cadastros → Agrícola → Culturas; Produtos Agrícolas (Carregar Padrões) | ⏳ |
 | 06 | Safras e ciclos | Produção → Planejamento → Safras e Ciclos | ⏳ |
