@@ -28,6 +28,14 @@ Windsor.ai (`instagram`, conta id 17841415277073796) publica com `create_carouse
 - Logo: recebida em `marca/` (kit completo: azul, branco, mostarda; sólido e contorno). Artes usam `marca/` via scripts/render.js.
 - Pendente de resposta: a Raccolto tem Instagram? Pode usar a história dos nomes/oliveira?
 
+## Agendados pela HeyGen (03/12/2026)
+| Quando (Brasília) | Reel | Redes | Jobs HeyGen |
+|---|---|---|---|
+| ter 08/12 11:30 | Dinheiro caro (notícia animada) | Instagram + TikTok | f6102d2209bb4b5180a09b3fb0dce6a4 / 969699925bf84246ac1dc8735c9830e8 |
+| qui 10/12 11:30 | Arato na prática: cadastrando o produtor | Instagram + TikTok | c039a3f6cc804d9aa3e6de2d83f8b8bd / 3734ef6154914b3fb12a8e587ec69ecd |
+| sáb 12/12 10:00 | Produzir mais não garante lucro (avatar) | Instagram | debae3ef43c149d8a6e538490a1ab201 |
+Conferir com `get_social_post` (job id) depois do horário.
+
 ## Publicados
 - **TikTok 1** (teste): Reel "Produzir mais não garante lucro" (avatar + voz nova do Gino), publicado em 03/12/2026 pela HeyGen na conta @arato.agr. Público, comentários/dueto/costura liberados, declarado como IA, marcado como promoção do próprio negócio. Job HeyGen `e781f46f3a5042ab8294174bec05f719`.
 - **Story 1** (notícia: "O dólar mexeu. Sua margem mexeu junto.", fonte Canal Rural/Biond Agro): publicado em 02/12/2026 (media_id 18122527381785902). Confirma que o plano gratuito do Windsor.ai permite publicar. Stories via API não têm legenda: hashtags não vão no Story (decisão do Gino: não colocar na imagem).
