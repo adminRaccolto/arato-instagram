@@ -8,6 +8,7 @@
 | 04/12/2026 | reel (manhã) | Reel da soja (vídeo do Story das 11h), só aba Reels | biblioteca/silo-armazem-2 | publicado ~11h20 (Instagram) + TikTok (aprovado pelo Gino) | IG https://www.instagram.com/reel/Dgh5U19quns/ · TikTok job b1a085771db04190b4ef271bc205d1bf |
 | 04/12/2026 | tarde (pub. 16:00) | El Niño até março, pode ser recorde (Canal Rural / OMM) | biblioteca/chuva-clima-2 | publicado (aprovado pelo Gino) às 16:00 | 18001541265052142 |
 | 04/12/2026 | reel (tarde) | Reel do El Niño (vídeo do Story das 16h), só aba Reels | biblioteca/chuva-clima-2 | publicado às 16:00 (Instagram, aprovado pelo Gino) | IG https://www.instagram.com/reel/DgiZ703Bzub/ · HeyGen job 6f660d5e195d4cd39b8010b62d0b5c28 · asset ce7b1341ec594a98a903008932bf8b07 |
+| 04/12/2026 | noite (pub. 20:00) | Mercosul rachado: Brasil vai negociar acordos sozinho (Canal Rural) | biblioteca/porto-navio-1 | aguardando aprovação (Story + Reel IG/TikTok) | |
 
 ## Comentários
-_(nenhum até 04/12/2026, rodada da tarde)_
+_(nenhum até 04/12/2026, rodada da noite)_
