@@ -5,6 +5,12 @@
 > Conta de teste: "Raccolto" (produtor Agropecuária Boa Esperança, Fazenda Boa Esperança, 2.400 ha, Nova Mutum/MT).
 > Menu mapeado na tela em 04/12/2026 (≈130 telas). Caminhos conferidos com o manual da Olívia.
 
+## Regras de locução (Gino, 04/12/2026)
+- **Instrução genérica primeiro, exemplo depois.** Quem está aprendendo repete o que ouve. Diga "digite o vencimento do seu ITR;
+  no nosso exemplo, 30 de setembro de 2026", e nunca "digite 30 de setembro de 2026".
+- Todo dado digitado na tela é apresentado como **exemplo** ("no nosso exemplo", "aqui, de exemplo").
+- Exceção: regra do sistema que vale para todos (ex.: "na fazenda, a área conta os centavos: para 2.400 ha, digite 240000").
+
 Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 
 ## Bloco 1. Implantação: a base
@@ -13,7 +19,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 01 | Cadastrando o produtor | Cadastros → Entidades → Produtores | ✅ |
 | 02 | Cadastrando a fazenda | Cadastros → Entidades → Fazendas e Talhões (+ Nova Fazenda) | ✅ |
 | 03 | Documentos da fazenda | Editar Fazenda → abas Matrículas, CAR, NIRF, ITR, CCIR | ✅ |
-| 04 | Talhões | Fazendas e Talhões → + Talhão; Produção → Monitoramento → Mapa de Talhões | ⏳ |
+| 04 | Talhões | Fazendas e Talhões → ▼ Talhões / Matrículas → + Novo Talhão (Mapa de Talhões fica para quando o GPS aceitar coordenadas negativas) | ✅ |
 | 05 | Culturas e produtos agrícolas | Cadastros → Agrícola → Culturas; Produtos Agrícolas (Carregar Padrões) | ⏳ |
 | 06 | Safras e ciclos | Produção → Planejamento → Safras e Ciclos | ⏳ |
 | 07 | Pessoas e entidades | Cadastros → Entidades → Pessoas e Entidades (fornecedor, comprador, proprietário de terra; busca na Receita) | ⏳ |
