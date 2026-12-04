@@ -68,6 +68,20 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
    - Sem resposta até o horário → não publicar.
 9. **Registrar** em `stories/REGISTRO.md` (data, rodada, tema, foto, status: publicado/descartado/sem aprovação, media_id) + commit/push.
 
+10. **Vídeo curto da notícia do dia (TikTok + Reels)** — 1 por dia, **só na rodada da noite (17h)**, aprovado em 04/12/2026:
+   - Escolher a notícia **mais forte das três rodadas do dia** (pode ser o Story da manhã ou da tarde; precisa ter sido aprovado ou ser o da noite).
+   - Rodar `bash scripts/noticia-video.sh stories/AAAA-MM-DD-slug.json` → `videos/noticias/AAAA-MM-DD-slug-som.mp4`
+     (10 a 15 s: título, 1 ponto, frase de clareza, encerramento com a marca e trilha sintética; sem voz).
+     Se faltar numpy/scipy: `pip install -q numpy scipy`.
+   - Conferir 3 quadros do vídeo antes de enviar. Commit + push.
+   - Pedir aprovação **na mesma mensagem do Story da noite**: `SendUserFile` com o vídeo + legenda proposta
+     (gancho + fonte + "Arato. Clareza para decidir." + `#Agro #agronegócios #gestaoagro #gestao` + 2 do tema).
+   - Com o "sim": subir como asset na HeyGen e publicar com `publish_video_to_social_platforms` no **TikTok e no Instagram (Reels)**
+     às **20:00** (ou na hora, se já passou). Campos padrão (aprovados pelo Gino no 1º TikTok): todo mundo pode assistir,
+     comentários liberados, dueto/stitch liberados, conteúdo comercial **não**, conteúdo gerado por IA **não** (fotos reais + trilha
+     feita por código; usar "sim" só se tiver avatar ou imagem gerada por IA). Conferir com `get_social_post` depois do horário.
+   - Registrar em `stories/REGISTRO.md` (linha "vídeo", com os post_ids).
+
 **Post de feed vindo de notícia:** só quando a notícia for forte **e** couber na semana (4 posts de feed, ~40% notícias, nunca dias
 seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e legenda com hashtags base `#Agro #agronegócios #gestaoagro #gestao`
 + as do tema. Mesma aprovação.

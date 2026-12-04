@@ -1,6 +1,7 @@
 // Vídeo vertical (1080x1920, 30 fps) no padrão visual aprovado em 25/11:
 // gancho com palavra-chave em mostarda → legendas sobre foto em movimento → encerramento com a assinatura.
 // Uso: node scripts/render-video.js modelo   → gera videos/modelo.mp4
+//      node scripts/render-video.js stories/AAAA-MM-DD-slug.json → vídeo curto da notícia em videos/noticias/ (TikTok + Reels)
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs');
@@ -21,12 +22,26 @@ const videos = {
   ],
 };
 
+// Notícia do dia em vídeo curto (~15 s): gancho = título, até 2 pontos, linha de clareza, encerramento.
+function cenasDaNoticia(arq) {
+  const st = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  const dur = t => Math.min(4.2, Math.max(3, t.replace(/<[^>]+>|\*/g, '').length * 0.05));
+  const fonte = `${st.fonte} · ${st.data}`;
+  const cenas = [{ foto: st.foto, pos: st.pos, dur: 3, tipo: 'gancho', texto: st.titulo, fonte }];
+  for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: st.foto, pos: st.pos, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });
+  cenas.push({ foto: st.foto, pos: st.pos, dur: dur(st.clareza), tipo: 'legenda', texto: st.clareza, fonte });
+  cenas.push({ final: true, dur: 2.5 });
+  return cenas;
+}
+
 const css = `*{margin:0;padding:0;box-sizing:border-box}
 body{width:${W}px;height:${H}px;overflow:hidden;font-family:'Inter',sans-serif;color:#fff;background:transparent}
 em{font-style:normal;color:${M}}
 .sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,22,40,.6) 0%,rgba(6,22,40,0) 18%,rgba(6,22,40,0) 45%,rgba(6,22,40,.85) 72%,rgba(6,22,40,.95) 100%)}
 .logo{position:absolute;top:110px;left:80px;height:64px}
 .gancho{position:absolute;left:80px;right:80px;bottom:420px;font-family:'Inter Display','Inter';font-weight:900;font-size:118px;line-height:1.02;letter-spacing:-4px;text-shadow:0 6px 40px rgba(0,0,0,.4)}
+.fonte{position:absolute;left:80px;right:80px;bottom:330px;font-size:30px;font-weight:600;color:#C7D6E6}
+.legenda.longa{font-size:62px;letter-spacing:-1px}
 .legenda{position:absolute;left:80px;right:80px;bottom:420px;font-weight:800;font-size:84px;line-height:1.12;letter-spacing:-2px;text-shadow:0 6px 40px rgba(0,0,0,.45)}
 .final{position:absolute;inset:0;background:#0B2D50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px}
 .final img{height:170px}
@@ -35,10 +50,13 @@ em{font-style:normal;color:${M}}
 
 const overlay = c => c.final
   ? `<div class="final"><img src="${LOGO}"><h2><em>Clareza para decidir.</em></h2><p>Agende uma demonstração<br><span style="color:#0B2D50">link na bio 👆</span></p></div>`
-  : `<div class="sombra"></div><img class="logo" src="${LOGO}"><div class="${c.tipo}">${c.texto.replace(/\*(.+?)\*/g, '<em>$1</em>')}</div>`;
+  : `<div class="sombra"></div><img class="logo" src="${LOGO}"><div class="${c.tipo}${c.texto.length > 70 ? ' longa' : ''}">${c.texto.replace(/\*(.+?)\*/g, '<em>$1</em>')}</div>${c.fonte ? `<div class="fonte">${c.fonte}</div>` : ''}`;
 
 (async () => {
-  const nome = process.argv[2] || 'modelo', cenas = videos[nome];
+  const arg = process.argv[2] || 'modelo';
+  const ehNoticia = arg.endsWith('.json');
+  const nome = ehNoticia ? path.basename(arg, '.json') : arg;
+  const cenas = ehNoticia ? cenasDaNoticia(arg) : videos[nome];
   const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'video-'));
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: W, height: H } });
@@ -52,7 +70,7 @@ const overlay = c => c.final
     if (c.final) {
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-t', String(c.dur), '-i', png, '-vf', `fps=${FPS},format=yuv420p,fade=t=in:st=0:d=0.4`, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mp4]);
     } else {
-      const foto = path.join(ROOT, 'fotos/unsplash', c.foto + '.jpg');
+      const foto = path.join(ROOT, 'fotos', c.foto.includes('/') ? c.foto : 'unsplash/' + c.foto) + '.jpg';
       const fundo = `scale=${W * 2}:${H * 2}:force_original_aspect_ratio=increase,crop=${W * 2}:${H * 2},zoompan=z='1+0.0009*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${n}:s=${W}x${H}:fps=${FPS},eq=saturation=1.15:contrast=1.05`;
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', foto, '-loop', '1', '-i', png,
         '-filter_complex', `[0:v]${fundo}[bg];[1:v]format=rgba,${fade}[ov];[bg][ov]overlay=0:0,format=yuv420p`,
@@ -63,7 +81,10 @@ const overlay = c => c.final
   await b.close();
   fs.writeFileSync(path.join(tmp, 'lista.txt'), partes.map(f => `file '${f}'`).join('\n'));
   fs.mkdirSync(path.join(ROOT, 'videos'), { recursive: true });
-  const saida = path.join(ROOT, 'videos', `${nome}.mp4`);
+  const pasta = ehNoticia ? path.join(ROOT, 'videos', 'noticias') : path.join(ROOT, 'videos');
+  fs.mkdirSync(pasta, { recursive: true });
+  const saida = path.join(pasta, `${nome}.mp4`);
+  fs.writeFileSync(saida.replace(/\.mp4$/, '.cortes.txt'), cenas.map(c => c.dur).join(','));
   // trilha silenciosa: o Instagram aceita melhor vídeo com faixa de áudio
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'lista.txt'),
     '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'copy', '-c:a', 'aac', '-movflags', '+faststart', saida]);
