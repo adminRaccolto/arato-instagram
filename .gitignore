@@ -1,1 +1,5 @@
 node_modules/
+
+# Série Implantação: login e gravações brutas ficam fora do repositório
+scripts/aulas/sessao*.json
+scripts/aulas/videos/
