@@ -28,6 +28,12 @@ As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_01
 | Stories e posts de imagem/carrossel no Instagram | Windsor.ai (`instagram`, conta 17841415277073796) | @arato.agr |
 | **Vídeos**: Reels (Instagram), **TikTok**, YouTube Shorts | **HeyGen** (`publish_video_to_social_platforms`), com agendamento | Instagram "Arato \| Gestão de Fazendas" e TikTok "Arato" conectados na HeyGen |
 | **LinkedIn**: vídeos no **perfil pessoal do Gino** | HeyGen (`publish_video_to_social_platforms`, plataforma `linkedin`; páginas de empresa ainda não são aceitas) | Gino Mazarin Migotto (linkedin.com/in/ginomigotto), conectado em 04/12/2026 |
+| **Página do Arato no LinkedIn** | Windsor.ai (`linkedin_organic`, conta 144205557): `create_video_post`, `create_image_post`, `create_document_post` (carrossel em PDF), `create_post`. Publica na hora (sem agendamento). | "Arato \| Gestão para Fazendas", conectada em 05/12/2026 (plano Windsor Basic) |
+| **Página do Arato no Facebook** | Windsor.ai (`facebook_organic`, conta 1494933203703982): `create_reel`, `create_photo_story`, `create_video_story`, `create_photo_post`, `create_multi_photo_post` | "Arato - Gestão para Fazendas", criada e conectada em 05/12/2026 |
+
+> ⏳ **Páginas do Arato no LinkedIn e no Facebook: ainda FORA da rotina.** O Gino vai fazer o planejamento de postagem por rede social (05/12/2026).
+> Até lá: rodadas seguem como antes (Instagram Story + Reel; TikTok só na noite). LinkedIn pessoal do Gino só quando ele pedir.
+> Nada vai para as páginas novas sem pedido explícito do Gino.
 Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
 chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
 
