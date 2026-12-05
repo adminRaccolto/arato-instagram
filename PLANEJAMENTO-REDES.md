@@ -65,3 +65,22 @@ O LinkedIn premia texto bom, opinião embasada e consistência. Vídeo de notíc
 2. TikTok: topa gravar **2 a 3 vídeos curtos por semana**, ou começamos só com notícia + avatar?
 3. LinkedIn do Gino: topa **1 texto de análise por semana** (eu escrevo, você aprova)?
 4. LinkedIn do Arato: a frequência de 2 a 3 posts por semana está boa?
+
+## Instagram + Facebook: pedido do Gino (05/12/2026), em ajuste
+- Reels "problemas que o Arato resolve": 3 por semana às 05:30 (1 deles em carrossel).
+- Stories de notícia: 3 por dia, às 05:30, 12:00 e 19:00.
+- Clone digital (HeyGen): 2 por semana, 1 de gestão do agro e 1 do Arato.
+- **Sábado: + 1 Reel do Arato** (pedido em 05/12).
+
+| Dia | 05:30 | 12:00 | 19:00 |
+|---|---|---|---|
+| Seg | Reel "problema" + Story | Story | Story |
+| Ter | Clone (gestão) + Story | Story | Story |
+| Qua | Carrossel "problema" + Story | Story | Story |
+| Qui | Clone (Arato) + Story | Story | Story |
+| Sex | Reel "problema" + Story | Story | Story |
+| Sáb | **Reel do Arato** + Story | Story | Story |
+| Dom | Story | Story | Story |
+
+Pendente de confirmação: (1) Story das 05:30 produzido na noite anterior; (2) fim do Reel diário de notícia;
+(3) Reels de "problema" partindo da dor do produtor (equilíbrio produto × contexto da CARTILHA).
