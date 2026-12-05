@@ -12,6 +12,7 @@
 | 04/12/2026 | reel (noite) | Reel do Mercosul (vídeo do Story das 20h), IG só aba Reels + TikTok | biblioteca/porto-navio-1 | publicado às 20:00 (Instagram + TikTok, aprovado pelo Gino) | IG https://www.instagram.com/reel/Dgi1ZsfsGeA/ · IG job c8bfaec7ea0f45dca3b759bc04737ebd · TikTok job 41418f72b5e7450c8680195bd6d84c14 · asset 3125a9b926da409788d134cb800b024c |
 | 05/12/2026 | manhã (disparo atrasado; pub. 16:00) | Ferrugem-asiática favorecida pela chuva do El Niño (Canal Rural / Projeto Soja Brasil) | unsplash/dc-celular-lavoura | aprovado pelo Gino, agendado para 16:00 | |
 | 05/12/2026 | reel (pub. 16:00) | Reel da ferrugem (vídeo do Story das 16h), só aba Reels | unsplash/dc-celular-lavoura | aprovado pelo Gino, agendado na HeyGen para 16:00 (Instagram + LinkedIn pessoal do Gino) | IG job 912257a7a6f5468bb1a0f6b8a8c4a20a · LinkedIn job 25f020ce69904ebbaee9c519b0518beb · asset 53542675c82949a09210abedf361f554 |
+| 05/12/2026 | tarde (disparo 12:38) | sem peça nova: o horário das 16:00 já está ocupado pela ferrugem (disparo da manhã atrasado) | — | não produzido | |
 
 ## Comentários
-_(nenhum até 05/12/2026, rodada da manhã)_
+_(nenhum até 05/12/2026, rodada da tarde)_
