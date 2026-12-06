@@ -14,6 +14,7 @@
 | 05/12/2026 | reel (pub. 16:00) | Reel da ferrugem (vídeo do Story das 16h), só aba Reels | unsplash/dc-celular-lavoura | publicado às 16:00 (Instagram + LinkedIn pessoal do Gino) | IG https://www.instagram.com/reel/Dgk-usihBQT/ · LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7535055482017898496/ · IG job 912257a7a6f5468bb1a0f6b8a8c4a20a · LinkedIn job 25f020ce69904ebbaee9c519b0518beb · asset 53542675c82949a09210abedf361f554 |
 | 05/12/2026 | tarde (disparo 12:38) | sem peça nova: o horário das 16:00 já está ocupado pela ferrugem (disparo da manhã atrasado) | — | não produzido | |
 | 05/12/2026 | noite (disparo 16:38, pub. 20:00) | não produzido: o disparo só chegou às 20:29 (queda da sessão) | — | perdido | |
+| 06/12/2026 | manhã (pub. 06:30) | Compactação do solo pode tirar 1/3 da colheita (Canal Rural / FAO) | biblioteca/soja-colheita-1 | aguardando aprovação (Story IG + FB) | |
 
 ## Comentários
-_(nenhum até 05/12/2026, rodada da tarde)_
+_(nenhum até 06/12/2026, rodada da manhã)_
