@@ -37,12 +37,12 @@ As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_01
 Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
 chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
 
-## A. Rodada de notícias (07h, 13h, 17h)
-| Rodada | Publicação |
-|---|---|
-| manhã (~07h) | 11:00 |
-| tarde (~13h) | 16:00 |
-| noite (~17h) | 20:00 |
+## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
+| Rodada (disparo) | Publicação | Onde |
+|---|---|---|
+| manhã (04:38) | **06:30** | Story no Instagram + Story na página do Facebook |
+| tarde (16:38) | **18:30** | Story no Instagram + Story na página do Facebook (+ vídeo no TikTok) |
+Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story` com a mesma imagem.
 
 1. **Ler as fontes** (só as aprovadas):
    - Canal Rural (RSS com texto completo): `https://www.canalrural.com.br/feed/`
@@ -75,7 +75,9 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
    - Sem resposta até o horário → não publicar.
 9. **Registrar** em `stories/REGISTRO.md` (data, rodada, tema, foto, status: publicado/descartado/sem aprovação, media_id) + commit/push.
 
-10. **Todo Story vira Reel** (decisão do Gino em 04/12/2026: "Reels engaja, Story não"). Vale para as **três rodadas**:
+10. ⚠️ **Desde 06/12/2026 o Story de notícia NÃO vira mais Reel no Instagram/Facebook** (o feed segue a grade do Gino, abaixo).
+   O vídeo de notícia (passos abaixo) é feito **só na rodada da tarde** e vai **só para o TikTok** (18:30), até o planejamento do TikTok.
+   Regras do vídeo (histórico de 04/12):
    - Logo depois de gerar o Story, rodar `bash scripts/noticia-video.sh stories/AAAA-MM-DD-slug.json`
      → `videos/noticias/AAAA-MM-DD-slug-som.mp4` (10 a 15 s: título, 1 ponto, frase de clareza, encerramento da marca, trilha sintética, sem voz).
      Se faltar numpy/scipy: `pip install -q numpy scipy`.
@@ -103,7 +105,23 @@ seguidos da mesma fonte). Usar `scripts/render-foto.js` (carrossel/imagem) e leg
   Configuração no vídeo: `engine_type: heygen_voice`, `model: heygen-voice-1`.
 - Cenários: o Gino quer variar o cenário no futuro (discutir antes de criar novos visuais).
 
-## Grade semanal de Reels (aprovada em 03/12/2026)
+## Grade semanal de Instagram + Facebook (DIRETRIZ DO GINO, 06/12/2026; substitui a grade de 03/12)
+Detalhes e imagem original em `PLANEJAMENTO-REDES.md`. Feed e Stories vão para o **Instagram e a página do Facebook**.
+| Dia | 05:30 | 12:00 |
+|---|---|---|
+| Seg | Reel "Problema" + Story gancho (abre a dor da semana) | Story interação: enquete sobre a dor da manhã |
+| Ter | Clone (gestão) + Story gancho (tema de gestão em alta, ângulo Arato) | Story interação: quiz / perguntas sobre o tema |
+| Qua | Carrossel educativo + Story gancho (capa/resumo) | Story interação: mini-aula em 3 frames sobre 1 slide |
+| Qui | Clone (Arato) + Story gancho (remake do conteúdo de melhor desempenho) | Story interação: "antes × depois" |
+| Sex | Reel "Problema resolvido na tela" + Story gancho | Story interação: "qual sua maior dor de gestão hoje?" |
+| Sáb | — | Story único: melhor momento/bastidor da semana |
+| Dom | — | Story único: frase/ensinamento leve + chamada para a segunda |
+- **Interação sem figurinha** (a API não publica enquete/quiz/caixa): a pergunta vai na arte, com "responda no Direct" ou "comenta no último post".
+- **Reels "Problema":** partem da dor do produtor e mostram o Arato no final (equilíbrio com a CARTILHA).
+- **Clone:** avatar só em tema técnico/gestão e uso do Arato; nunca opinião ou política. Rotular como IA.
+- **Produção e aprovação em lote** no planejamento de domingo (seção B); tudo agendado.
+
+### (Histórico) Grade semanal de Reels aprovada em 03/12/2026, SUBSTITUÍDA em 06/12
 3 Reels por semana, publicados juntos no **Instagram (Reels) e no TikTok** pela HeyGen:
 | Dia | Hora | Tipo |
 |---|---|---|
@@ -127,11 +145,15 @@ O 4º post semanal de feed (imagem ou carrossel) fica na segunda ou na sexta.
 - Mesma regra de aprovação: nada sai sem o "sim" do Gino.
 
 ## B. Planejamento semanal (domingo à noite)
-1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`).
-2. Propor os **4 posts de feed** da semana (ter/qui/sáb + 1 livre), respeitando a proporção 40% notícias / 35% contexto / 25% produto e a
-   regra de mistura. Formatos variados (imagem, carrossel, Reel quando houver material).
-3. Produzir as artes e legendas (com hashtags base), commit/push, enviar tudo junto para aprovação (SendUserFile + PushNotification).
-4. Itens aprovados → `send_later` para dia e hora (11h30 de Brasília, salvo outra orientação) e publicar com `create_image_post`/`create_carousel_post`.
+1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`),
+   para achar o conteúdo de melhor desempenho (base do "remake" de quinta).
+2. Montar **a semana inteira da grade do Gino** (acima): 5 peças de feed (seg Reel "Problema", ter clone gestão, qua carrossel,
+   qui clone Arato, sex Reel "Problema resolvido na tela") + os Stories gancho (05:30) e de interação (12:00) + Stories de sáb e dom.
+   Clone: HeyGen `create_video_from_avatar` com o look e a voz padrão (seção "Avatar e voz do Gino").
+3. Produzir tudo, commit/push, enviar **de uma vez** para aprovação (SendUserFile + PushNotification). O Gino pode aprovar só parte.
+4. Itens aprovados → agendar para o dia e hora da grade (05:30 ou 12:00):
+   vídeos pela HeyGen (`scheduledAt`, Instagram); demais (imagens, carrossel, Stories, e tudo do Facebook) com `send_later` + Windsor
+   (`instagram`: `create_image_post`/`create_carousel_post`/`create_story`; `facebook_organic`: `create_reel`/`create_multi_photo_post`/`create_photo_post`/`create_photo_story`).
 
 ## C. Relatório semanal (segunda de manhã)
 1. Windsor `get_data` (`last_7dT`; o plano gratuito só tem os últimos 30 dias): seguidores, posts e Stories da semana, alcance/curtidas/salvamentos/comentários
