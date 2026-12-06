@@ -25,6 +25,16 @@ posts.post02 = [
     chips: [['#3B82C4', '<b>Azul:</b> o sistema fez sozinho'], [M, '<b>Mostarda:</b> você fez, com um clique']] },
 ];
 
+// Extra 08/12/2026: Fethab 2 e o custo por saca (contexto, sem valores; sem citar pessoas).
+posts.post04 = [
+  { foto: '4-caminhao-grao', pos: '55% 50%', titulo: 'Fethab 2 ia acabar em 31/12. *Quanto ele pesa na sua saca?*', apoio: 'O que está em jogo na Assembleia de MT e o que muda no seu custo. Arraste 👉' },
+  { foto: '2-colheitadeira', pos: '45% 50%', titulo: 'O que é o *Fethab 2*', apoio: 'Contribuição adicional cobrada em MT sobre a soja, o milho e o algodão que saem da fazenda. Pela lei atual, ela termina em 31 de dezembro de 2026.' },
+  { foto: 'dc-tempestade', pos: '50% 85%', titulo: 'Ia acabar. *Agora querem mais dois anos.*', apoio: 'Um projeto quer prorrogar a cobrança até 2028. A votação foi adiada e há audiência pública em 14/12. As entidades do agro defendem o fim em 2026.' },
+  { foto: '3-papeis', pos: '50% 50%', titulo: 'Onde ele *pesa no bolso*', apoio: 'Sai em cada carga vendida e entra no custo por saca, junto com frete, Funrural e armazenagem. Pouco por carga, muito na safra inteira.' },
+  { foto: 'dc-produtor-preocupado', pos: '50% 35%', titulo: 'Planejar 2027 *sem saber se a cobrança continua*', apoio: 'Erra o custo por saca, erra o preço mínimo de venda e erra o caixa. A decisão sai no escuro.' },
+  { foto: '6-por-do-sol', pos: '60% 50%', final: true, titulo: 'Imposto muda. *Seu custo por saca precisa estar na mão.*', apoio: 'Quem conhece o próprio número reage primeiro. Arato. Clareza para decidir.' },
+];
+
 // Série "Dinheiro caro" (pilar Momento do agro). Sem valores explícitos: o custo aparece pelo contexto.
 posts.post03 = [
   { foto: 'dc-tempestade', pos: '50% 85%', titulo: 'Dinheiro caro *não perdoa* quem decide no escuro.', apoio: 'Câmbio em alta, juros pressionados. O momento pede clareza. Arraste 👉' },
