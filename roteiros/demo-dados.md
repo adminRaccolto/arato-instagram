@@ -28,3 +28,9 @@ Receita R$ 28,0 mi · custos ≈ R$ 15 mi · Soja ≈ R$ 3.000/ha de custo.
 - Contrato financeiro manual trava em "Salvando…" (pelo PDF/IA salva).
 - Texto da pulverização promete CP "Defensivos Agrícolas" que não é gerado.
 - Plantio com colheita prevista/produtividade: corrigido em 05/12.
+
+## Conciliação bancária (06/12/2026)
+- Extrato fictício `extrato-exemplo-coop-centro-norte.ofx` (gerado no scratchpad, conta 567890): 34 movimentos de 15/08/2025 a 15/09/2026.
+  28 pagamentos já baixados + liberação do custeio (R$ 6 milhões, 15/09/2025) + 4 tarifas + 1 IOF.
+- Importado na Conta Movimento — Coop. Centro-Norte: **29 sugestões** e **5 pendentes** (tarifas e IOF, sem lançamento).
+  As sugestões ficaram **sem aceitar**, para o vídeo clicar em "Aceitar todas as sugestões" e mostrar as 5 pendências.
