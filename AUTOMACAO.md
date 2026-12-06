@@ -79,7 +79,7 @@ Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story
    O vídeo de notícia (passos abaixo) é feito **só na rodada da tarde** e vai **só para o TikTok** (18:30), até o planejamento do TikTok.
    Regras do vídeo (histórico de 04/12):
    - Logo depois de gerar o Story, rodar `bash scripts/noticia-video.sh stories/AAAA-MM-DD-slug.json`
-     → `videos/noticias/AAAA-MM-DD-slug-som.mp4` (10 a 15 s: título, 1 ponto, frase de clareza, encerramento da marca, trilha sintética, sem voz).
+     → `videos/noticias/AAAA-MM-DD-slug-som.mp4` (cerca de 20 a 30 s: título, 1 ponto, frase de clareza, encerramento da marca, trilha sintética, sem voz; cada tela fica de 4,5 a 9 s, ~13 caracteres por segundo, para dar tempo de leitura — pedido do Gino em 06/12).
      Se faltar numpy/scipy: `pip install -q numpy scipy`.
    - Conferir 3 quadros do vídeo. Commit + push junto com o Story.
    - **Uma aprovação só**: enviar o Story **e** o vídeo na mesma mensagem, com a legenda do Reel

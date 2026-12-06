@@ -25,12 +25,14 @@ const videos = {
 // Notícia do dia em vídeo curto (~15 s): gancho = título, até 2 pontos, linha de clareza, encerramento.
 function cenasDaNoticia(arq) {
   const st = JSON.parse(fs.readFileSync(arq, 'utf8'));
-  const dur = t => Math.min(4.2, Math.max(3, t.replace(/<[^>]+>|\*/g, '').length * 0.05));
+  // Tempo de leitura (pedido do Gino em 06/12/2026: "dar mais tempo para a leitura de cada página"):
+  // ~13 caracteres por segundo + 1,5 s de folga; mínimo 4,5 s, máximo 9 s por tela.
+  const dur = t => Math.min(9, Math.max(4.5, 1.5 + t.replace(/<[^>]+>|\*/g, '').length * 0.075));
   const fonte = `${st.fonte} · ${st.data}`;
-  const cenas = [{ foto: st.foto, pos: st.pos, dur: 3, tipo: 'gancho', texto: st.titulo, fonte }];
+  const cenas = [{ foto: st.foto, pos: st.pos, dur: dur(st.titulo), tipo: 'gancho', texto: st.titulo, fonte }];
   for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: st.foto, pos: st.pos, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });
   cenas.push({ foto: st.foto, pos: st.pos, dur: dur(st.clareza), tipo: 'legenda', texto: st.clareza, fonte });
-  cenas.push({ final: true, dur: 2.5 });
+  cenas.push({ final: true, dur: 3.5 });
   return cenas;
 }
 
