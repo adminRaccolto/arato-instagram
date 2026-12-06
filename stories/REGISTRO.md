@@ -25,11 +25,11 @@
 |---|---|---|---|---|
 | seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | agendado | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
 | seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | agendado | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
-| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | Story agendado; **vídeo aguardando o ok do Gino** | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
+| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG agendado na HeyGen (job 226c53daba414ee18bcba55b3490b220, asset 0f8e912e70154e6ca7605ddf04c55d0e); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
 | qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
-| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | Story agendado; **vídeo aguardando o ok do Gino** | trig_01F22YVgAn4gPu9k9bpRmKBy |
+| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG a agendar na HeyGen (asset da5bb6c266d947e3bbd8acc8a4364a63); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
 | qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
 | sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
 
