@@ -17,6 +17,7 @@
 | 06/12/2026 | manhã (pub. 06:30) | Compactação do solo pode tirar 1/3 da colheita (Canal Rural / FAO) | biblioteca/soja-colheita-1 | sem aprovação até 06:30, não publicado | |
 | 06/12/2026 | extraordinária (~14:05) | Fethab 2: projeto quer prorrogar até 2028 (Canal Rural MT; fatos pela busca, matéria bloqueada na rede) | unsplash/4-caminhao-grao | publicado em todas as redes (aprovado pelo Gino: "Em todas as redes") | Story IG 18057660773597729 · Story FB post 2043031613029069 |
 | 06/12/2026 | reel extraordinário | Reel Fethab 2 | unsplash/4-caminhao-grao | publicado ~14:05 | IG https://www.instagram.com/reel/DgnbPgOhvzX/ · TikTok job 9907eb0bf9db4337a7a46dbfe54a2778 · LinkedIn Gino https://www.linkedin.com/feed/update/urn:li:ugcPost:7535399685931503616/ · LinkedIn Arato urn:li:ugcPost:7535400025762480128 · FB Reel 1494933203703982_122095135131580415 |
+| 08/12/2026 | feed extra (pub. ter 12:00) | Carrossel Fethab 2 e custo por saca (post04), IG + FB, sem impulsionar | post04 | aprovado pelo Gino em 06/12, agendado (send_later trig_01KfenWzWBWcZEaS6VyRxeXo) | |
 
 ## Comentários
 _(nenhum até 06/12/2026, rodada da manhã)_
