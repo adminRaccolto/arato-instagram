@@ -28,6 +28,12 @@ function cenasDaNoticia(arq) {
   // Tempo de leitura (pedido do Gino em 06/12/2026: "dar mais tempo para a leitura de cada página"):
   // ~13 caracteres por segundo + 1,5 s de folga; mínimo 4,5 s, máximo 9 s por tela.
   const dur = t => Math.min(9, Math.max(4.5, 1.5 + t.replace(/<[^>]+>|\*/g, '').length * 0.075));
+  // Reel da grade semanal: JSON com "cenas" [{foto, pos?, texto, tipo?}] (sem fonte de notícia).
+  if (st.cenas) {
+    const cs = st.cenas.map((c, i) => ({ foto: c.foto, pos: c.pos || 'center', tipo: c.tipo || (i === 0 ? 'gancho' : 'legenda'), texto: c.texto, dur: c.dur || dur(c.texto), fonte: c.fonte }));
+    cs.push({ final: true, dur: 3.5 });
+    return cs;
+  }
   const fonte = `${st.fonte} · ${st.data}`;
   const cenas = [{ foto: st.foto, pos: st.pos, dur: dur(st.titulo), tipo: 'gancho', texto: st.titulo, fonte }];
   for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: st.foto, pos: st.pos, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });

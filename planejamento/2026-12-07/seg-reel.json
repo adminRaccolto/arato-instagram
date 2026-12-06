@@ -1,0 +1,27 @@
+{
+ "cenas": [
+  {
+   "foto": "unsplash/1-produtor-lavoura",
+   "pos": "50% 40%",
+   "texto": "Quanto custou *cada saca* que você colheu?"
+  },
+  {
+   "foto": "unsplash/3-papeis",
+   "texto": "Se você abriu *3 planilhas* para responder, você não sabe."
+  },
+  {
+   "foto": "unsplash/p2-escritorio-noite",
+   "pos": "50% 30%",
+   "texto": "O custo está espalhado: *na nota, no estoque e no financeiro.*"
+  },
+  {
+   "foto": "unsplash/2-colheitadeira",
+   "texto": "E a conta *nunca fecha* no mesmo lugar."
+  },
+  {
+   "foto": "unsplash/6-por-do-sol",
+   "pos": "60% 50%",
+   "texto": "Na semana do fechamento do ano, isso é *dinheiro vazando.*"
+  }
+ ]
+}

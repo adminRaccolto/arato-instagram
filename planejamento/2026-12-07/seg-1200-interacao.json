@@ -1,0 +1,12 @@
+{
+ "foto": "unsplash/dc-celular-lavoura",
+ "pos": "30% 40%",
+ "tag": "Enquete",
+ "titulo": "Você sabe seu *custo por saca* hoje?",
+ "opcoes": [
+  "A) Sei exato",
+  "B) Tenho uma ideia",
+  "C) Não sei"
+ ],
+ "cta": "Responda A, B ou C no Direct 👉"
+}

@@ -25,6 +25,17 @@ posts.post02 = [
     chips: [['#3B82C4', '<b>Azul:</b> o sistema fez sozinho'], [M, '<b>Mostarda:</b> você fez, com um clique']] },
 ];
 
+// Semana 07/12: carrossel educativo de quarta (roteiro do Gino).
+posts.post05 = [
+  { foto: 'dc-clareira', pos: '50% 50%', titulo: 'Lucro por talhão *em 5 passos.*', apoio: 'O passo 3 é onde quase todo mundo erra. Arraste 👉' },
+  { foto: '3-papeis', pos: '50% 50%', titulo: '1. Lance tudo *uma vez só.*', apoio: 'Nota, estoque e financeiro no mesmo lugar. Informação digitada três vezes vira três números diferentes.' },
+  { foto: 'p2-escritorio-noite', pos: '50% 30%', titulo: '2. Separe custo *direto e indireto.*', apoio: 'Direto: semente, adubo, defensivo de cada talhão. Indireto: máquina, mão de obra, administração.' },
+  { foto: '2-colheitadeira', pos: '45% 50%', titulo: '3. *Rateie* o indireto por talhão.', apoio: 'Quem joga tudo na fazenda inteira esconde o talhão que dá prejuízo atrás do que dá lucro.' },
+  { foto: '4-caminhao-grao', pos: '55% 50%', titulo: '4. Confronte com a *receita da venda.*', apoio: 'O preço que você realmente vendeu, contrato a contrato, e não a cotação do dia.' },
+  { foto: '1-produtor-lavoura', pos: '50% 40%', titulo: '5. Olhe *margem*, não produção.', apoio: 'Colher mais não garante lucro. Margem por talhão mostra onde investir e onde cortar.' },
+  { foto: '6-por-do-sol', pos: '60% 50%', final: true, titulo: 'Quer o *custo por talhão* sem planilha?', apoio: 'Comente CUSTO que a gente te mostra como fica no Arato.' },
+];
+
 // Extra 08/12/2026: Fethab 2 e o custo por saca (contexto, sem valores; sem citar pessoas).
 posts.post04 = [
   { foto: '4-caminhao-grao', pos: '55% 50%', titulo: 'Fethab 2 ia acabar em 31/12. *Quanto ele pesa na sua saca?*', apoio: 'O que está em jogo na Assembleia de MT e o que muda no seu custo. Arraste 👉' },
