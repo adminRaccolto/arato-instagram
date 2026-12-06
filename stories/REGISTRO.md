@@ -20,5 +20,18 @@
 | 08/12/2026 | feed extra (pub. ter 12:00) | Carrossel Fethab 2 e custo por saca (post04), IG + FB, sem impulsionar | post04 | aprovado pelo Gino em 06/12, agendado (send_later trig_01KfenWzWBWcZEaS6VyRxeXo) | |
 | 06/12/2026 | tarde (pub. 18:30) | Ciclone: temporal no Sul, 38 °C no Centro-Oeste (Canal Rural) | unsplash/dc-tempestade | publicado às 18:30 (aprovado pelo Gino): Story IG + FB + vídeo TikTok | Story IG 17999493768058473 · Story FB post 1149791454453010 · TikTok job 0fcb67b9253e47df967aaa7490f78a6f |
 
+## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
+| Quando | Peça | Onde | Status | ids |
+|---|---|---|---|---|
+| seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | agendado | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
+| seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | agendado | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
+| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | Story agendado; **vídeo aguardando o ok do Gino** | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
+| ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
+| qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
+| qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
+| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | Story agendado; **vídeo aguardando o ok do Gino** | trig_01F22YVgAn4gPu9k9bpRmKBy |
+| qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
+| sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
+
 ## Comentários
 _(nenhum até 06/12/2026, rodada da tarde)_
