@@ -29,7 +29,7 @@
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
 | qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
-| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG a agendar na HeyGen (asset da5bb6c266d947e3bbd8acc8a4364a63); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
+| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG agendado na HeyGen (job 56e62c60bddf4d63b80174b5d9914023, asset da5bb6c266d947e3bbd8acc8a4364a63); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
 | qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
 | sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
 
