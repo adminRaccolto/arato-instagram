@@ -66,21 +66,26 @@ O LinkedIn premia texto bom, opinião embasada e consistência. Vídeo de notíc
 3. LinkedIn do Gino: topa **1 texto de análise por semana** (eu escrevo, você aprova)?
 4. LinkedIn do Arato: a frequência de 2 a 3 posts por semana está boa?
 
-## Instagram + Facebook: pedido do Gino (05/12/2026), em ajuste
-- Reels "problemas que o Arato resolve": 3 por semana às 05:30 (1 deles em carrossel).
-- Stories de notícia: 3 por dia, às 05:30, 12:00 e 19:00.
-- Clone digital (HeyGen): 2 por semana, 1 de gestão do agro e 1 do Arato.
-- **Sábado: + 1 Reel do Arato** (pedido em 05/12).
+## Instagram + Facebook: DIRETRIZ DO GINO (06/12/2026), substitui as propostas acima para IG + FB
+Imagem original: `planejamento/diretriz-ig-fb-2026-12-06.jpg`.
 
-| Dia | 05:30 | 12:00 | 19:00 |
-|---|---|---|---|
-| Seg | Reel "problema" + Story | Story | Story |
-| Ter | Clone (gestão) + Story | Story | Story |
-| Qua | Carrossel "problema" + Story | Story | Story |
-| Qui | Clone (Arato) + Story | Story | Story |
-| Sex | Reel "problema" + Story | Story | Story |
-| Sáb | **Reel do Arato** + Story | Story | Story |
-| Dom | Story | Story | Story |
+| Dia | 05:30 | 12:00 |
+|---|---|---|
+| Seg | **Reel "Problema"** + Story gancho: abre a dor da semana | Story interação: enquete sobre a dor da manhã |
+| Ter | **Clone (gestão)** + Story gancho: tema de gestão em alta, com ângulo Arato | Story interação: quiz / caixa de perguntas sobre o tema |
+| Qua | **Carrossel educativo** + Story gancho: capa/resumo do carrossel | Story interação: mini-aula em 3 frames aprofundando 1 slide |
+| Qui | **Clone (Arato)** + Story gancho: remake do conteúdo que já bombou | Story interação: enquete "antes × depois" |
+| Sex | **Reel "Problema resolvido na tela"** + Story gancho: dor na abertura, solução no mesmo vídeo | Story interação: caixa de perguntas "qual sua maior dor de gestão hoje?" |
+| Sáb | — | **Story único:** melhor momento/bastidor da semana, agendado |
+| Dom | — | **Story único:** frase/ensinamento leve + enquete para aquecer a segunda |
 
-Pendente de confirmação: (1) Story das 05:30 produzido na noite anterior; (2) fim do Reel diário de notícia;
-(3) Reels de "problema" partindo da dor do produtor (equilíbrio produto × contexto da CARTILHA).
+Volume por semana: 5 posts de feed (2 Reels "problema", 2 clone, 1 carrossel) e 12 Stories.
+
+### Pontos em aberto (para confirmar com o Gino)
+1. **Notícias:** os Stories de notícia (3×/dia) e as rodadas 06:38/12:38/16:38 saem da rotina? Se sim, desligar a tarefa "rodada de notícias".
+2. **Figurinhas interativas** (enquete, quiz, caixa de perguntas) **não podem ser publicadas pela API** (CARTILHA §15.3).
+   Proposta: eu deixo o Story de interação pronto (arte + texto da figurinha) e agendo o resto; o Gino posta a figurinha pelo app (1 min),
+   **ou** a interação vira "responda no Direct" / "comenta aqui", que a API publica sozinha.
+3. **Produção e aprovação:** tudo produzido e aprovado **em lote no domingo à noite** (planejamento semanal) e agendado. O Story de sábado (bastidor) depende de material do Gino.
+4. **Clone (Arato) de quinta, "remake do que já bombou":** usar o relatório semanal (Windsor) para escolher o conteúdo de melhor desempenho.
+5. TikTok e LinkedIn: planejamento separado, ainda a definir.
