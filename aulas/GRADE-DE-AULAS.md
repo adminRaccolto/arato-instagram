@@ -41,6 +41,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⏳ |
 | 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⏳ |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ⏳ |
+| 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
 | 22 | Máquinas no dia a dia | Abastecimento de Máquinas; Manutenções; Custos por Máquina | ⏳ |
 
 ## Bloco 3. Compras, notas e estoque
