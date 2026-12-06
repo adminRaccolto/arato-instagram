@@ -1,7 +1,7 @@
 # Demonstração do Arato (15 min): texto da locução
 > Voz do Gino (HeyGen). Abertura e fecho com o clone em vídeo; no meio, tela do Arato (layout novo) com a mesma voz.
 > Conta demo "Bruno Palmares - DEMO" · Fazenda Santa Rita, Sorriso/MT · selo "EXEMPLO · dados fictícios".
-> Ritmo-alvo: cerca de 140 palavras por minuto. **Status: rascunho para aprovação do Gino (06/12/2026).**
+> Ritmo-alvo: cerca de 140 palavras por minuto. **Status: revisado com as respostas do Gino (06/12/2026); aguardando o "pode gravar".**
 > Regra da Cartilha: só aparece na tela o que existe e está ligado na conta demo. IBS/CBS: mostrar o preparo, sem prometer crédito.
 
 ---
@@ -58,13 +58,17 @@ Em poucos segundos, a IA preencheu o credor, o valor de seis milhões, a taxa de
 Eu confiro, salvo, e as parcelas já estão no contas a pagar e no fluxo de caixa.
 O mesmo vale para apólice de seguro e outros contratos. Aquele contrato de trinta páginas vira informação em segundos.
 
-## 7:00 · Campo: App Campo e WhatsApp · ~75 s
+## 7:00 · Campo: App Campo e WhatsApp · ~90 s
 O custo nasce no talhão, no dia da operação.
 Aqui o plantio da soja: talhão, semente, dose, área. Ao salvar, o estoque de semente baixa e o custo cai no talhão certo.
 A pulverização: escolho os talhões, a calda, a dose por hectare. O Arato calcula o produto usado e apropria o custo de cada área.
 E quem está no campo não precisa vir ao escritório.
 Pelo App Campo, no celular, o operador lança a aplicação, o abastecimento e a chuva, até sem sinal, e sincroniza quando conecta.
-O escritório vê na hora.
+E tem mais: o Arato atende pelo WhatsApp.
+Tirou foto da nota fiscal no balcão da revenda? Manda no WhatsApp, e ela é lançada.
+Prefere falar? Manda um áudio: "abasteci o trator 3 com 200 litros". Ou escreve, do jeito que você fala.
+E o mesmo WhatsApp é o seu suporte e o seu ajudante de implantação, a qualquer hora.
+O escritório vê tudo na hora.
 
 ## 8:15 · Colheita · ~60 s
 Chegou a colheita.
@@ -78,12 +82,12 @@ Agora a pergunta que todo produtor faz: quanto da minha safra eu já vendi?
 Aqui estão os contratos de venda de grãos, com comprador, preço, quantidade e entregas.
 E o arrendamento: o contrato de sacas por hectare vira compromisso em grãos automaticamente. Você não esquece que seis mil sacas desse talhão já têm dono.
 Na posição de comercialização, num só quadro: quanto foi colhido, quanto está vendido, quanto está comprometido e quanto está livre para vender.
-E com a proteção de margem, você vê o preço que garante o seu lucro antes de fechar negócio.
 
 ## 10:30 · Logística · ~45 s
 Vendeu, tem que entregar com o documento certo.
-Da venda por contrato sai a nota fiscal eletrônica, já com a transportadora e o veículo cadastrados.
-O Arato controla as transportadoras, o CT-e, o MDF-e, o acerto de frete com o caminhoneiro autônomo e a expedição de cada carga.
+A venda por contrato puxa o comprador, o preço e o saldo do contrato para a nota fiscal eletrônica.
+Você cadastra as suas transportadoras e os veículos uma vez, e eles vêm prontos para a nota, o CT-e e o MDF-e.
+O Arato faz também o acerto de frete com o caminhoneiro autônomo e acompanha a expedição e as cargas em trânsito.
 Do armazém ao comprador, tudo rastreado.
 
 ## 11:15 · Financeiro · ~60 s
@@ -118,9 +122,9 @@ Arato. Da lavoura ao caixa.
 **Cartão final:** "Comece o teste de 14 dias, gratuito, sem cartão" · arato.agr.br · "Ou fale com um consultor: (65) 9 9288-5434 · contato@raccolto.com.br" · @raccolto.gestao · "Da lavoura ao caixa."
 
 ---
-### Pontos a confirmar com o Gino antes de gravar
-1. **App Campo offline** ("até sem sinal"): confirmar que o app sincroniza depois.
-2. **Proteção de margem / Hedge:** o menu ainda não aparece na conta demo. Sem isso, a frase sai do bloco.
-3. **CT-e, MDF-e e acerto de frete:** só mostrar telas com dado; se não houver emissão na conta demo, mostrar só cadastros e lista.
-4. **WhatsApp no campo:** o roteiro aprovado cita WhatsApp; deixei só o App Campo até confirmar se existe lançamento pelo WhatsApp.
-5. **Conciliação bancária:** precisa de extrato de exemplo importado na conta demo.
+### Respostas do Gino (06/12/2026)
+1. App Campo funciona sem sinal e sincroniza depois: **mantido**.
+2. Hedge/proteção de margem: **fala retirada**.
+3. CT-e, MDF-e e acerto de frete sem emissão na conta demo: a tela mostra **cadastro de transportadoras e veículos, venda por contrato e as listas** (sem emitir documento).
+4. WhatsApp existe: lançamento por **foto de NF, áudio e texto**, além de **suporte e ajudante de implantação**. Entrou no bloco Campo.
+5. Conciliação bancária: criar **extrato fictício** (OFX) com os pagamentos já lançados na conta demo.
