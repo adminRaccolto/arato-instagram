@@ -17,7 +17,7 @@ Todas disparam no **chat fixo "Arato · Aprovações"** (`session_01MKZCcXZD4CAj
 O Gino aprova tudo nesse mesmo chat.
 | Tarefa | Quando (Brasília) | ID |
 |---|---|---|
-| Arato - rodada de noticias (chat aprovacoes) | 06:38, 12:38, 16:38 todos os dias | trig_01CijwNWLKJYEzAxAn3WpUDV |
+| Arato - rodada de noticias (chat aprovacoes) | 04:38 e 16:38 todos os dias (pub. 06:30 e 18:30; desde 06/12) | trig_01CijwNWLKJYEzAxAn3WpUDV |
 | Arato - planejamento semanal (chat aprovacoes) | domingo 19:35 | trig_01Ufa3hXgjNCUX3UNpSpProV |
 | Arato - relatorio semanal (chat aprovacoes) | segunda 07:38 | trig_01Gb9eky836vGAsyWyFFMkfz |
 As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_011ayvcwus4jhcdKP9WRJvRz, trig_01KW5DW9aqBnYJfFr7bbvL3t, trig_017VALr2xynq8o59128sdoVx.
