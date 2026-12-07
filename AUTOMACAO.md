@@ -37,6 +37,13 @@ As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_01
 Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
 chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
 
+## Collab no Instagram (pedido do Gino, 07/12/2026)
+- **Carrosséis e posts de imagem** do feed do Arato saem em Collab com **@ginomigotto** e **@raccolto.consultoria**:
+  Windsor `create_carousel_post` / `create_image_post` com `collaborators: ["ginomigotto", "raccolto.consultoria"]`.
+  Os dois perfis precisam aceitar o convite pelo app (avisar o Gino a cada post). Se o Instagram recusar, publicar sem e avisar.
+- **Reels e Stories**: a API não aceita coautores. Reels via HeyGen/Windsor saem sem Collab (o Gino decide se marca os perfis ou adiciona pelo app).
+- Post com crítica política: perguntar ao Gino antes de colocar a Raccolto como coautora.
+
 ## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
 | Rodada (disparo) | Publicação | Onde |
 |---|---|---|
