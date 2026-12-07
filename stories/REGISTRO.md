@@ -20,7 +20,7 @@
 | 08/12/2026 | feed extra (pub. ter 12:00) | Carrossel Fethab 2 e custo por saca (post04), IG + FB, sem impulsionar | post04 | aprovado pelo Gino em 06/12, agendado (send_later trig_01KfenWzWBWcZEaS6VyRxeXo) | |
 | 06/12/2026 | tarde (pub. 18:30) | Ciclone: temporal no Sul, 38 °C no Centro-Oeste (Canal Rural) | unsplash/dc-tempestade | publicado às 18:30 (aprovado pelo Gino): Story IG + FB + vídeo TikTok | Story IG 17999493768058473 · Story FB post 1149791454453010 · TikTok job 0fcb67b9253e47df967aaa7490f78a6f |
 
-| 07/12/2026 | manhã (pub. 06:30) | Frete subiu em 93% das rotas do Centro-Oeste (Canal Rural / Conab) | biblioteca/soja-colheita-2 | aguardando aprovação (Story IG + FB) | |
+| 07/12/2026 | manhã (pub. 06:30) | Frete subiu em 93% das rotas do Centro-Oeste (Canal Rural / Conab) | biblioteca/soja-colheita-2 | publicado às ~07:25 (aprovado pelo Gino depois das 06:30) | Story IG 17931092907449024 · Story FB 1355981466585972 |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 | Quando | Peça | Onde | Status | ids |
