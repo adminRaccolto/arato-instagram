@@ -25,7 +25,7 @@
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 | Quando | Peça | Onde | Status | ids |
 |---|---|---|---|---|
-| seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | agendado | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
+| seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | **publicado 05:30**: Reel IG https://www.instagram.com/reel/DgpAOfJou7G/ · Reel FB 1494933203703982_122095553643580415 · Story IG 17969861012980709 · Story FB 1923383208471453 | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
 | seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | agendado | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
 | ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG agendado na HeyGen (job 226c53daba414ee18bcba55b3490b220, asset 0f8e912e70154e6ca7605ddf04c55d0e); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
