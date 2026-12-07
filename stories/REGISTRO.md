@@ -29,7 +29,7 @@
 | Quando | Peça | Onde | Status | ids |
 |---|---|---|---|---|
 | seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | **publicado 05:30**: Reel IG https://www.instagram.com/reel/DgpAOfJou7G/ · Reel FB 1494933203703982_122095553643580415 · Story IG 17969861012980709 · Story FB 1923383208471453 | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
-| seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | 12:00 **publicado** (Story IG 18138077803767801 · FB 2363393791243235); 19:00 agendado | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
+| seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | 12:00 **publicado** (Story IG 18138077803767801 · FB 2363393791243235); 19:00 **publicado** (Story IG 18145918510719757 · FB 1111305865279791) | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
 | ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG (versão com gancho) sai pelo Windsor no lembrete das 05:30, com marcação de @ginomigotto e @raccolto.consultoria (HeyGen job 6108290b… cancelado, asset ae64996eb20b467799b24ce37396499e; job antigo 226c53da… cancelado); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
