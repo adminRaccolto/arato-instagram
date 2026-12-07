@@ -46,6 +46,8 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
 - **Stories**: sem Collab (a API não aceita).
 - Post com crítica política: perguntar ao Gino antes de colocar a Raccolto como coautora.
 
+> ⏳ **Trilha dos vídeos** (Gino, 07/12): a trilha sintética precisa melhorar. Manter por enquanto; explorar alternativas (trilhas livres de direitos) depois.
+
 ## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
 | Rodada (disparo) | Publicação | Onde |
 |---|---|---|
