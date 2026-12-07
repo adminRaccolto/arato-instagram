@@ -17,7 +17,7 @@ Todas disparam no **chat fixo "Arato · Aprovações"** (`session_01MKZCcXZD4CAj
 O Gino aprova tudo nesse mesmo chat.
 | Tarefa | Quando (Brasília) | ID |
 |---|---|---|
-| Arato - rodada de noticias (chat aprovacoes) | 04:38 e 16:38 todos os dias (pub. 06:30 e 18:30; desde 06/12) | trig_01CijwNWLKJYEzAxAn3WpUDV |
+| Arato - rodada de noticias (chat aprovacoes) | 16:38 (pub. 18:30) e 21:38 (aprovação até 22:00, pub. 06:30 do dia seguinte); desde 07/12 | trig_01CijwNWLKJYEzAxAn3WpUDV |
 | Arato - planejamento semanal (chat aprovacoes) | domingo 19:35 | trig_01Ufa3hXgjNCUX3UNpSpProV |
 | Arato - relatorio semanal (chat aprovacoes) | segunda 07:38 | trig_01Gb9eky836vGAsyWyFFMkfz |
 As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_011ayvcwus4jhcdKP9WRJvRz, trig_01KW5DW9aqBnYJfFr7bbvL3t, trig_017VALr2xynq8o59128sdoVx.
@@ -40,7 +40,7 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
 ## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
 | Rodada (disparo) | Publicação | Onde |
 |---|---|---|
-| manhã (04:38) | **06:30** | Story no Instagram + Story na página do Facebook |
+| noite (21:38, aprovação até 22:00) | **06:30 do dia seguinte** | Story no Instagram + Story na página do Facebook (+ resumo das peças da grade das 05:30 do dia seguinte, para o Gino confirmar) |
 | tarde (16:38) | **18:30** | Story no Instagram + Story na página do Facebook (+ vídeo no TikTok) |
 Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story` com a mesma imagem.
 
