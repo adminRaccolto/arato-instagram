@@ -22,6 +22,8 @@
 
 | 07/12/2026 | manhã (pub. 06:30) | Frete subiu em 93% das rotas do Centro-Oeste (Canal Rural / Conab) | biblioteca/soja-colheita-2 | publicado às ~07:25 (aprovado pelo Gino depois das 06:30) | Story IG 17931092907449024 · Story FB 1355981466585972 |
 
+| 07/12/2026 | tarde (pub. 18:30) | Enxofre −50%, fosfatado não caiu junto (Canal Rural / StoneX) | unsplash/dc-plantadeira | aguardando aprovação (Story IG + FB; vídeo TikTok) | |
+
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
 | Quando | Peça | Onde | Status | ids |
