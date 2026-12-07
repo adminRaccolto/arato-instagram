@@ -41,7 +41,9 @@ chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, res
 - **Carrosséis e posts de imagem** do feed do Arato saem em Collab com **@ginomigotto** e **@raccolto.consultoria**:
   Windsor `create_carousel_post` / `create_image_post` com `collaborators: ["ginomigotto", "raccolto.consultoria"]`.
   Os dois perfis precisam aceitar o convite pelo app (avisar o Gino a cada post). Se o Instagram recusar, publicar sem e avisar.
-- **Reels e Stories**: a API não aceita coautores. Reels via HeyGen/Windsor saem sem Collab (o Gino decide se marca os perfis ou adiciona pelo app).
+- **Reels**: a API não aceita coautores. Decisão do Gino (07/12): **marcar automaticamente** @ginomigotto e @raccolto.consultoria em todo Reel do Instagram.
+  Como a HeyGen não marca perfis, os Reels do Instagram passam a sair pelo **Windsor `create_video_post`** (com `user_tags`) no horário, via lembrete `send_later` (vídeo de avatar: `is_ai_generated: true`). TikTok continua pela HeyGen.
+- **Stories**: sem Collab (a API não aceita).
 - Post com crítica política: perguntar ao Gino antes de colocar a Raccolto como coautora.
 
 ## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
