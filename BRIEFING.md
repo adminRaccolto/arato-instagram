@@ -31,12 +31,13 @@ Windsor.ai (`instagram`, conta id 17841415277073796) publica com `create_carouse
 ## Agendados pela HeyGen (03/12/2026)
 | Quando (Brasília) | Reel | Redes | Jobs HeyGen |
 |---|---|---|---|
-| ter 08/12 11:30 | Dinheiro caro (notícia animada) | Instagram + TikTok | f6102d2209bb4b5180a09b3fb0dce6a4 / 969699925bf84246ac1dc8735c9830e8 |
-| qui 10/12 11:30 | Arato na prática: cadastrando o produtor | Instagram + TikTok | c039a3f6cc804d9aa3e6de2d83f8b8bd / 3734ef6154914b3fb12a8e587ec69ecd |
-| sáb 12/12 10:00 | Produzir mais não garante lucro (avatar) | Instagram | debae3ef43c149d8a6e538490a1ab201 |
+| ter 08/12 11:30 | Dinheiro caro (notícia animada) | TikTok (Instagram CANCELADO em 07/12) | ~~f6102d2209bb4b5180a09b3fb0dce6a4~~ / 969699925bf84246ac1dc8735c9830e8 |
+| qui 10/12 11:30 | Arato na prática: cadastrando o produtor | TikTok (Instagram CANCELADO em 07/12) | ~~c039a3f6cc804d9aa3e6de2d83f8b8bd~~ / 3734ef6154914b3fb12a8e587ec69ecd |
+| sáb 12/12 10:00 | Produzir mais não garante lucro (avatar) | ~~Instagram~~ CANCELADO em 07/12 | ~~debae3ef43c149d8a6e538490a1ab201~~ |
 | qui 10/12 08:00 | Arato na prática: cadastrando o produtor (texto longo) | LinkedIn (perfil do Gino) | 392fa978c4f34d98ba32af80ece01959 |
 | ter 15/12 08:00 | Produzir mais não garante lucro (avatar, "vídeo feito com meu avatar de IA") | LinkedIn (perfil do Gino) | fce562067d5d47ceb06de54f90955281 |
 Conferir com `get_social_post` (job id) depois do horário.
+**07/12:** os 3 Reels do Instagram acima foram cancelados (grade de 06/12 + marcação obrigatória). Os vídeos ficam disponíveis para o planejamento de domingo encaixar na grade, saindo pelo Windsor com `user_tags`: HeyGen video_id `c97962f0812b47e3a8d05eea98c1675e` (Dinheiro caro, `videos/modelo-com-som.mp4`), `eb5863d01d05427f94e02bb7af9a8a4e` (cadastrando o produtor, `aulas/reel-aula01-produtor.mp4`), `366f362179674b48b2b184beb9ef74ac` (Produzir mais, avatar, `aulas/reel-sabado-produzir-mais.mp4`).
 
 ## Publicados
 - **TikTok 1** (teste): Reel "Produzir mais não garante lucro" (avatar + voz nova do Gino), publicado em 03/12/2026 pela HeyGen na conta @arato.agr. Público, comentários/dueto/costura liberados, declarado como IA, marcado como promoção do próprio negócio. Job HeyGen `e781f46f3a5042ab8294174bec05f719`.
