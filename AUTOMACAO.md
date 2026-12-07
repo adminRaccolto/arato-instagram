@@ -138,6 +138,9 @@ Detalhes e imagem original em `PLANEJAMENTO-REDES.md`. Feed e Stories vão para 
 - **Reels "Problema":** partem da dor do produtor e mostram o Arato no final (equilíbrio com a CARTILHA).
 - **Clone:** avatar só em tema técnico/gestão e uso do Arato; nunca opinião ou política. Rotular como IA.
 - **Produção e aprovação em lote** no planejamento de domingo (seção B); tudo agendado.
+- **Grade confirmada pelo Gino em 07/12/2026.** Os roteiros prontos das "Semanas 2, 3 e 4" (14/12 a 05/01: custo de verdade, sucessão, 2027 por números,
+  enquetes de domingo escolhendo o Reel de segunda, CTA por palavra-chave) foram **DESCARTADOS**: não usar. O planejamento de domingo
+  (seção B) cria o conteúdo de cada semana nesta grade, com as regras da CARTILHA (inclusive as capas de 07/12).
 
 ### (Histórico) Grade semanal de Reels aprovada em 03/12/2026, SUBSTITUÍDA em 06/12
 3 Reels por semana, publicados juntos no **Instagram (Reels) e no TikTok** pela HeyGen:
