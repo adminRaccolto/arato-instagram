@@ -53,7 +53,7 @@ Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story
 2. **Escolher 1 notícia** com maior impacto no bolso do produtor de grãos (câmbio, juros, crédito, Plano Safra, frete/diesel, commodities,
    tributação, clima, política econômica). Conferir `stories/REGISTRO.md` para **não repetir tema** do mesmo dia nem do dia anterior.
 3. **Ler a matéria inteira** e anotar fatos e números **com fonte e data**. Nada inventado.
-4. **Montar o Story**: criar `stories/AAAA-MM-DD-slug.json` e rodar `node scripts/render-story.js stories/AAAA-MM-DD-slug.json`.
+4. **Montar o Story** (gancho forte desde 07/12: use `destaque` com o número mais forte da notícia, título curto e no máximo 2 pontos): criar `stories/AAAA-MM-DD-slug.json` e rodar `node scripts/render-story.js stories/AAAA-MM-DD-slug.json`.
    - `foto`: escolher em `fotos/biblioteca.json` pelo tema (campo `arquivo`, ex.: `biblioteca/cambio-dolar-1` ou `unsplash/dc-plantadeira`).
      Evitar a mesma foto usada nos últimos 3 Stories (ver REGISTRO).
    - `fonte`: "Fonte: <veículo> / <quem fala>"; `data`: DD/MM/AAAA.

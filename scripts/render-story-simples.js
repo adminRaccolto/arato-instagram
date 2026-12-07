@@ -22,7 +22,7 @@ em{font-style:normal;color:${M}}
 .logo{position:absolute;top:150px;left:80px;height:58px}
 .tag{position:absolute;top:156px;right:80px;font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:${M};color:#0B2D50;padding:10px 20px;border-radius:999px}
 .corpo{position:absolute;left:80px;right:80px;bottom:330px}
-h1{font-family:'Inter Display','Inter';font-weight:900;font-size:96px;line-height:1.03;letter-spacing:-3px}
+h1{font-family:'Inter Display','Inter';font-weight:900;font-size:112px;line-height:1.0;letter-spacing:-3.5px;text-shadow:0 6px 40px rgba(0,0,0,.55)}
 .texto{margin-top:40px;font-size:42px;line-height:1.3;font-weight:500;color:#EEF3F8}
 .op{margin-top:22px;font-size:40px;font-weight:700;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.35);border-radius:22px;padding:22px 30px}
 .ops{margin-top:40px}
