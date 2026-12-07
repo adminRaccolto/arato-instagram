@@ -23,15 +23,16 @@
 | 07/12/2026 | manhã (pub. 06:30) | Frete subiu em 93% das rotas do Centro-Oeste (Canal Rural / Conab) | biblioteca/soja-colheita-2 | publicado às ~07:25 (aprovado pelo Gino depois das 06:30) | Story IG 17931092907449024 · Story FB 1355981466585972 |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
+> 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
 | Quando | Peça | Onde | Status | ids |
 |---|---|---|---|---|
 | seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | **publicado 05:30**: Reel IG https://www.instagram.com/reel/DgpAOfJou7G/ · Reel FB 1494933203703982_122095553643580415 · Story IG 17969861012980709 · Story FB 1923383208471453 | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
 | seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | agendado | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
-| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG agendado na HeyGen (job 226c53daba414ee18bcba55b3490b220, asset 0f8e912e70154e6ca7605ddf04c55d0e); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
+| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG (versão com gancho) agendado na HeyGen (job 6108290b159943ee900eb54603d9e9c4, asset ae64996eb20b467799b24ce37396499e; job antigo 226c53da… cancelado); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
 | qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
-| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG agendado na HeyGen (job 56e62c60bddf4d63b80174b5d9914023, asset da5bb6c266d947e3bbd8acc8a4364a63); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
+| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG (versão com gancho) agendado na HeyGen (job b49c85af50574562a14427a0abb5d38b, asset 3916468eb4814d05ad561a8bcb445f77; job antigo 56e62c60… cancelado); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
 | qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
 | sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
 
