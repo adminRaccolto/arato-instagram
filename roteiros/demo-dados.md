@@ -34,3 +34,11 @@ Receita R$ 28,0 mi · custos ≈ R$ 15 mi · Soja ≈ R$ 3.000/ha de custo.
   28 pagamentos já baixados + liberação do custeio (R$ 6 milhões, 15/09/2025) + 4 tarifas + 1 IOF.
 - Importado na Conta Movimento — Coop. Centro-Norte: **29 sugestões** e **5 pendentes** (tarifas e IOF, sem lançamento).
   As sugestões ficaram **sem aceitar**, para o vídeo clicar em "Aceitar todas as sugestões" e mostrar as 5 pendências.
+
+## Colheita refeita (07/12/2026)
+- Os 475 romaneios soltos foram estornados e excluídos (lista zerada).
+- 8 colheitas criadas em Produção → Colheita, com os romaneios dentro (todos Confirmados, entrada no Armazém Sede):
+  Soja 25/26: T01 49 rom. 39.346 sc · T02 47 rom. 37.800 sc · T03 45 rom. 36.000 sc · T04 45 rom. 36.300 sc · T05 (arrendado) 43 rom. 34.200 sc.
+  Milho 2ª 2026: T01 85 rom. 68.768 sc · T02 81 rom. 64.800 sc · T03 77 rom. 62.079 sc.
+- **Pendente no sistema:** o card da colheita segue "Aguardando pesagem" e o Finalizar mostra 0,0 sc; o DRE continua com Produção aprovada 0.
+  Colheitas **não finalizadas** até a correção (finalizar agora gravaria produtividade zero).
