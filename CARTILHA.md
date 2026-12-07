@@ -45,6 +45,10 @@ mitiga assim → clareza → Arato (leve) → CTA.*
   - ⚠️ Post político **impulsionado** exige autorização da Meta para "temas sociais, eleitorais ou políticos" (verificação de identidade
     + aviso "Pago por"). Posts ácidos ficam **orgânicos** até essa autorização existir.
 
+### Capas (07/12/2026)
+A capa mostra **o efeito no bolso ou a decisão**, não a manchete. A notícia vira selo e prova. Quatro tipos, alternados: consequência,
+pergunta, oportunidade e solução Arato (esta no máximo 1 por dia e só com função que existe). A capa nunca promete mais do que a matéria diz.
+
 ## 6. Números
 - **Números de mercado e de contexto** (cotação, Selic, câmbio, valor do Plano Safra, diesel etc.): **usar**, sempre com **fonte e data**.
 - **Números fictícios** para exemplificar a operação: **somente quando o Gino pedir explicitamente.**

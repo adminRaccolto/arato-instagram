@@ -1,6 +1,6 @@
 // Story de notícia (1080x1920) no padrão da marca. Voz: Arato (notícia que replica/desdobra fato), com fonte e data.
 // Uso: node scripts/render-story.js stories/AAAA-MM-DD-slug.json  → gera o .jpg ao lado do .json
-// JSON: { foto, pos, fonte, data, destaque? (número grande, ex. "93%"), titulo (*mostarda*), pontos: [máx. 2], clareza, hashtags?: [..] }
+// JSON: { foto, pos, fonte, data, selo? (a notícia em 2-4 palavras, ex. "Crise dos fosfatados"; padrão "Notícia"), capa? (tipo: consequencia|pergunta|oportunidade|solucao), destaque? (número grande, ex. "93%"), titulo (*mostarda*), pontos: [máx. 2], clareza, hashtags?: [..] }
 // Gancho forte (pedido do Gino, 07/12/2026): número/título grande no alto da tela, lido no primeiro olhar.
 // Stories via API não têm legenda: hashtags vão escritas na imagem.
 const { chromium } = require('playwright');
@@ -21,7 +21,7 @@ em{font-style:normal;color:${M}}
 .foto{position:absolute;inset:0;background:url(${uri('fotos/' + (s.foto.includes('/') ? s.foto : 'unsplash/' + s.foto) + '.jpg', 'jpeg')}) ${s.pos || 'center'}/cover;filter:saturate(1.15) contrast(1.05)}
 .sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,22,40,.75) 0%,rgba(6,22,40,.45) 30%,rgba(6,22,40,.55) 48%,rgba(6,22,40,.94) 60%,rgba(6,22,40,.98) 100%)}
 .logo{position:absolute;top:150px;left:80px;height:58px}
-.tag{position:absolute;top:156px;right:80px;font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:${M};color:#0B2D50;padding:10px 20px;border-radius:999px}
+.tag{position:absolute;top:156px;right:80px;max-width:640px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:${M};color:#0B2D50;padding:10px 20px;border-radius:999px}
 .corpo{position:absolute;left:80px;right:80px;bottom:300px}
 .gancho{position:absolute;left:80px;right:80px;top:300px}
 .destaque{font-family:'Inter Display','Inter';font-weight:900;font-size:230px;line-height:.9;letter-spacing:-8px;color:${M};text-shadow:0 8px 50px rgba(0,0,0,.5)}
@@ -37,7 +37,7 @@ li:before{content:'';position:absolute;left:0;top:15px;width:14px;height:14px;bo
 .tags{margin-top:14px;font-size:28px;font-weight:600;color:#C9921B}
 </style></head><body>
 <div class="foto"></div><div class="sombra"></div>
-<img class="logo" src="${LOGO}"><div class="tag">Notícia</div>
+<img class="logo" src="${LOGO}"><div class="tag">${s.selo || 'Notícia'}</div>
 <div class="gancho">
   ${s.destaque ? `<div class="destaque">${s.destaque}</div>` : ''}
   <h1>${md(s.titulo)}</h1>

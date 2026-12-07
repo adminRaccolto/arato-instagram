@@ -69,6 +69,13 @@ Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story
      Evitar a mesma foto usada nos últimos 3 Stories (ver REGISTRO).
    - `fonte`: "Fonte: <veículo> / <quem fala>"; `data`: DD/MM/AAAA.
    - `titulo`: curto, com a palavra-chave entre `*asteriscos*` (vira mostarda).
+   - **Capa (aprovada pelo Gino em 07/12/2026):** o `titulo` fala do **efeito na fazenda ou da decisão**, não da notícia. A notícia vai no
+     `selo` (2 a 4 palavras, ex.: "Crise dos fosfatados"), que aparece no topo do Story e do vídeo. Alternar 4 tipos (campo `capa`):
+     `consequencia` ("Seu adubo da próxima safra vai pesar mais"), `pergunta` ("Você sabe quanto o dólar de hoje mudou sua dívida?"),
+     `oportunidade` ("Janela para travar preço pode estar abrindo") e `solucao` ("Saiba quanto o adubo pesa em cada saca antes de comprar",
+     depois a notícia como contexto e como o Arato mostra isso). `solucao`: **no máximo 1 por dia** e **só com função que já existe no Arato**.
+     Regras: a capa precisa caber no que a matéria diz (sem exagero nem número fora da matéria); em notícia ruim (crise, quebra, RJ),
+     a solução fala da decisão, nunca "aproveite a crise"; não repetir o tom de alarme em capas seguidas.
    - `pontos`: 2 ou 3 fatos da matéria, com números do mercado quando houver.
    - `clareza`: 1 frase ligando o fato a "quem conhece o próprio negócio decide melhor" (sem prometer função que o Arato não tem).
    - **Sem hashtags** no Story.
