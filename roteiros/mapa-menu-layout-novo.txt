@@ -1,0 +1,140 @@
+Cadastros > Cadastros — Entidades > Pessoas e Entidades => cadastros?tab=pessoas
+Cadastros > Cadastros — Entidades > Produtores => cadastros?tab=produtores
+Cadastros > Cadastros — Entidades > Fazendas e Talhões => cadastros?tab=fazendas
+Cadastros > Cadastros — Entidades > Funcionários => cadastros?tab=funcionarios
+Cadastros > Cadastros — Entidades > Empresas => cadastros?tab=empresas
+Cadastros > Cadastros — Entidades > Imóveis Urbanos => cadastros?tab=imoveis_urbanos
+Cadastros > Cadastros — Agrícola > Catálogo de Insumos => cadastros?tab=insumos
+Cadastros > Cadastros — Agrícola > Produtos Agrícolas => cadastros?tab=produtos
+Cadastros > Cadastros — Agrícola > Itens Gerais => cadastros?tab=itens
+Cadastros > Cadastros — Agrícola > Depósitos & Armazéns => cadastros?tab=depositos
+Cadastros > Cadastros — Agrícola > Combustíveis & Bombas => cadastros?tab=combustivel
+Cadastros > Cadastros — Agrícola > Grupos de Insumos => cadastros?tab=grupos_insumo
+Cadastros > Cadastros — Agrícola > Culturas => cadastros?tab=culturas
+Cadastros > Cadastros — Agrícola > Princípios Ativos (BOT) => cadastros?tab=principios_ativos
+Cadastros > Cadastros — Agrícola > Unidades de Medida => cadastros?tab=unidades_medida
+Cadastros > Cadastros — Patrimônio > Máquinas e Veículos => cadastros?tab=maquinas
+Cadastros > Cadastros — Patrimônio > Benfeitorias => cadastros?tab=benfeitorias
+Cadastros > Cadastros — Patrimônio > Bens (Alienação) => cadastros?tab=bens
+Cadastros > Cadastros — Financeiro > Contas Bancárias => cadastros?tab=contas_bancarias
+Cadastros > Cadastros — Financeiro > Centros de Custo => cadastros?tab=centros_custo
+Cadastros > Cadastros — Financeiro > Histórico Fiscal (CFOPs) => cadastros?tab=historico_fiscal
+Cadastros > Cadastros — Financeiro > Formas de Pagamento => cadastros?tab=formas_pagamento
+Comercial & Logística > Pedido de Compras => compras
+Comercial & Logística > Estoque > Transferência entre Fazendas => estoque/transferencias
+Comercial & Logística > Estoque > Romaneios de Terceiros => relatorios/romaneios?aba=entrada
+Comercial & Logística > ⚡ Ligar / Desligar SIEG => configuracoes/automacoes
+Comercial & Logística > Comercialização > Contratos de Grãos => contratos
+Comercial & Logística > Comercialização > Migração de NF entre Contratos => contratos/migrar-nf
+Comercial & Logística > Comercialização > Compromissos em Grãos => contratos/compromissos-graos
+Comercial & Logística > Comercialização > Compra de Terra => contratos/compra-terra
+Comercial & Logística > Comercialização > Contratos de Arrendamento => contratos/arrendamento
+Comercial & Logística > Expedição > Expedição de Grãos => expedicao
+Comercial & Logística > Expedição > Cargas em Trânsito => expedicao?aba=transito
+Comercial & Logística > Expedição > Romaneios de Saída => relatorios/romaneios?aba=saida
+Comercial & Logística > Fretes e Transporte > Acerto de Frete (TAC) => transporte/acerto-frete
+Comercial & Logística > Fretes e Transporte > CT-e — Conhecimento de Transporte => transporte/cte
+Comercial & Logística > Fretes e Transporte > MDF-e — Manifesto de Cargas => transporte/mdfe
+Comercial & Logística > Fretes e Transporte > Transportadoras / Veículos => transporte/cadastros
+Comercial & Logística > Pesagem Avulsa => balanca/pesagem-avulsa
+Comercial & Logística > Relatórios > Pedidos de Compra => relatorios/pedidos-compra
+Comercial & Logística > Relatórios > Entradas Fiscais por Produto => relatorios/compras-produto
+Comercial & Logística > Relatórios > Posição de Insumos => estoque
+Comercial & Logística > Relatórios > Kardex (Ficha de Estoque) => estoque/kardex
+Comercial & Logística > Relatórios > Auditor Fiscal × Físico => estoque/auditoria-fiscal
+Comercial & Logística > Relatórios > Rastreabilidade do Item => estoque/rastreabilidade
+Comercial & Logística > Relatórios > Estoque de Grãos => estoque/graos
+Configurações > Sistema > Parâmetros Fiscais (NF-e) => configuracoes/modulos
+Configurações > Sistema > Operações Fiscais / CFOP => configuracoes/modulos?aba=operacoes
+Configurações > Sistema > Operações Gerenciais => configuracoes/operacoes-gerenciais
+Configurações > Sistema > Plano de Contas => configuracoes/plano-contas
+Configurações > Sistema > Regras de Rateio => configuracoes/rateio
+Configurações > Sistema > Taxas de Referência => configuracoes/financeiras/taxas
+Configurações > Sistema > Contabilidade => configuracoes/contabilidade
+Configurações > Usuários > Usuários e Permissões => configuracoes/usuarios
+Configurações > Usuários > Auditoria => configuracoes/auditoria
+Documentos Fiscais > Painel de Notas => fiscal
+Documentos Fiscais > Entradas > Notas de Fornecedores => fiscal/documentos
+Documentos Fiscais > Entradas > Retornos Recebidos => fiscal/retornos
+Documentos Fiscais > Entradas > Devoluções Recebidas => fiscal?aba=devolucao
+Documentos Fiscais > Entradas > Notas Próprias => fiscal/notas-proprias
+Documentos Fiscais > Saídas > Venda por Contrato => comercial/faturamento?modo=contrato
+Documentos Fiscais > Saídas > Venda Avulsa => comercial/faturamento?modo=avulsa
+Documentos Fiscais > Saídas > Remessas => fiscal/remessas
+Documentos Fiscais > Saídas > Devoluções => comercial/faturamento?modo=devolucao
+Documentos Fiscais > Transporte > CT-e — Conhecimento de Transporte => transporte/cte
+Documentos Fiscais > Transporte > MDF-e — Manifesto de Cargas => transporte/mdfe
+Documentos Fiscais > Classificação > Regras de Classificação Automática => configuracoes/classificacao
+Documentos Fiscais > Classificação > Pendências de Classificação => financeiro/pendencias-nf
+Documentos Fiscais > Relatórios > Processamento de NF e NFS-e => fiscal/relatorio-processamento
+Documentos Fiscais > Relatórios > NFs Canceladas pelo Emitente => fiscal/relatorio-canceladas
+Documentos Fiscais > Relatórios > Entregas Futuras => fiscal/entregas-futuras
+Financeiro > Contas a Pagar / Receber > Contas a Pagar => financeiro/pagar
+Financeiro > Contas a Pagar / Receber > Contas a Receber => financeiro/receber
+Financeiro > Contas a Pagar / Receber > Adiantamentos a Fornecedores => financeiro/adiantamentos
+Financeiro > Contas a Pagar / Receber > Folha de Pagamento => financeiro/folha
+Financeiro > Contas a Pagar / Receber > Previsão de Gastos => financeiro/previsoes
+Financeiro > Contas a Pagar / Receber > Folha de Pagamento — Empresa => empresas/folha
+Financeiro > Tesouraria > Lançamento de Tesouraria => financeiro/tesouraria
+Financeiro > Tesouraria > Operações de Tesouraria => financeiro/tesouraria/operacoes
+Financeiro > Tesouraria > Aplicações Financeiras => financeiro/aplicacoes
+Financeiro > Tesouraria > Conciliação Bancária => financeiro/conciliacao
+Financeiro > Relatórios Financeiros > CP / CR — Contas => financeiro/relatorios?aba=cpcr
+Financeiro > Relatórios Financeiros > Gastos por Classificação => relatorios/financeiro-classificacao
+Financeiro > Relatórios Financeiros > Fluxo de Caixa Previsto => financeiro/relatorios?aba=fluxo&tipo=previsto
+Financeiro > Relatórios Financeiros > Fluxo de Caixa Realizado => financeiro/relatorios?aba=fluxo&tipo=realizado
+Financeiro > Relatórios Financeiros > Posição Bancária => financeiro/relatorios?aba=posicao
+Financeiro > Relatórios Financeiros > Movimentos de Tesouraria => financeiro/relatorios/tesouraria
+Financeiro > Relatórios Financeiros > Endividamento => financeiro/endividamento
+Financeiro > Relatórios Financeiros > Folha de Pagamento => financeiro/folha/relatorios
+Financeiro > Relatórios Financeiros > Posição de Comercialização => financeiro/relatorios?aba=comercializacao
+Financeiro > Complemento Financeiro > Contratos Financeiros => financeiro/contratos
+Financeiro > Complemento Financeiro > Apoio Financeiro => financeiro/apoio
+Financeiro > Complemento Financeiro > Seguros / Apólices => financeiro/seguros
+Financeiro > Complemento Financeiro > Consórcios => financeiro/consorcios
+Financeiro > Cartões de Crédito => financeiro/cartoes
+Fiscal > Controle > Pendências Fiscais => fiscal/pendencias
+Fiscal > Controle > GNRE => fiscal/gnre
+Fiscal > Controle > Certificado Digital => fiscal?aba=certificado
+Fiscal > Controle > Certidões (CND) => fiscal/certidoes
+Fiscal > Obrigações > LCDPR => lcdpr
+Fiscal > Obrigações > Preparação contábil => fiscal/sped-contabil
+Fiscal > Obrigações > eSocial Rural => fiscal/esocial
+Fiscal > Obrigações > IBS / CBS — 2027 => ibs
+Fiscal > Obrigações > Parcerias & Grupos => parcerias
+Fiscal > Obrigações > Operações Fiscais => configuracoes/modulos?aba=operacoes
+Produção > Planejamento > Planejamento de Safra => lavoura/planejamento
+Produção > Planejamento > Safras e Ciclos => cadastros?tab=safras
+Produção > Planejamento > Orçamento Planejado × Realizado => lavoura/planejamento?aba=comparativo
+Produção > Operações de Campo > Plantio => lavoura/plantio
+Produção > Operações de Campo > Adubação de Base => lavoura/adubacao
+Produção > Operações de Campo > Correção de Solo => lavoura/correcao
+Produção > Operações de Campo > Pulverização Terrestre => lavoura/pulverizacao
+Produção > Operações de Campo > Aplicação Aérea => lavoura/aerea
+Produção > Operações de Campo > Tratamento de Sementes => lavoura/tratamento-sementes
+Produção > Monitoramento > Mapa de Talhões => mapa
+Produção > Monitoramento > Recomendações Agronômicas => lavoura/recomendacoes
+Produção > Monitoramento > Pragas & Doenças => lavoura/pragas
+Produção > Monitoramento > Pluviometria => lavoura/pluviometria
+Produção > Colheita > Romaneios de Produção => estoque/romaneio-entrada
+Produção > Colheita > Classificação de Grãos => cadastros?tab=padroes_classificacao
+Produção > Máquinas > Máquinas e Veículos => cadastros?tab=maquinas
+Produção > Máquinas > Abastecimento de Máquinas => estoque/abastecimento
+Produção > Máquinas > Manutenções => relatorios/manutencao
+Produção > Máquinas > Custos por Máquina => relatorios/manutencao?aba=custos
+Produção > Algodão > Safra & Operações => algodao?aba=safra
+Produção > Algodão > Monitoramento de Bicudo => algodao?aba=bicudo
+Produção > Algodão > Colheita & Módulos => algodao?aba=modulos
+Produção > Algodão > Algodoeira / Beneficiamento => algodao?aba=algodoeira
+Produção > Algodão > HVI & Qualidade => algodao?aba=hvi
+Produção > Algodão > Posição de Algodão => algodao?aba=posicao
+Resultados > Resultado Econômico > DRE Agrícola => custos?aba=dre
+Resultados > Resultado Econômico > Margens por Safra => relatorios/dre
+Resultados > Resultado Econômico > DRE por Empresa => financeiro/empresas
+Resultados > Custos > Custos Totais => custos?aba=custostotais
+Resultados > Custos > Custo / ha => custos?aba=custoha
+Resultados > Custos > Regras de Rateio => configuracoes/rateio
+Resultados > Custos > Aplicações por Ciclo => lavoura/relatorios/aplicacoes
+Resultados > Custos > Manutenção de Máquinas => relatorios/manutencao
+Resultados > Desempenho > Produtividade => custos?aba=produtividade
+Resultados > Desempenho > Gastos por Classificação => relatorios/financeiro-classificacao

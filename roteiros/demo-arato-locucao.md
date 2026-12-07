@@ -1,7 +1,7 @@
 # Demonstração do Arato (15 min): texto da locução
 > Voz do Gino (HeyGen). Abertura e fecho com o clone em vídeo; no meio, tela do Arato (layout novo) com a mesma voz.
 > Conta demo "Bruno Palmares - DEMO" · Fazenda Santa Rita, Sorriso/MT · selo "EXEMPLO · dados fictícios".
-> Ritmo-alvo: cerca de 140 palavras por minuto. **Status: revisado com as respostas do Gino (06/12/2026); aguardando o "pode gravar".**
+> Ritmo-alvo: cerca de 140 palavras por minuto. **Status: revisado com as respostas do Gino (06/12/2026); "pode gravar" dado em 07/12/2026; frases ajustadas ao que a conta demo mostra.**
 > Regra da Cartilha: só aparece na tela o que existe e está ligado na conta demo. IBS/CBS: mostrar o preparo, sem prometer crédito.
 
 ---
@@ -38,7 +38,7 @@ A partir daqui, cada número do sistema tem endereço: fazenda, talhão, ciclo.
 
 ## 3:30 · Planejamento · ~60 s
 Antes de plantar, você planeja.
-O orçamento do ciclo por categoria: sementes, fertilizantes, defensivos, operações, arrendamento.
+O orçamento do ciclo por categoria: sementes, fertilizantes e defensivos.
 E durante a safra, o Planejado contra o Realizado: quanto você previu, quanto já gastou e onde está o desvio.
 Estourou defensivo? Você vê em outubro, não em maio, quando não dá mais tempo de corrigir.
 
@@ -81,7 +81,7 @@ E o estoque de grãos já mostra o que entrou, onde está guardado e com que qua
 Agora a pergunta que todo produtor faz: quanto da minha safra eu já vendi?
 Aqui estão os contratos de venda de grãos, com comprador, preço, quantidade e entregas.
 E o arrendamento: o contrato de sacas por hectare vira compromisso em grãos automaticamente. Você não esquece que seis mil sacas desse talhão já têm dono.
-Na posição de comercialização, num só quadro: quanto foi colhido, quanto está vendido, quanto está comprometido e quanto está livre para vender.
+E na posição de comercialização, num só relatório: quanto está contratado, quanto já foi entregue e o saldo de cada contrato.
 
 ## 10:30 · Logística · ~45 s
 Vendeu, tem que entregar com o documento certo.
@@ -91,24 +91,23 @@ O Arato faz também o acerto de frete com o caminhoneiro autônomo e acompanha a
 Do armazém ao comprador, tudo rastreado.
 
 ## 11:15 · Financeiro · ~60 s
-No financeiro, o contas a pagar e o contas a receber andam sozinhos, porque nasceram das notas, dos contratos e do custeio.
+No financeiro, o contas a pagar anda sozinho, porque nasceu das notas, dos contratos e do custeio.
 A conciliação bancária compara o extrato com os lançamentos.
-O fluxo de caixa projetado mostra os próximos meses: o que entra da soja vendida, o que sai do custeio e dos fornecedores.
-E o endividamento mostra todos os contratos bancários, com saldo e vencimentos.
+O fluxo de caixa projetado mostra dia a dia o que vence e quanto sobra na conta.
+E o endividamento mostra todos os contratos bancários, por ano de vencimento.
 Você decide antes de faltar dinheiro, e não depois.
 
 ## 12:15 · Fiscal e IBS/CBS · ~45 s
 O fiscal também está pronto para o que vem.
 A tributação por NCM já tem a classificação tributária da reforma, com as tabelas da Lei Complementar 214 e as regras do Mato Grosso carregadas.
-Antes de transmitir, você vê o espelho da nota.
 E o Arato prepara o Livro Caixa Digital do Produtor Rural, o LCDPR, e controla as certidões.
 A reforma tributária começa em 2027, e o seu sistema já está preparado para o IBS e a CBS.
 
 ## 13:00 · Resultados · ~75 s
 E aqui é onde tudo isso vira decisão.
 O DRE agrícola da safra: receita dos contratos vendidos, custo de cada categoria, margem.
-O custo por hectare e por saca, ciclo a ciclo. Lembra do talhão arrendado? Aqui ele aparece com o custo do arrendamento somado, e você vê se valeu a pena.
-A produtividade por talhão: onde colheu mais, onde colheu menos.
+O custo por hectare e por saca, ciclo a ciclo. E a produtividade de cada ciclo, em sacas por hectare.
+Lembra do talhão arrendado? Na colheita ele fez cinquenta e sete sacas por hectare, o menor da fazenda, e ainda paga dez de arrendamento. Vale a pena renovar?
 Agora você sabe onde ganhou, onde perdeu e o que mudar na próxima safra.
 Aquela pergunta do começo, quanto custou o seu saco de soja, está respondida. Em segundos.
 
