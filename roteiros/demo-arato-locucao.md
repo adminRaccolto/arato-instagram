@@ -25,9 +25,10 @@ Você não precisa procurar o problema. Ele vem até você.
 
 ## 1:40 · Automações e Olívia · ~60 s
 Enquanto você dorme, o Arato trabalha.
-Aqui em Automações estão as rotinas diárias: buscar as notas fiscais emitidas contra o seu CPF ou CNPJ, marcar títulos vencidos, gerar os alertas, atualizar as taxas de referência e fazer o backup.
+Aqui em Automações estão as rotinas: todo dia cedo, ele confere as contas a pagar e a receber, os arrendamentos e o certificado digital que vencem na semana, e te avisa por e-mail.
+Toda segunda-feira chega o resumo financeiro da semana. E as cotações de soja, milho e dólar se atualizam sozinhas.
 E se bater uma dúvida no meio do caminho, você pergunta para a Olívia, a assistente de inteligência artificial do Arato.
-Olha: "como eu lanço o arrendamento em sacas?". Ela responde com o caminho certo no menu, na hora, sem você abrir chamado.
+Olha: "onde eu vejo o custo por hectare da minha safra?". Ela responde com o caminho certo no menu, na hora, sem você abrir chamado.
 
 ## 2:40 · Base em minutos · ~50 s
 Começar é simples, e a implantação é guiada.
