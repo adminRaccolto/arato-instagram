@@ -26,6 +26,8 @@
 
 | 08/12/2026 | noite→manhã (pub. 06:30) | Citi projeta Selic de 13,75% até fim de 2027 (Canal Rural / Citi) | biblioteca/banco-credito-1 | publicado ~07:40 a pedido do Gino ("Posta agora") | Story IG 17934719775422760 · Story FB 1646648893375304 |
 
+| 08/12/2026 | tarde (pub. 18:30) | Margem da soja em área arrendada: 1,8 sc/ha no MT; frete +19% (Canal Rural / Biond Agro) | unsplash/dc-produtor-preocupado | aprovado pelo Gino ("Sim"), agendado 18:30: Story IG + FB (lembrete trig_0134NFXBKjTHeDwLRVMN4oNB) + TikTok | TikTok job ccb740a6226944a8a94a5bfc0fc6c347 · asset baca7b8847d34b26b5e3d285bab3f697 |
+
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
 | Quando | Peça | Onde | Status | ids |
