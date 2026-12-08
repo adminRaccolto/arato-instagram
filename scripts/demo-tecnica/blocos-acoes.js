@@ -158,7 +158,7 @@ module.exports = {
     passos: [
       [0, async h => { await h.menu('Configurações', 'Usuários', 'Usuários e Permissões'); await h.hover(T(h.p, /Administrador/), 1200); await h.menu('Configurações', 'Usuários', 'Auditoria'); }],
       [1, async h => { await h.ir('/configuracoes/automacoes'); for (const x of ['Alertas de Vencimento', 'Relatório Semanal', 'Atualização de Preços', 'Importação Automática SIEG']) await h.hover(x, 1300); }],
-      [2, async h => { await h.click(h.p.locator('img[alt="Olívia"]').last(), 1000); await h.click(h.p.getByTitle('Nova conversa'), 600); const i = h.p.getByPlaceholder('Digite sua dúvida...'); await h.click(i, 300); await i.pressSequentially('Onde eu vejo o custo por hectare da minha safra?', { delay: 30 }); await h.p.keyboard.press('Enter'); }],
+      [2, async h => { await h.click(h.p.locator('img[alt="Olívia"]').last(), 1000); await h.click(h.p.getByTitle('Nova conversa'), 600); const i = h.p.getByPlaceholder('Digite sua dúvida...'); await h.click(i, 300); await i.pressSequentially('Onde eu vejo o custo por hectare da minha safra?', { delay: 30 }); await h.p.keyboard.press('Enter'); for (let k = 0; k < 40; k++) { const ok = await h.p.getByText(/Resultados → Custos/).count(); if (ok) break; await h.pausa(700); } await h.pausa(5000); }],
     ],
   },
 };

@@ -31,6 +31,7 @@ def bloco(n, atraso=1.2):
         if i in marca: alvo = max(nat, atraso + marca[i] + (2.6 if menus.get(i) else 0.4) - 0.3)
         pos.append(alvo); prev = i
     dur = pos[-1] + (c['dur'] - t[len(c['t']) - 1]) + 0.7
+    if n == 14: dur = max(dur, vid_len)
     # áudio do bloco: cada frase recortada e colocada na sua posição (arquivo intermediário)
     sr = 48000; import wave, array
     w = wave.open(f'{D}/audio/b{n:02d}.wav'); fr = w.getframerate(); ch = w.getnchannels()

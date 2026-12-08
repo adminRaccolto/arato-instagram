@@ -44,7 +44,7 @@ const blocos = require('./blocos-acoes');
     try { await acao(h); } catch (e) { avisos.push(`frase ${k}: ${e.message.split('\n')[0].slice(0, 100)}`); }
     if (TESTE) await p.screenshot({ path: `${SAIDA}/teste-${String(k).padStart(2, '0')}.png` });
   }
-  const fim = tIni + (cues.dur + 0.8) * 1000; const r = fim - Date.now(); if (r > 0) await pausa(p, r);
+  const fim = tIni + (cues.dur + (N === 14 ? 9 : 0.8)) * 1000; const r = fim - Date.now(); if (r > 0) await pausa(p, r);
   const video = p.video(); const tFim = Date.now();
   await ctx.close(); await b.close();
   const caminho = video ? await video.path() : null;
