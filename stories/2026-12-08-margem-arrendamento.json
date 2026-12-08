@@ -1,0 +1,21 @@
+{
+  "foto": "unsplash/dc-produtor-preocupado",
+  "pos": "50% 35%",
+  "fonte": "Fonte: Canal Rural / Biond Agro",
+  "data": "08/12/2026",
+  "selo": "Frete + arrendamento",
+  "capa": "consequencia",
+  "destaque": "1,8 saca/ha",
+  "titulo": "de margem em área *arrendada* no MT",
+  "pontos": [
+    "Frete Sorriso–Paranaguá subiu *19%* em 12 meses: R$ 512/t. Se repetir a alta da colheita, a soja em Sorriso perde *R$ 5 a R$ 8/saca*.",
+    "Arrendamento médio: *10 sc/ha* no MT e *15 sc/ha* no MS. Área própria no MT: 11,8 sc/ha de margem."
+  ],
+  "clareza": "Com margem perto de zero, quem sabe o *custo por talhão* decide antes do frete subir.",
+  "visual": {
+    "layout": "foto",
+    "adesivo": "MARGEM ⚠️",
+    "frase": "No MT, a terra arrendada deixa *1,8 saca* por hectare.",
+    "sub": "Uma quebra pequena ou um frete mais caro e a conta fecha no zero."
+  }
+}
