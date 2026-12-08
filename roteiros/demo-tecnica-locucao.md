@@ -4,7 +4,7 @@
 > Tela: layout novo, conta de exemplo "Bruno Palmares - DEMO", selo "EXEMPLO · dados fictícios".
 > Tom: técnico e descritivo. Cada frase descreve o que está na tela e o que o sistema faz com o dado.
 > Duração estimada: 13 a 15 min (cerca de 2.000 palavras faladas + tempo de tela).
-> Status: **rascunho, 08/12/2026, aguardando aprovação do Gino.**
+> Status: **aprovado com ajustes do Gino em 08/12/2026** (voz da Lucilene; cartela na abertura e no fecho; custo por absorção ou rateio por centro de custo; WhatsApp com a Olívia).
 
 ---
 
@@ -41,7 +41,7 @@ A nota pode entrar de quatro formas: digitação manual, importação do XML, le
 No primeiro passo, o cabeçalho. O tipo de entrada define o destino: insumo para estoque, peças e manutenção, apropriação direta em custo, imobilizado ou entrega futura.
 Ali também ficam a forma e a condição de pagamento, a operação gerencial, o ano-safra e o ciclo, e o vínculo para o LCDPR.
 No segundo passo, cada item da nota é associado a um produto do catálogo de insumos e a um depósito.
-Ao processar, o sistema dá entrada no estoque, com custo médio, e gera o título no contas a pagar com os vencimentos.
+Ao processar, o sistema dá entrada no estoque, atualiza o custo médio do produto e gera o título no contas a pagar com os vencimentos.
 Uma nota processada fica bloqueada para edição. Para corrigir, use estornar, que desfaz o estoque e o financeiro. Também é possível devolver, reclassificar ou emitir remessa.
 As Regras de Classificação Automática usam o NCM do produto para definir a categoria do título. O Arato já traz os padrões do agronegócio prontos para carregar.
 
@@ -55,9 +55,10 @@ A mesma leitura por IA existe para apólices de seguro, em Seguros e Apólices.
 As operações ficam em Produção, Operações de Campo: plantio, tratamento de sementes, adubação de base, correção de solo, pulverização terrestre e aplicação aérea.
 No plantio, você informa o ciclo, o talhão, a semente, a dose por hectare, a área e a data. O sistema calcula a quantidade total, baixa o estoque da semente e apropria o custo no talhão e no ciclo.
 Também ficam registradas a colheita prevista, a produtividade esperada e a receita esperada.
-Na pulverização, uma aplicação pode cobrir vários talhões. Para cada produto, você informa a dose por hectare, e o sistema calcula o consumo, baixa o estoque e divide o custo pela área de cada talhão.
+Na pulverização, uma aplicação pode cobrir vários talhões. Para cada produto, você informa a dose por hectare, e o sistema calcula o consumo e baixa o estoque pelo custo médio.
+Quando o insumo é aplicado no talhão, o custo vai direto para aquele talhão, por absorção. Quando a aplicação é lançada num centro de custo, o custo é dividido entre os talhões.
 Esses lançamentos também podem ser feitos fora do escritório. Pelo App Campo, no celular, o operador registra aplicações, abastecimentos e chuva, mesmo sem sinal, e os dados sincronizam quando houver conexão.
-E pelo WhatsApp do Arato é possível enviar a foto de uma nota fiscal, um áudio ou uma mensagem de texto para lançamento, além de tirar dúvidas de uso.
+E o Arato também atende pelo WhatsApp: você envia a foto de uma nota fiscal, um áudio ou uma mensagem de texto, e o lançamento é feito. No mesmo WhatsApp está a Olívia, o agente do Arato, que tira dúvidas de uso, faz o suporte e acompanha a implantação.
 
 ## 8. Colheita e estoque de grãos · ~80 s
 Em Produção, Colheita, cada colheita é aberta por ciclo, talhão e armazém de destino.
@@ -105,7 +106,7 @@ As Regras de Rateio distribuem as despesas gerais da safra entre os ciclos.
 ## 14. Configurações, automações e suporte · ~60 s
 Em Configurações, Usuários e Permissões, cada usuário recebe um grupo de permissões, e a Auditoria registra quem alterou o quê.
 As Automações rodam todos os dias: alerta por e-mail de contas, arrendamentos e certificado a vencer, relatório financeiro semanal, atualização das cotações e a importação automática de notas pelo SIEG.
-Para dúvidas de uso, a Olívia, assistente do Arato, responde dentro do sistema com o caminho de cada tela.
+E para dúvidas de uso, a Olívia, assistente do Arato, responde dentro do sistema e pelo WhatsApp, com o caminho de cada tela.
 
 ## 15. Fecho (cartela) · ~20 s
 Esta foi a apresentação técnica do Arato.
@@ -113,8 +114,8 @@ Para testar com os dados da sua fazenda, comece o teste de quatorze dias, gratui
 Ou fale com um consultor pelo WhatsApp, (65) 9 9288-5434, ou pelo e-mail contato@raccolto.com.br.
 
 ---
-### Pontos a confirmar com o Gino
-1. **Voz:** "Olívia" = a voz da Lucilene, a mesma das videoaulas? Na HeyGen não há voz com o nome Olívia.
-2. **Abertura e fecho:** só cartela com título e contatos, sem o clone. Pode ser assim?
-3. **Pulverização "divide o custo pela área de cada talhão"** e **"custo médio"** no estoque: confirmar que é assim que o Arato calcula.
-4. **WhatsApp:** confirmar que o lançamento por foto, áudio e texto já está disponível para todo cliente.
+### Respostas do Gino (08/12/2026)
+1. Voz: Lucilene (a mesma das videoaulas).
+2. Abertura e fecho: cartela. Personagem fictício da Olívia só se ficar realmente natural (testar à parte).
+3. Estoque por custo médio. Insumo aplicado no talhão: custo por absorção no talhão. Lançado em centro de custo: dividido entre os talhões.
+4. WhatsApp disponível: lançamento por foto, áudio e texto; a Olívia (agente) atende dúvidas, suporte e implantação.
