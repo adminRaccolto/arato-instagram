@@ -24,7 +24,7 @@
 
 | 07/12/2026 | tarde (pub. 18:30) | Enxofre −50%, fosfatado não caiu junto (Canal Rural / StoneX) | unsplash/dc-plantadeira | publicado às 18:30 (aprovado pelo Gino) | Story IG 18138996139750691 · Story FB 2209163206345784 · TikTok job be1c101a694649ed8ea1ee0b1be65658 · lembrete Story trig_012qoiV3Ce3YjHEZvN428tux |
 
-| 08/12/2026 | noite→manhã (pub. 06:30) | Citi projeta Selic de 13,75% até fim de 2027 (Canal Rural / Citi) | biblioteca/banco-credito-1 | aguardando aprovação (Story IG + FB) | |
+| 08/12/2026 | noite→manhã (pub. 06:30) | Citi projeta Selic de 13,75% até fim de 2027 (Canal Rural / Citi) | biblioteca/banco-credito-1 | sem aprovação até 06:30, não publicado | |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
@@ -32,7 +32,7 @@
 |---|---|---|---|---|
 | seg 07/12 05:30 | Reel "Quanto custou cada saca?" + Story gancho | IG (HeyGen) + FB | **publicado 05:30**: Reel IG https://www.instagram.com/reel/DgpAOfJou7G/ · Reel FB 1494933203703982_122095553643580415 · Story IG 17969861012980709 · Story FB 1923383208471453 | IG job 0cce51bd88af46a68a4a8a6b104b0e3d · asset 78cc40e983b94f79a4fa7fae64bd56d6 · lembrete trig_01P23Y32PJcrfU9QuwvyNrhs |
 | seg 12:00 / 19:00 | Stories interação / CTA | IG + FB | 12:00 **publicado** (Story IG 18138077803767801 · FB 2363393791243235); 19:00 **publicado** (Story IG 18145918510719757 · FB 1111305865279791) | trig_01TU6gBp95QbjRuRZVnnMfwP · trig_012z14U4avW9F2YajxGUzFVK |
-| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino ("ok para ambos os vídeos"): vídeo IG (versão com gancho) sai pelo Windsor no lembrete das 05:30, com marcação de @ginomigotto e @raccolto.consultoria (HeyGen job 6108290b… cancelado, asset ae64996eb20b467799b24ce37396499e; job antigo 226c53da… cancelado); FB Reel e Story via lembrete | trig_01BBSk4Qc8qhHSYAUGe8pkdm |
+| ter 08/12 05:30 | Clone "Fazenda é empresa" (ter-clone-gancho.mp4) + Story gancho | IG + FB | **publicado com atraso (~07:30, sessão fora do ar às 05:30)**: Reel IG https://www.instagram.com/reel/Dgryrzph1Qc/ (marcações @ginomigotto e @raccolto.consultoria) · Reel FB 1494933203703982_122096289819580415 · Story IG 17931422124431868 · Story FB 1198216082736582 |
 | ter 12:00 / 19:00 | Stories | IG + FB | agendado | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
 | qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
