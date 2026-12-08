@@ -41,7 +41,7 @@
 | ter 12:00 / 19:00 | Stories | IG + FB | 12:00 **publicado** (IG 18085440452345279 · FB 1674925661035076); 19:00 **publicado** (IG 18078435170777929 · FB 4767523566849114) | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | agendado | trig_01KQchMm8rJA91D7RjdAeNP5 |
 | qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
-| qui 10/12 05:30 | Clone "A mesma nota 3 vezes" (qui-clone.mp4) + Story gancho | IG + FB | aprovado pelo Gino: vídeo IG (versão com gancho) sai pelo Windsor no lembrete das 05:30, com marcação de @ginomigotto e @raccolto.consultoria (HeyGen job b49c85af… cancelado, asset 3916468eb4814d05ad561a8bcb445f77; job antigo 56e62c60… cancelado); FB Reel e Story via lembrete | trig_01F22YVgAn4gPu9k9bpRmKBy |
+| qui 10/12 05:30 | Clone **"Onde está o CCIR da sua fazenda?"** (qui-clone-ccir-gancho.mp4, visual novo varanda) + Story qui-0530-gancho-ccir.jpg; SUBSTITUI "A mesma nota 3 vezes" (tema já explorado) | IG + FB + LinkedIn página (lembrete do chat de aprovações, pedido de atualização enviado em 08/12) · TikTok + LinkedIn Gino (HeyGen, agendados) | aprovado pelo Gino em 08/12 | commit 18dd2675 · HeyGen asset 07657354fba24f059a047d433452cd24 · TikTok job 73e3a989d07f4f38b54b1fd97b8608d4 · LinkedIn Gino job 797b8a93c9224f57846d0892a7913f88 · trig_01F22YVgAn4gPu9k9bpRmKBy |
 | qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
 | sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
 
