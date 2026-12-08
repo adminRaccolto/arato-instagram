@@ -83,6 +83,7 @@ ${v.sub ? `<div style="position:absolute;top:1500px;left:80px;right:80px;font-si
 
 (async () => {
   const arq = process.argv[2], s = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  require('./foto-unica').checar(s, arq); // regra 08/12: não repetir imagem
   if (!s.visual) throw new Error('JSON sem campo "visual"');
   const out = process.argv[3] || arq.replace(/\.json$/, '.jpg');
   const b = await chromium.launch();

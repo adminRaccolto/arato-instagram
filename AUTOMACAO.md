@@ -210,3 +210,10 @@ O 4º post semanal de feed (imagem ou carrossel) fica na segunda ou na sexta.
 - Publicação que dá **timeout** pode ter sido feita: conferir `media_count`/`media_id` antes de tentar de novo.
 - Nunca gravar chaves no repositório (é público).
 - Sem a chave do Unsplash nas sessões automáticas: usar só a biblioteca `fotos/biblioteca.json`. Se nenhuma foto servir, avisar o Gino.
+
+## Imagem nunca se repete (regra do Gino, 08/12/2026)
+- Cada foto de `fotos/` entra em **uma única peça** (Story, Reel, carrossel, capa ou cena de vídeo). Rosto de autoridade também.
+- Antes de escolher a foto: `node scripts/foto-unica.js` lista as **livres** e as **usadas** (com onde).
+- Os renderizadores (`render-capa`, `render-video`, `render-story`, `render-story-simples`) **param com erro** se a foto já aparece em outra peça.
+  Exceção só com aval do Gino: `"repetir": true` no JSON.
+- Acabou o estoque: baixar foto nova (Unsplash/Pexels, ou oficial da Agência Brasil com crédito) para `fotos/biblioteca/` ou `fotos/brasilia/`.

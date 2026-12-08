@@ -53,6 +53,9 @@ mitiga assim → clareza → Arato (leve) → CTA.*
   distorção, sem meme, sem texto que ataque a pessoa. A crítica continua mirando **a política e o efeito no bolso**.
 - Post político com foto de autoridade: **perguntar antes de marcar a Raccolto**; não impulsionar.
 
+### Imagem nunca se repete (08/12/2026)
+Cada foto aparece em uma única peça. O público percebe repetição e o post parece reciclado. Checagem automática em `scripts/foto-unica.js`.
+
 ### Capas (07/12/2026)
 A capa mostra **o efeito no bolso ou a decisão**, não a manchete. A notícia vira selo e prova. Quatro tipos, alternados: consequência,
 pergunta, oportunidade e solução Arato (esta no máximo 1 por dia e só com função que existe). A capa nunca promete mais do que a matéria diz.

@@ -12,6 +12,7 @@ const M = '#C9921B';
 const md = s => s.replace(/\*(.+?)\*/g, '<em>$1</em>');
 (async () => {
   const arq = process.argv[2], s = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  require('./foto-unica').checar(s, arq); // regra 08/12: não repetir imagem
   const foto = s.foto ? uri('fotos/' + (s.foto.includes('/') ? s.foto : 'unsplash/' + s.foto) + '.jpg', 'jpeg') : null;
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}

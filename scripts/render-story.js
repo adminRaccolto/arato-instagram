@@ -14,6 +14,7 @@ const md = s => s.replace(/\*(.+?)\*/g, '<em>$1</em>');
 
 (async () => {
   const arq = process.argv[2], s = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  require('./foto-unica').checar(s, arq); // regra 08/12: não repetir imagem
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;font-family:'Inter';color:#fff;background:#0B2D50}

@@ -25,6 +25,7 @@ const videos = {
 // Notícia do dia em vídeo curto (~15 s): gancho = título, até 2 pontos, linha de clareza, encerramento.
 function cenasDaNoticia(arq) {
   const st = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  require('./foto-unica').checar(st, arq); // regra 08/12: não repetir imagem
   // Tempo de leitura (pedido do Gino em 06/12/2026: "dar mais tempo para a leitura de cada página"):
   // ~13 caracteres por segundo + 1,5 s de folga; mínimo 4,5 s, máximo 9 s por tela.
   const dur = t => Math.min(9, Math.max(4.5, 1.5 + t.replace(/<[^>]+>|\*/g, '').length * 0.075));
