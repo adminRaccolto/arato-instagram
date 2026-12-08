@@ -21,12 +21,12 @@ Comente CUSTO que a gente te mostra como fica no Arato.
 Arato. Clareza para decidir.
 #Agro #agronegócios #gestaoagro #gestao #custoportalhão #soja
 
-## QUI 10/12 05:30 · Clone (Arato) "A mesma nota 3 vezes"
-Você digita a mesma nota 3 vezes: na NF, no estoque e no financeiro. E ainda acha que o erro é de quem digita.
-No Arato, a nota recebida chega sozinha: processa uma vez, entra no estoque e vira conta a pagar.
+## QUI 10/12 05:30 · Clone (Arato) "Onde está o CCIR da sua fazenda?" (aprovado pelo Gino em 08/12; substitui "A mesma nota 3 vezes")
+Onde estão o CAR, o ITR e o CCIR da sua fazenda agora? E quando vencem?
+No Arato, cada fazenda guarda os documentos e as matrículas ligados aos talhões, inclusive os arrendados, e avisa antes de vencer.
 🤖 Vídeo feito com o avatar de IA do Gino (consultor Raccolto).
 Arato. Clareza para decidir. Agende uma demonstração: link na bio.
-#Agro #agronegócios #gestaoagro #gestao #notafiscal #produtorrural
+#Agro #gestaoagro #produtorrural #CAR #CCIR #gestaorural
 
 ## SEX 11/12 05:30 · Reel "Problema resolvido na tela"
 ⏳ Depende da gravação de tela do Gino (custo por talhão → margem → decisão). Sem gravação até quinta, sugerimos adiar.
