@@ -50,6 +50,7 @@ pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma
   Os dois perfis precisam aceitar o convite pelo app (avisar o Gino a cada post). Se o Instagram recusar, publicar sem e avisar.
 - **Reels**: a API não aceita coautores. Decisão do Gino (07/12): **marcar automaticamente** @ginomigotto e @raccolto.consultoria em todo Reel do Instagram.
   Como a HeyGen não marca perfis, os Reels do Instagram passam a sair pelo **Windsor `create_video_post`** (com `user_tags`) no horário, via lembrete `send_later` (vídeo de avatar: `is_ai_generated: true`). TikTok continua pela HeyGen.
+  Confirmado pelo Gino em 08/12: **fica no Windsor** (marcação vale mais que o risco de atraso).
 - **Stories**: sem Collab (a API não aceita).
 - Post com crítica política: perguntar ao Gino antes de colocar a Raccolto como coautora.
 
