@@ -39,8 +39,10 @@ function cenasDaNoticia(arq) {
   const fonte = `${st.fonte} · ${st.data}`;
   const gancho = st.destaque ? `*${st.destaque}*<br>${st.titulo}` : st.titulo;
   const cenas = capaJpg ? [{ imagem: capaJpg, dur: 3.5 }] : [{ foto: st.foto, pos: st.pos, dur: dur(gancho), tipo: 'gancho', texto: gancho, fonte, selo: st.selo }];
-  for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: st.foto, pos: st.pos, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });
-  cenas.push({ foto: st.foto, pos: st.pos, dur: dur(st.clareza), tipo: 'legenda', texto: st.clareza, fonte });
+  // fotoCenas: foto das legendas quando a capa usa foto oficial (rosto de autoridade só na capa, com crédito)
+  const fc = st.fotoCenas || st.foto, pc = st.fotoCenas ? (st.posCenas || 'center') : st.pos;
+  for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: fc, pos: pc, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });
+  cenas.push({ foto: fc, pos: pc, dur: dur(st.clareza), tipo: 'legenda', texto: st.clareza, fonte });
   cenas.push({ final: true, dur: 3.5 });
   return cenas;
 }

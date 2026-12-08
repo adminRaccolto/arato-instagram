@@ -1,7 +1,7 @@
 {
-  "foto": "unsplash/1-produtor-lavoura",
-  "pos": "50% 40%",
-  "fonte": "Fonte: Lei 15.577/2026 (DOU 08/12) / Canal Rural",
+  "foto": "brasilia/plenario-camara",
+  "pos": "50% 0",
+  "fonte": "Fonte: Lei 15.577 · Agência Brasil",
   "data": "08/12/2026",
   "selo": "Lei 15.577",
   "capa": "oportunidade",
@@ -13,14 +13,13 @@
   ],
   "clareza": "Quem já tem cada dívida *listada por contrato* chega primeiro no banco quando a janela abrir.",
   "visual": {
-    "layout": "bloco",
-    "cor": "mostarda",
-    "etiqueta": {
-      "topo": "PRAZO",
-      "valor": "120",
-      "base": "DIAS"
-    },
-    "frase": "Sua dívida rural pode cair para *12% ao ano.*",
-    "sub": "Mas a janela é curta. Quando abrir, você vai estar com tudo na mão?"
-  }
+    "layout": "manchete",
+    "tamanho": 122,
+    "frase": "Dívida rural:<br>juros de 5 a 12%<br>*e até 10 anos*",
+    "sub": "Teve perda de safra? Liste suas dívidas antes da janela abrir."
+  },
+  "altura": 1480,
+  "credito": "Lula Marques/ABr",
+  "fotoCenas": "unsplash/1-produtor-lavoura",
+  "posCenas": "50% 40%"
 }
