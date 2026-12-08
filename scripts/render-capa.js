@@ -2,7 +2,7 @@
 // Três linhas, alternadas: bloco (fundo de cor + número em etiqueta), foto (foto viva em tela cheia + adesivo + grifo), rosto (Gino + balão).
 // Uso: node scripts/render-capa.js stories/AAAA-MM-DD-slug.json [saida.jpg]  → por padrão gera o .jpg do Story ao lado do .json
 // JSON (campo "visual"):
-//   layout: "bloco" | "foto" | "rosto"
+//   layout: "manchete" | "bloco" | "foto" | "rosto"   (manchete = estilo portal: foto com emoção + manchete Anton em caixa alta; tamanho? px)
 //   frase: frase principal, curta (até ~12 palavras); *trecho* vira grifo/destaque
 //   sub: 1 linha de apoio (até ~15 palavras)
 //   bloco:  cor ("mostarda" | "verde" | "azul"), etiqueta: {topo, valor, base} (ex.: {topo:"PRAZO", valor:"120", base:"DIAS"})
@@ -18,10 +18,27 @@ const LA = u('marca/cores/azul/solido/logo_sem_fundo.png'), LB = u('marca/cores/
 const N = '#0B2D50', M = '#E3A72F', G = '#1F7A4D', V = '#C0392B';
 const CORES = { mostarda: [M, N, LA, G], verde: [G, '#fff', LB, M], azul: [N, '#fff', LB, M] };
 const fotoDe = f => 'fotos/' + (f.includes('/') ? f : 'unsplash/' + f) + '.jpg';
-const base = `*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Inter}.d{font-family:'Inter Display','Inter';font-weight:900}`;
+const fnt = f => `data:font/woff2;base64,${fs.readFileSync(path.join(ROOT, 'marca/fontes', f)).toString('base64')}`;
+const FONTES = `@font-face{font-family:Anton;src:url(${fnt('anton.woff2')})}@font-face{font-family:Mont;font-weight:800;src:url(${fnt('montserrat-800.woff2')})}@font-face{font-family:Mont;font-weight:900;src:url(${fnt('montserrat-900.woff2')})}`;
+const base = `${FONTES}*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Inter}.d{font-family:'Inter Display','Inter';font-weight:900}`;
 
 function html(s) {
   const v = s.visual, fonte = `${(s.fonte || '').replace(/^Fonte:\s*/, '')}${s.data ? ' · ' + s.data : ''}`;
+  if (v.layout === 'manchete') {
+    // estilo portal de notícia (referência do Gino, 08/12): foto com emoção em tela cheia, manchete enorme condensada em caixa alta,
+    // última linha em mostarda (*trecho*), traço verde e linha de apoio em caixa alta.
+    const frase = v.frase.replace(/\*(.+?)\*/g, `<span style="color:${M}">$1</span>`);
+    const img = v.rosto ? u(v.rosto) : u(fotoDe(s.foto));
+    return `<style>${base}body{background:#061628 url(${img}) ${v.rosto ? '50% 20%' : (s.pos || 'center')}/cover;color:#fff}
+.g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,22,40,.35) 0%,rgba(6,22,40,0) 18%,rgba(6,22,40,0) 42%,rgba(6,22,40,.85) 60%,#061628 74%)}</style><div class="g"></div>
+${v.rosto ? '' : `<img src="${LB}" style="position:absolute;top:120px;left:70px;height:58px">`}
+${s.selo ? `<div style="position:absolute;top:118px;right:70px;background:${G};font-family:Mont;font-weight:900;font-size:30px;letter-spacing:1px;padding:12px 24px;border-radius:12px;text-transform:uppercase">${s.selo}</div>` : ''}
+<div style="position:absolute;bottom:${v.sub ? 520 : 400}px;left:60px;right:60px;text-align:center;font-family:Anton;font-size:${v.tamanho || 150}px;line-height:1.02;text-transform:uppercase;letter-spacing:1px;text-shadow:0 6px 30px rgba(0,0,0,.5)">${frase}</div>
+<svg style="position:absolute;bottom:${v.sub ? 455 : 335}px;left:140px" width="800" height="40" viewBox="0 0 800 40"><path d="M5 30 Q400 -10 795 30" stroke="${G}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M60 34 Q400 4 740 34" stroke="#3FBF6F" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/></svg>
+${v.sub ? `<div style="position:absolute;bottom:300px;left:90px;right:90px;text-align:center;font-family:Mont;font-weight:800;font-size:44px;line-height:1.22;text-transform:uppercase">${v.sub}</div>` : ''}
+<div style="position:absolute;bottom:150px;left:70px;right:70px;text-align:center;font-size:26px;font-weight:600;color:#9FB3C8">${v.ia ? 'Avatar de IA do Gino · ' : ''}${fonte}</div>
+<div style="position:absolute;bottom:90px;left:0;right:0;text-align:center;font-family:Mont;font-weight:800;font-size:28px;color:${M}">Arato. Clareza para decidir.</div>`;
+  }
   if (v.layout === 'bloco') {
     const [fundo, tx, logo, cEt] = CORES[v.cor || 'mostarda'];
     const em = (v.cor || 'mostarda') === 'mostarda' ? `background:${N};color:${M}` : `background:${M};color:${N}`;
