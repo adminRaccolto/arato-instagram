@@ -1,6 +1,6 @@
 {
-  "foto": "biblioteca/banco-credito-1",
-  "pos": "50% 50%",
+  "foto": "unsplash/1-produtor-lavoura",
+  "pos": "50% 40%",
   "fonte": "Fonte: Lei 15.577/2026 (DOU 08/12) / Canal Rural",
   "data": "08/12/2026",
   "selo": "Lei 15.577",
@@ -8,8 +8,19 @@
   "destaque": "120 dias",
   "titulo": "para renegociar. *Suas dívidas estão listadas?*",
   "pontos": [
-    "Juro de 5% a 12% ao ano e prazo de até 8 ou 10 anos, para quem perdeu renda em 2 safras entre 2019 e 2025 (no MT, queda mínima de 25%), com laudo técnico.",
+    "Vale para quem perdeu renda em *2 safras* entre 2019 e 2025. No MT, queda mínima de 25%, com laudo.",
     "Ainda não dá para contratar: os 120 dias contam depois que o CMN regulamentar. Dívidas via CCB foram vetadas."
   ],
-  "clareza": "Quem já tem cada dívida listada por contrato, banco e vencimento chega primeiro no banco quando a janela abrir."
+  "clareza": "Quem já tem cada dívida *listada por contrato* chega primeiro no banco quando a janela abrir.",
+  "visual": {
+    "layout": "bloco",
+    "cor": "mostarda",
+    "etiqueta": {
+      "topo": "PRAZO",
+      "valor": "120",
+      "base": "DIAS"
+    },
+    "frase": "Sua dívida rural pode cair para *12% ao ano.*",
+    "sub": "Mas a janela é curta. Quando abrir, você vai estar com tudo na mão?"
+  }
 }

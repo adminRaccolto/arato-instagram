@@ -34,9 +34,11 @@ function cenasDaNoticia(arq) {
     cs.push({ final: true, dur: 3.5 });
     return cs;
   }
+  // Capa nova (08/12/2026, scripts/render-capa.js): o 1º quadro do vídeo é a própria capa do Story.
+  const capaJpg = st.visual ? arq.replace(/\.json$/, '.jpg') : null;
   const fonte = `${st.fonte} · ${st.data}`;
   const gancho = st.destaque ? `*${st.destaque}*<br>${st.titulo}` : st.titulo;
-  const cenas = [{ foto: st.foto, pos: st.pos, dur: dur(gancho), tipo: 'gancho', texto: gancho, fonte, selo: st.selo }];
+  const cenas = capaJpg ? [{ imagem: capaJpg, dur: 3.5 }] : [{ foto: st.foto, pos: st.pos, dur: dur(gancho), tipo: 'gancho', texto: gancho, fonte, selo: st.selo }];
   for (const pt of st.pontos.slice(0, 1)) cenas.push({ foto: st.foto, pos: st.pos, dur: dur(pt), tipo: 'legenda', texto: pt, fonte });
   cenas.push({ foto: st.foto, pos: st.pos, dur: dur(st.clareza), tipo: 'legenda', texto: st.clareza, fonte });
   cenas.push({ final: true, dur: 3.5 });
@@ -74,11 +76,15 @@ const overlay = c => c.final
   const partes = [];
   for (let i = 0; i < cenas.length; i++) {
     const c = cenas[i], png = path.join(tmp, `o${i}.png`), mp4 = path.join(tmp, `c${i}.mp4`), n = Math.round(c.dur * FPS);
-    await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${overlay(c)}</body></html>`);
+    if (!c.imagem) await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${overlay(c)}</body></html>`);
     await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: png, omitBackground: true });
     const fade = c.tipo === 'gancho' ? 'null' : `fade=t=in:st=0:d=0.35:alpha=1`;
-    if (c.final) {
+    if (c.imagem) {
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', path.resolve(c.imagem),
+        '-vf', `scale=${W * 2}:${H * 2},zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${n}:s=${W}x${H}:fps=${FPS},format=yuv420p`,
+        '-frames:v', String(n), '-r', String(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mp4]);
+    } else if (c.final) {
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-t', String(c.dur), '-i', png, '-vf', `fps=${FPS},format=yuv420p,fade=t=in:st=0:d=0.4`, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mp4]);
     } else {
       const foto = path.join(ROOT, 'fotos', c.foto.includes('/') ? c.foto : 'unsplash/' + c.foto) + '.jpg';

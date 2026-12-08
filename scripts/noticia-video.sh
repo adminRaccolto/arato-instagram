@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 json="$1"; nome="$(basename "$json" .json)"
+grep -q "\"visual\"" "$json" && node scripts/render-capa.js "$json" >/dev/null
 node scripts/render-video.js "$json" >/dev/null
 v="videos/noticias/$nome.mp4"
 durs="$(cat "videos/noticias/$nome.cortes.txt")"

@@ -76,7 +76,16 @@ Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story
      Evitar a mesma foto usada nos últimos 3 Stories (ver REGISTRO).
    - `fonte`: "Fonte: <veículo> / <quem fala>"; `data`: DD/MM/AAAA.
    - `titulo`: curto, com a palavra-chave entre `*asteriscos*` (vira mostarda).
-   - **Capa (aprovada pelo Gino em 07/12/2026):** o `titulo` fala do **efeito na fazenda ou da decisão**, não da notícia. A notícia vai no
+   - **VISUAL NOVO (Gino, 08/12/2026: os posts "não ativavam o cérebro"; a capa nova "melhorou"). Vale para todo Story/vídeo de notícia:**
+     acrescentar ao JSON o campo `visual` e gerar o Story com `node scripts/render-capa.js stories/X.json` (o `noticia-video.sh` já faz isso
+     e usa a capa como 1º quadro do vídeo). **Uma ideia por tela**: `frase` de até ~12 palavras (`*trecho*` = grifo) + `sub` de até ~15 palavras;
+     fonte e regras vão para a legenda e para as telas seguintes do vídeo (`pontos[0]` e `clareza`, curtos, com `*grifo*`).
+     Alternar as 3 linhas, sem repetir a mesma em dois posts seguidos:
+     `bloco` (fundo mostarda/verde/azul + `etiqueta` {topo, valor, base} com o número da notícia), `foto` (foto viva em tela cheia + `adesivo`
+     curto, ex. "LEI NOVA 🚨") e `rosto` (Gino em `fotos/gino/`, com `balao`; rótulo "Avatar de IA do Gino" automático).
+     **Proibido foto cinza/apagada** (prédio, papel, escritório escuro): só lavoura, gente, máquina, cor quente. Vale também para `foto` usada nas telas do vídeo.
+     O `render-story.js` antigo fica só para JSON sem `visual`.
+ o `titulo` fala do **efeito na fazenda ou da decisão**, não da notícia. A notícia vai no
      `selo` (2 a 4 palavras, ex.: "Crise dos fosfatados"), que aparece no topo do Story e do vídeo. Alternar 4 tipos (campo `capa`):
      `consequencia` ("Seu adubo da próxima safra vai pesar mais"), `pergunta` ("Você sabe quanto o dólar de hoje mudou sua dívida?"),
      `oportunidade` ("Janela para travar preço pode estar abrindo") e `solucao` ("Saiba quanto o adubo pesa em cada saca antes de comprar",
