@@ -45,6 +45,14 @@ mitiga assim → clareza → Arato (leve) → CTA.*
   - ⚠️ Post político **impulsionado** exige autorização da Meta para "temas sociais, eleitorais ou políticos" (verificação de identidade
     + aviso "Pago por"). Posts ácidos ficam **orgânicos** até essa autorização existir.
 
+### Fotos de governo e Congresso (08/12/2026)
+- **Pode** usar fotos reais de Brasília no layout "manchete": Planalto, Congresso, plenário, ministérios e autoridades.
+- Só **fotos oficiais**, de **Agência Brasil, Agência Câmara/Senado, PR ou ministérios**, sempre com **crédito do fotógrafo** na capa
+  (campo `credito`) e registro em `fotos/brasilia/CREDITOS.md`. Nada de foto de jornal privado, de terceiros ou de rede social.
+- **Rosto de autoridade só em notícia factual** em que ela é a protagonista (anunciou, sancionou, votou). Sem montagem, sem
+  distorção, sem meme, sem texto que ataque a pessoa. A crítica continua mirando **a política e o efeito no bolso**.
+- Post político com foto de autoridade: **perguntar antes de marcar a Raccolto**; não impulsionar.
+
 ### Capas (07/12/2026)
 A capa mostra **o efeito no bolso ou a decisão**, não a manchete. A notícia vira selo e prova. Quatro tipos, alternados: consequência,
 pergunta, oportunidade e solução Arato (esta no máximo 1 por dia e só com função que existe). A capa nunca promete mais do que a matéria diz.
