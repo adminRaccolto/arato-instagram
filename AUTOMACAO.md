@@ -173,6 +173,7 @@ O 4º post semanal de feed (imagem ou carrossel) fica na segunda ou na sexta.
 - Mesma regra de aprovação: nada sai sem o "sim" do Gino.
 
 ## B. Planejamento semanal (domingo à noite)
+> **Pautas aprovadas para encaixar:** `planejamento/pauta-divida-rural-lei-15577.md` (Lei 15.577, dívida rural: carrossel, clone, peça Arato, LinkedIn e o gatilho da regulamentação do CMN).
 1. Ler REGISTRO e o que foi publicado na semana (Windsor `get_data`: `media_id, media_type, media_permalink, timestamp`, `last_7dT`),
    para achar o conteúdo de melhor desempenho (base do "remake" de quinta).
 2. Montar **a semana inteira da grade do Gino** (acima): 5 peças de feed (seg Reel "Problema", ter clone gestão, qua carrossel,
