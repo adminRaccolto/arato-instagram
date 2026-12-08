@@ -24,7 +24,7 @@
 
 | 07/12/2026 | tarde (pub. 18:30) | Enxofre −50%, fosfatado não caiu junto (Canal Rural / StoneX) | unsplash/dc-plantadeira | publicado às 18:30 (aprovado pelo Gino) | Story IG 18138996139750691 · Story FB 2209163206345784 · TikTok job be1c101a694649ed8ea1ee0b1be65658 · lembrete Story trig_012qoiV3Ce3YjHEZvN428tux |
 
-| 08/12/2026 | noite→manhã (pub. 06:30) | Citi projeta Selic de 13,75% até fim de 2027 (Canal Rural / Citi) | biblioteca/banco-credito-1 | sem aprovação até 06:30, não publicado | |
+| 08/12/2026 | noite→manhã (pub. 06:30) | Citi projeta Selic de 13,75% até fim de 2027 (Canal Rural / Citi) | biblioteca/banco-credito-1 | publicado ~07:40 a pedido do Gino ("Posta agora") | Story IG 17934719775422760 · Story FB 1646648893375304 |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
