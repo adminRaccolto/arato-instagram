@@ -37,6 +37,13 @@ As tarefas antigas (uma sessão nova por disparo) estão **desligadas**: trig_01
 Para publicar um vídeo pela HeyGen: subir o MP4 como asset no workspace (`create_asset_upload` → PUT → `complete_asset_upload`),
 chamar `get_publish_fields`, perguntar ao Gino todos os campos de cada rede, restaurar o resumo e só publicar com o "sim" dele.
 
+## Regra do Gino (08/12/2026): TODO vídeo vai também para o TikTok
+Qualquer vídeo publicado (Reel da grade, clone/avatar, "Arato na prática", tela, notícia) sai **também no TikTok @arato.agr**, no mesmo horário,
+pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma aprovação do Gino. Campos padrão:
+`post_mode: direct`, `privacy_status: public_to_everyone`, comentários/dueto/stitch liberados, `brand_content_toggle: false`,
+`brand_organic_toggle: true` (divulga o próprio negócio), `contains_synthetic_media: true` se tiver avatar/IA (false para foto real + trilha de código),
+`thumbnail_at_seconds: 1`. Legenda curta + 3 a 5 hashtags (#agro #produtorrural #gestaorural #soja #agronegocio). Exceção: vídeo que já saiu no TikTok antes (não repetir).
+
 ## Collab no Instagram (pedido do Gino, 07/12/2026)
 - **Carrosséis e posts de imagem** do feed do Arato saem em Collab com **@ginomigotto** e **@raccolto.consultoria**:
   Windsor `create_carousel_post` / `create_image_post` com `collaborators: ["ginomigotto", "raccolto.consultoria"]`.
