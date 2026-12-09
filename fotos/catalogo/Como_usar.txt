@@ -1,0 +1,10 @@
+BANCO DE IMAGENS AGRO | ARATO
+
+1. Extraia o ZIP e abra Catalogo_Visual_Arato.html em seu navegador.
+2. Busque por cultura, assunto ou código. Filtre por categoria, formato, origem e espaço para texto.
+3. Clique na imagem e selecione Baixar JPG. Os arquivos também estão nas nove pastas em Imagens.
+4. Para editar ou ampliar o índice, abra Indice_e_Creditos.csv em uma planilha com separador ponto e vírgula.
+
+As proporções 4:5, 9:16 e 16:9 aparecem quando correspondem ao JPG. Outros formatos preservam a composição disponível e podem ser recortados na edição do post. Espaço para texto foi marcado em composições selecionadas.
+
+Cenas geradas por IA representam situações ilustrativas. As fotos reais têm autor ou fonte, licença e página original. O crédito copiável inclui as informações de atribuição. Antes de publicar uma foto CC BY-SA que você tenha adaptado, consulte as condições de compartilhamento da licença. Em uso publicitário, verifique os direitos de imagem quando houver pessoas identificáveis.
