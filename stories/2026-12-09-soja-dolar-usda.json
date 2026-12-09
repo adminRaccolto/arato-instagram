@@ -4,17 +4,21 @@
   "data": "08/12/2026",
   "selo": "Soja + dólar",
   "capa": "oportunidade",
-  "destaque": "R$ 171",
-  "titulo": "a saca em Rio Grande. *Qual é o seu preço mínimo?*",
+  "destaque": "R$ 144",
+  "titulo": "a saca em Rondonópolis. *Qual é o seu preço mínimo?*",
   "pontos": [
-    "Dólar a R$ 5,72 (+0,53%) e Chicago em alta: soja subiu de *R$ 1 a R$ 3* nas praças em 08/12. Rondonópolis: R$ 144.",
+    "Dólar a R$ 5,72 (+0,53%) e Chicago em alta: soja subiu de *R$ 1 a R$ 3* nas praças em 08/12. Rondonópolis: de R$ 143 para *R$ 144*.",
     "Quinta (10), às 14h, sai o *relatório do USDA*. Liquidez baixa: poucos vendendo, muito preço só nominal."
   ],
   "clareza": "Janela boa só serve para quem já sabe o *custo por saca* de cada talhão antes de vender.",
   "visual": {
     "layout": "bloco",
     "cor": "verde",
-    "etiqueta": { "topo": "RIO GRANDE", "valor": "R$ 171", "base": "POR SACA" },
+    "etiqueta": {
+      "topo": "RONDONÓPOLIS",
+      "valor": "R$ 144",
+      "base": "POR SACA"
+    },
     "frase": "A soja subiu com o dólar. *Vender agora paga a sua conta?*",
     "sub": "USDA sai quinta. Quem sabe o próprio custo decide sem chute."
   }
