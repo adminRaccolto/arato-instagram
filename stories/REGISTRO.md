@@ -52,3 +52,5 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 
 | 08/12 12:00 | feed extra 08/12 Fethab 2 (carrossel 6 slides) | IG media 18664269703039245 (Collab convite: @ginomigotto) · FB post 1494933203703982_122096468265580415 | publicado ~12:02 |
 | 08/12 12:00 | Story interação ter (grade 07–13/12) | IG media 18085440452345279 · FB post 1674925661035076 | publicado ~12:03 |
+
+> Pauta reservada (09/12): Fed + Copom ("super quarta") e efeito no dólar ficam com o chat de marketing. Rodadas de 09/12 (18:30) e da noite (pub. 10/12 06:30) não usam esses temas.
