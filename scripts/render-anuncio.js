@@ -48,7 +48,7 @@ function aparelho(a) {
   <div style="width:880px;margin-left:-42px;height:26px;background:linear-gradient(#cfd5dc,#8d96a0);border-radius:0 0 28px 28px"></div></div>
 <!-- celular -->
 <div style="position:absolute;right:46px;top:${(a.topo || 470) + 70}px;background:#111;border-radius:46px;padding:14px;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(3deg)">
-  <div style="${recorte(c.img, c.x || 0, c.y, c.w || 1170, (c.w || 1170) * 2.05, 250, c.larg)};border-radius:34px"></div></div>
+  <div style="${recorte(c.img, c.x || 0, c.y, c.w || 1170, (c.w || 1170) * (c.ratio || 2.05), c.tela || 250, c.larg)};border-radius:34px"></div></div>
 <div style="position:absolute;left:64px;right:64px;bottom:150px;font-family:Mont;font-weight:800;font-size:34px;line-height:1.28">${a.sub}</div>
 <div style="position:absolute;left:64px;right:64px;bottom:62px;display:flex;align-items:center;justify-content:space-between;gap:24px">
   <div style="font-family:Mont;font-weight:800;font-size:26px;line-height:1.25;opacity:.92">${a.cta || 'Veja o Arato com os<br>números da sua fazenda.'}</div>

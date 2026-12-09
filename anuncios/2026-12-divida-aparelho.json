@@ -1,6 +1,5 @@
 {"layout":"aparelho","tamanho":104,
  "frase":"Quanto você deve,<br>*somando tudo?*",
- "notebook":{"img":"anuncios/telas/endividamento-bancos.png","larg":2000,"x":40,"y":20,"w":1150},
- "celular":{"img":"anuncios/telas/endividamento-bancos.png","larg":2000,"x":1692,"y":262,"w":258},
- "sub":"Todos os contratos, de todos os bancos, por ano de vencimento. Numa tela só.",
- "rodape":"Tela real do Arato · nomes de pessoas borrados"}
+ "notebook":{"img":"anuncios/telas/endividamento.png","x":130,"y":120,"w":2000},
+ "celular":{"img":"anuncios/telas/mobile/inicio.png","larg":1170,"x":30,"y":200,"w":1120,"ratio":1.6,"tela":290},
+ "sub":"Contratos, parcelas e vencimentos numa tela só, com aviso antes da conta vencer."}

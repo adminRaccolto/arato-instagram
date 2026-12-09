@@ -1,6 +1,5 @@
 {"layout":"aparelho","tamanho":104,
  "frase":"Fatura milhões.<br>*Quanto sobrou?*",
  "notebook":{"img":"anuncios/telas/planejamento-ponto-equilibrio.png","x":150,"y":330,"w":1900},
- "celular":{"img":"anuncios/telas/resultado-celular.png","y":0},
- "sub":"Margem da safra e ponto de equilíbrio em sacas por hectare, direto no sistema.",
- "repetir":false}
+ "celular":{"img":"anuncios/telas/mobile/resultado-safra.png","larg":1170,"x":30,"y":230,"w":1120,"ratio":1.58,"tela":290},
+ "sub":"Margem da safra e ponto de equilíbrio em sacas por hectare, direto no sistema."}
