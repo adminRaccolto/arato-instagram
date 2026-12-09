@@ -1,0 +1,21 @@
+{
+  "foto": "biblioteca/milho-1",
+  "fonte": "Fonte: Canal Rural / Cepea",
+  "data": "09/12/2026",
+  "selo": "Custo do milho MT",
+  "capa": "pergunta",
+  "destaque": "83 sc/ha",
+  "titulo": "só para pagar o operacional. *Você sabe o seu número?*",
+  "pontos": [
+    "Cepea: milho em MT precisa de *83 sc/ha* para o custo operacional e *123 sc/ha* para o custo total na próxima safra.",
+    "Etanol de milho já paga cerca de *R$ 10 a mais* por saca, segundo a Abramilho. Crédito caro segue pesando."
+  ],
+  "clareza": "Média do estado não é a sua fazenda: quem sabe o *custo por talhão* decide o que plantar.",
+  "visual": {
+    "layout": "bloco",
+    "cor": "mostarda",
+    "etiqueta": { "topo": "MILHO MT", "valor": "83", "base": "SC/HA" },
+    "frase": "Só para empatar o operacional. *E a sua conta, fecha?*",
+    "sub": "Custo total: 123 sc/ha. A média do estado não é a sua fazenda."
+  }
+}
