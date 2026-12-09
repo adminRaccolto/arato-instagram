@@ -1,7 +1,0 @@
-{"layout":"tela","tamanho":100,
- "frase":"Quanto você deve?<br>*O Arato responde.*",
- "tela":{"top":395,"titulo":"Endividamento · todas as fazendas","rotuloTotal":"Saldo devedor total","total":"R$ 4.120.000",
-   "linhas":[["Custeio soja 26/27","R$ 1.650.000","Banco · carência até mai/27","#1A4870"],
-             ["CPR financeira","R$ 980.000","vence na colheita","#1F7A4D"],
-             ["Investimento: plantadeira","US$ 260.000","= R$ 1.490.000 pela PTAX de hoje","#E3A72F"]],
-   "alerta":"Parcela vence em 15 dias: aviso já enviado."}}
