@@ -56,3 +56,5 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | 08/12 12:00 | Story interação ter (grade 07–13/12) | IG media 18085440452345279 · FB post 1674925661035076 | publicado ~12:03 |
 
 > Pauta reservada (09/12): Fed + Copom ("super quarta") e efeito no dólar ficam com o chat de marketing. Rodadas de 09/12 (18:30) e da noite (pub. 10/12 06:30) não usam esses temas.
+| qua 09/12 ~21:10 | Story de continuidade do carrossel (qua-2100-carrossel.jpg), aprovado pelo Gino ("As duas coisas") | IG + FB | **publicado**: Story IG 18501990400108863 · Story FB 1879829466694931 | manual |
+| qua 09/12 | Story 19:00 "Salva o carrossel de hoje" | IG + FB | Gino pediu para apagar. A API não deixa (IG: falta a permissão instagram_manage_contents no Windsor; FB: o story não aceita delete_post). **O Gino apaga pelo app.** | |
