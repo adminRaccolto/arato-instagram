@@ -52,7 +52,7 @@ function aparelho(a) {
 <div style="position:absolute;left:64px;right:64px;bottom:150px;font-family:Mont;font-weight:800;font-size:34px;line-height:1.28">${a.sub}</div>
 <div style="position:absolute;left:64px;right:64px;bottom:62px;display:flex;align-items:center;justify-content:space-between;gap:24px">
   <div style="font-family:Mont;font-weight:800;font-size:26px;line-height:1.25;opacity:.92">${a.cta || 'Veja o Arato com os<br>números da sua fazenda.'}</div>
-  <div style="background:${M};color:${N};font-family:Mont;font-weight:900;font-size:32px;padding:22px 34px;border-radius:999px;white-space:nowrap">${a.botao || 'Ver demonstração'}</div></div>
+  <div style="background:${M};color:${N};font-family:Mont;font-weight:900;font-size:32px;padding:22px 34px;border-radius:999px;white-space:nowrap">${a.botao || 'Veja a demonstração'}</div></div>
 <div style="position:absolute;left:64px;bottom:22px;font-size:18px;font-weight:600;opacity:.55">${a.rodape || 'Telas reais do Arato · conta de demonstração, dados fictícios'}</div>`;
 }
 
