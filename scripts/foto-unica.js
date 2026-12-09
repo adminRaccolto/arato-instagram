@@ -19,7 +19,7 @@ function arquivos(dir, out = []) {
     if (['node_modules', '.git', 'videos', 'marca'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) arquivos(p, out);
-    else if (/\.(json|js)$/.test(e.name) && !/package(-lock)?\.json|biblioteca\.json|foto-unica\.js/.test(e.name)) out.push(p);
+    else if (/\.(json|js)$/.test(e.name) && !/package(-lock)?\.json|biblioteca\.json|catalogo\.json|foto-unica\.js/.test(e.name)) out.push(p);
   }
   return out;
 }
