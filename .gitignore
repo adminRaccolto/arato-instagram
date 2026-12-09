@@ -3,3 +3,7 @@ node_modules/
 # Série Implantação: login e gravações brutas ficam fora do repositório
 scripts/aulas/sessao*.json
 scripts/aulas/videos/
+
+# Tela de cliente real (aguardando Gino confirmar) — não subir para o repositório público
+anuncios/telas/endividamento-bancos.png
+anuncios/2026-12-divida-aparelho.jpg
