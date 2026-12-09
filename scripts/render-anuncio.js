@@ -30,9 +30,9 @@ function tela(t) {
 
 // layout "aparelho": telas REAIS do Arato (conta demo) num notebook + celular desenhados em CSS.
 // a.notebook = {img, x, y, w} (recorte em px da captura 2880x1800); a.celular = {img, y} (captura 1170x2532); a.fundo? foto opcional
-function recorte(img, x, y, w, h, outW) { // recorte via background (escala = outW/w)
+function recorte(img, x, y, w, h, outW, larg) { // recorte via background (escala = outW/w)
   const k = outW / w;
-  return `width:${outW}px;height:${Math.round(h * k)}px;background:#fff url(${u(img)}) -${Math.round(x * k)}px -${Math.round(y * k)}px/${Math.round((img.includes('celular') ? 1170 : 2880) * k)}px auto no-repeat`;
+  return `width:${outW}px;height:${Math.round(h * k)}px;background:#fff url(${u(img)}) -${Math.round(x * k)}px -${Math.round(y * k)}px/${Math.round((larg || (img.includes('celular') ? 1170 : 2880)) * k)}px auto no-repeat`;
 }
 function aparelho(a) {
   const n = a.notebook, c = a.celular;
@@ -44,16 +44,16 @@ function aparelho(a) {
 <div style="position:absolute;top:150px;left:60px;right:60px;font-family:Anton;font-size:${a.tamanho || 100}px;line-height:1.02;text-transform:uppercase">${frase}</div>
 <!-- notebook -->
 <div style="position:absolute;left:40px;top:${a.topo || 470}px">
-  <div style="background:#1b1f24;border-radius:22px 22px 0 0;padding:18px 18px 22px;box-shadow:0 30px 80px rgba(0,0,0,.55)"><div style="${recorte(n.img, n.x, n.y, n.w, n.w * 0.625, 760)};border-radius:4px"></div></div>
+  <div style="background:#1b1f24;border-radius:22px 22px 0 0;padding:18px 18px 22px;box-shadow:0 30px 80px rgba(0,0,0,.55)"><div style="${recorte(n.img, n.x, n.y, n.w, n.w * 0.625, 760, n.larg)};border-radius:4px"></div></div>
   <div style="width:880px;margin-left:-42px;height:26px;background:linear-gradient(#cfd5dc,#8d96a0);border-radius:0 0 28px 28px"></div></div>
 <!-- celular -->
 <div style="position:absolute;right:46px;top:${(a.topo || 470) + 70}px;background:#111;border-radius:46px;padding:14px;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(3deg)">
-  <div style="${recorte(c.img, c.x || 0, c.y, 1170, 1170 * 2.05, 250)};border-radius:34px"></div></div>
+  <div style="${recorte(c.img, c.x || 0, c.y, c.w || 1170, (c.w || 1170) * 2.05, 250, c.larg)};border-radius:34px"></div></div>
 <div style="position:absolute;left:64px;right:64px;bottom:150px;font-family:Mont;font-weight:800;font-size:34px;line-height:1.28">${a.sub}</div>
 <div style="position:absolute;left:64px;right:64px;bottom:62px;display:flex;align-items:center;justify-content:space-between;gap:24px">
   <div style="font-family:Mont;font-weight:800;font-size:26px;line-height:1.25;opacity:.92">${a.cta || 'Veja o Arato com os<br>números da sua fazenda.'}</div>
   <div style="background:${M};color:${N};font-family:Mont;font-weight:900;font-size:32px;padding:22px 34px;border-radius:999px;white-space:nowrap">${a.botao || 'Ver demonstração'}</div></div>
-<div style="position:absolute;left:64px;bottom:22px;font-size:18px;font-weight:600;opacity:.55">Telas reais do Arato · conta de demonstração, dados fictícios</div>`;
+<div style="position:absolute;left:64px;bottom:22px;font-size:18px;font-weight:600;opacity:.55">${a.rodape || 'Telas reais do Arato · conta de demonstração, dados fictícios'}</div>`;
 }
 
 function html(a) {
