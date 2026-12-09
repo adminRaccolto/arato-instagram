@@ -1,7 +1,8 @@
 # Google Ads: anúncio responsivo de pesquisa (versão final, 09/12/2026)
 
 Status: textos aprovados pelo Gino, com as trocas aprovadas em 09/12. NADA sobe nem gasta verba sem o "sim" dele para a campanha.
-Destino: `https://app.raccolto.com.br/arato-assistir/` (a página precisa citar o teste grátis de 14 dias).
+URL final (proposta): `https://web.arato.agr.br/cadastro?fluxo=teste` (página do teste grátis de 14 dias).
+Sitelink para a demonstração: `https://app.raccolto.com.br/arato-assistir/`.
 
 ## Títulos (≤30 caracteres; contados)
 1. ERP Para Fazendas de Grãos (26). **FIXAR na posição 1** (único fixado).
@@ -30,4 +31,17 @@ Retirado: "Estoque e Insumos Por Talhão" (o estoque não é por talhão).
 
 ## Campanha (proposta, aguardando o "sim" do Gino)
 - Conta Google Ads 753-612-6915, rede de pesquisa (sem rede de display), orçamento R$ 15/dia.
-- Criada PAUSADA. Ativação só com o "sim" do Gino.
+- Criada com data de início futura e PAUSADA. Ativação só com o "sim" do Gino.
+- Operação manual (sem Windsor): o Gino monta no Google Ads ou com o plugin do Chrome.
+
+## Palavras-chave (correspondência de frase "..." e exata [...])
+sistema de gestão agrícola · software de gestão agrícola · software para fazenda · sistema para fazenda ·
+software agrícola · erp agrícola · erp agro · erp para fazenda · sistema de gestão rural · software gestão rural ·
+programa para gestão de fazenda · controle financeiro fazenda
+
+## Palavras negativas
+download · crack · curso · apostila · pdf · tcc · faculdade · vaga · emprego · estágio · salário · planilha · excel · modelo
+
+## Extensões
+- Sitelinks: "Teste Grátis 14 Dias" (cadastro) · "Assista à Demonstração" (arato-assistir)
+- Frases de destaque (≤25): "Teste grátis por 14 dias" · "LCDPR no leiaute oficial" · "NF-e, CT-e e MDF-e" · "Criado em Nova Mutum-MT" 
