@@ -1,0 +1,25 @@
+{
+  "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-001_ronodonopolis_colheita_soja_roosevelt_pinheiro_28mar09",
+  "pos": "45% 0",
+  "fonte": "Fonte: Fed (FOMC) · Banco Central (Copom)",
+  "data": "09/12/2026",
+  "selo": "Super quarta",
+  "capa": "alerta",
+  "destaque": "13,75%",
+  "titulo": "de Selic mantida. *E o Fed subiu os juros nos EUA.*",
+  "pontos": [
+    "Copom manteve a Selic em *13,75%* por unanimidade e falou em riscos de inflação. O mercado não espera corte antes de 2027.",
+    "Nos EUA, o Fed subiu os juros para *4% a 4,25%* e sinalizou mais altas em 2027."
+  ],
+  "clareza": "Crédito caro por mais tempo: antes de fechar o custeio, *compare o custo de cada contrato* com a margem da safra.",
+  "visual": {
+    "layout": "manchete",
+    "tamanho": 118,
+    "frase": "Juros altos<br>aqui e lá.<br>*Crédito segue caro.*",
+    "sub": "Selic parada em 13,75% e Fed subindo. O mercado só vê corte aqui em 2027."
+  },
+  "credito": "Roosevelt Pinheiro/ABr (CC BY 3.0 BR)",
+  "fotoCenas": "catalogo/Imagens/05_Comercializacao_e_logistica/05-016_silos_metalicos_junto_a_lavoura",
+  "posCenas": "50% 50%",
+  "altura": 1920
+}
