@@ -140,5 +140,5 @@ Citar concorrentes pelo nome · citar clientes/fazendas sem autorização · pro
 6. **Conta de demonstração no Arato:** liberar `web.arato.agr.br` no ambiente; definir como o Claude se cadastra (e-mail para confirmação de cadastro?). Credenciais em variáveis de ambiente.
 7. **Envio dos vídeos gravados pelo Gino:** definir o canal (GitHub aceita até 25 MB por arquivo pelo navegador).
 
-## Anúncios de venda: sem a imagem do Gino (09/12/2026)
-Nos anúncios patrocinados do Arato não entra a imagem do Gino, nem foto real nem avatar de IA. O anúncio mostra o sistema: telas reais do Arato (conta demo) no notebook e no celular (layout 2), com números coerentes com a realidade agronômica (soja: PE de 44 sc/ha e margem de 18 sc/ha; milho 2ª safra: PE de 90 sc/ha e margem de 25 sc/ha).
+## Imagem do Gino: decidir a cada publicação (09/12/2026)
+O uso da imagem do Gino (foto real ou avatar de IA) é decidido peça a peça: sempre perguntar antes. Nos anúncios "aparelho" de 09/12 (lucro e dívida) ele decidiu que não entra. Esses anúncios mostram o sistema: telas reais do Arato (conta demo) no notebook e no celular (layout 2), com números coerentes com a realidade agronômica (soja: PE de 44 sc/ha e margem de 18 sc/ha; milho 2ª safra: PE de 90 sc/ha e margem de 25 sc/ha).
