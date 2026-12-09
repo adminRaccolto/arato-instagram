@@ -1,5 +1,5 @@
 # Demonstração express do Arato (≈ 2 min): versão de venda
-> Uso: venda (anúncio, primeiro contato, WhatsApp, site). Voz: Lucilene, ritmo mais rápido, com trilha. Sem clone.
+> Uso: venda (anúncio, primeiro contato, WhatsApp, site). Voz: Lucilene, ritmo mais rápido, sem trilha (o Gino reprovou a trilha sintética). Sem clone.
 > Imagens: trechos da apresentação técnica (conta de exemplo, selo EXEMPLO), cortes rápidos.
 > Regra: energia de venda, mas cada frase aponta uma tela real e nada promete o que o sistema não faz.
 > Status: **pedido do Gino em 09/12/2026 ("mais energia, foco em venda").**
