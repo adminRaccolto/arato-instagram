@@ -30,6 +30,8 @@
 
 | 09/12/2026 | noite→manhã (pub. 06:30) | Soja a R$ 144 em Rondonópolis com o dólar; USDA na quinta (Canal Rural / Safras & Mercado) | biblioteca/bolsa-mercado-1 (arte B escolhida pelo Gino) | publicado ~06:35 (aprovado pelo Gino: "B") | Story IG 18112855124303711 · Story FB 29868793546077513 |
 
+| 09/12/2026 | tarde (pub. 18:30) | Milho MT precisa de 83 sc/ha para o custo operacional (Canal Rural / Cepea) | biblioteca/milho-1 | sem aprovação até 18:30, não publicado (Gino reprovou a trilha sintética; mandei versões com música do banco da HeyGen, sem escolha a tempo) | |
+
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
 | Quando | Peça | Onde | Status | ids |
@@ -42,7 +44,7 @@
 | ter 08/12 ~17:00 | **Lei 15.577** (stories/2026-12-08-divida-rural-lei), capa manchete com foto oficial (Lula Marques/ABr) | IG + FB + LinkedIn página (+ TikTok e LinkedIn Gino via HeyGen) | publicado, aprovado pelo Gino (Reel IG com @ginomigotto e @raccolto.consultoria) | Story IG 18117421217268771 · Reel IG 17958977541299210 · Story FB 1168521382580600 · Reel FB 1494933203703982_122096576403580415 · LinkedIn página urn:li:ugcPost:7536158078661025792 · HeyGen asset 1781bac6b59a4e4d80c030e7c917e480 · TikTok job 9500725a6b49417787477b6c53d03082 · LinkedIn Gino job 78235a82ab90468899d784af3ccfafa4 |
 | ter 12:00 / 19:00 | Stories | IG + FB | 12:00 **publicado** (IG 18085440452345279 · FB 1674925661035076); 19:00 **publicado** (IG 18078435170777929 · FB 4767523566849114) | trig_01RqSGX25FaLqoCa2MJjAwAH · trig_01XqXUfwdhL7x8cKEBGd7QPc |
 | qua 09/12 05:30 | Carrossel post05 + Story gancho | IG + FB | **publicado com atraso (~06:40; a chamada das 05:30 ficou presa num pedido de permissão e a sessão reiniciou)**: Carrossel IG 18080267033758317 (Collab: @ginomigotto e @raccolto.consultoria) · FB 1494933203703982_122097094725580415 · Story IG 17887454817626914 · Story FB 1198599279257988 | trig_01KQchMm8rJA91D7RjdAeNP5 |
-| qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | 12:00 **publicado** (IG 18147889423613794, 18122890580103781, 18098249066174588 · FB 2677655842711935, 1880756690031054, 1739804894380544); 19:00 agendado | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
+| qua 12:00 / 19:00 | Mini-aula (3) / CTA | IG + FB | 12:00 **publicado** (IG 18147889423613794, 18122890580103781, 18098249066174588 · FB 2677655842711935, 1880756690031054, 1739804894380544); 19:00 **publicado** (IG 18125138608996201 · FB 1438830028094057) | trig_01M3xS5CFgNKuvhmwL6Uuzxf · trig_01EPMHU4mMi2xfmsb4QtHoCL |
 | qui 10/12 05:30 | Clone **"Onde está o CCIR da sua fazenda?"** (qui-clone-ccir-gancho.mp4, visual novo varanda) + Story qui-0530-gancho-ccir.jpg; SUBSTITUI "A mesma nota 3 vezes" (tema já explorado) | IG + FB + LinkedIn página (lembrete do chat de aprovações, pedido de atualização enviado em 08/12) · TikTok + LinkedIn Gino (HeyGen, agendados) | aprovado pelo Gino em 08/12 | commit 18dd2675 · HeyGen asset 07657354fba24f059a047d433452cd24 · TikTok job 73e3a989d07f4f38b54b1fd97b8608d4 · LinkedIn Gino job 797b8a93c9224f57846d0892a7913f88 · trig_01F22YVgAn4gPu9k9bpRmKBy |
 | qui 12:00 → dom 12:00 | demais Stories | IG + FB | agendando | |
 | sex 11/12 05:30 | Reel "Problema resolvido na tela" | IG + FB | **pendente: gravação de tela** | |
