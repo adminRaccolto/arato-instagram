@@ -139,3 +139,6 @@ Citar concorrentes pelo nome · citar clientes/fazendas sem autorização · pro
 5. **HeyGen via API:** o Gino já tem conta. Confirmar se o plano inclui **acesso à API**, e se o avatar e a voz em PT-BR já estão criados. Chave em `HEYGEN_API_KEY` (variável de ambiente, nunca no chat); liberar `api.heygen.com` e o domínio de download dos vídeos.
 6. **Conta de demonstração no Arato:** liberar `web.arato.agr.br` no ambiente; definir como o Claude se cadastra (e-mail para confirmação de cadastro?). Credenciais em variáveis de ambiente.
 7. **Envio dos vídeos gravados pelo Gino:** definir o canal (GitHub aceita até 25 MB por arquivo pelo navegador).
+
+## Anúncios de venda: sem a imagem do Gino (09/12/2026)
+Nos anúncios patrocinados do Arato não entra a imagem do Gino, nem foto real nem avatar de IA. O anúncio mostra o sistema: telas reais do Arato (conta demo) no notebook e no celular (layout 2), com números coerentes com a realidade agronômica (soja: PE de 44 sc/ha e margem de 18 sc/ha; milho 2ª safra: PE de 90 sc/ha e margem de 25 sc/ha).
