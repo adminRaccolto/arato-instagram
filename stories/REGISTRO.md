@@ -28,7 +28,7 @@
 
 | 08/12/2026 | tarde (pub. 18:30) | Margem da soja em área arrendada: 1,8 sc/ha no MT; frete +19% (Canal Rural / Biond Agro) | unsplash/dc-produtor-preocupado | aprovado pelo Gino ("Sim"): TikTok publicado 18:30; Story IG + FB publicado ~19:05 (atraso: a chamada das 18:30 ficou presa num pedido de permissão e a sessão reiniciou) | Story IG 18667239280057834 · Story FB 1473422291074766 · TikTok job ccb740a6226944a8a94a5bfc0fc6c347 · asset baca7b8847d34b26b5e3d285bab3f697 |
 
-| 09/12/2026 | noite→manhã (pub. 06:30) | Soja sobe com o dólar (R$ 171 em Rio Grande), USDA na quinta (Canal Rural / Safras & Mercado) | biblioteca/cambio-dolar-1 | aguardando aprovação do Gino | |
+| 09/12/2026 | noite→manhã (pub. 06:30) | Soja a R$ 144 em Rondonópolis com o dólar; USDA na quinta (Canal Rural / Safras & Mercado) | biblioteca/bolsa-mercado-1 (arte B escolhida pelo Gino) | aprovado pelo Gino ("B"), agendado 06:30 | |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.

@@ -1,5 +1,5 @@
 {
-  "foto": "biblioteca/cambio-dolar-1",
+  "foto": "biblioteca/bolsa-mercado-1",
   "fonte": "Fonte: Canal Rural / Safras & Mercado",
   "data": "08/12/2026",
   "selo": "Soja + dólar",
@@ -12,14 +12,9 @@
   ],
   "clareza": "Janela boa só serve para quem já sabe o *custo por saca* de cada talhão antes de vender.",
   "visual": {
-    "layout": "bloco",
-    "cor": "verde",
-    "etiqueta": {
-      "topo": "RONDONÓPOLIS",
-      "valor": "R$ 144",
-      "base": "POR SACA"
-    },
-    "frase": "A soja subiu com o dólar. *Vender agora paga a sua conta?*",
-    "sub": "USDA sai quinta. Quem sabe o próprio custo decide sem chute."
+    "layout": "foto",
+    "adesivo": "USDA QUINTA 📊",
+    "frase": "Soja a *R$ 144* em Rondonópolis. Vende ou segura?",
+    "sub": "O dólar subiu. Só vende bem quem sabe o próprio custo por saca."
   }
 }
