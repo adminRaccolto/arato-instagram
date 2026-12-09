@@ -6,8 +6,8 @@ No Arato, a margem de cada safra e de cada talhão aparece sozinha: custo, recei
 Chame no WhatsApp e veja o Arato com os números da sua fazenda.
 Arato. Clareza para decidir.
 
-## 2026-12-divida (bloco azul)
-O banco perguntou quanto você deve. Você teve que ligar pro contador?
-No Arato, custeio, CPR e investimento ficam numa tela só: saldo, parcelas, carência, dívida em dólar convertida pela PTAX e aviso de vencimento por e-mail.
+## 2026-12-divida (layout tela: cartão que imita a tela de endividamento do Arato, rotulado EXEMPLO / tela ilustrativa)
+Quanto você deve hoje, somando todas as fazendas? Se a resposta depende de ligar pro banco ou pro contador, o Arato resolve.
+Custeio, CPR e investimento numa tela só: saldo, carência, dívida em dólar convertida pela PTAX e aviso de vencimento por e-mail antes da parcela chegar.
 Chame no WhatsApp e veja o Arato com os números da sua fazenda.
 Arato. Clareza para decidir.

@@ -13,7 +13,33 @@ const LB = u('marca/cores/branco/solido/logo_sem_fundo.png');
 const N = '#0B2D50', M = '#E3A72F', G = '#1F7A4D';
 const CORES = { azul: [N, M], mostarda: [M, N], verde: [G, M] };
 
+// layout "tela": título no topo + cartão que imita uma tela do Arato (a.tela = {titulo, total, linhas:[[rótulo, valor, detalhe, cor?]], alerta})
+// sempre com o selo "Tela ilustrativa · valores de exemplo" (Cartilha: número ilustrativo é rotulado).
+function tela(t) {
+  const linhas = t.linhas.map(([r, v, d, c]) => `<div style="display:flex;align-items:center;gap:22px;padding:22px 0;border-top:2px solid #E6ECF3">
+    <div style="width:14px;height:58px;border-radius:7px;background:${c || '#1A4870'}"></div>
+    <div style="flex:1"><div style="font-size:30px;font-weight:800;color:#0B2D50">${r}</div><div style="font-size:23px;font-weight:600;color:#5B6B7F;margin-top:4px">${d || ''}</div></div>
+    <div style="font-size:32px;font-weight:900;color:#0B2D50;white-space:nowrap">${v}</div></div>`).join('');
+  return `<div style="position:absolute;left:70px;right:70px;top:${t.top || 400}px;background:#fff;border-radius:34px;box-shadow:0 40px 90px rgba(0,0,0,.45);transform:rotate(-1.5deg);overflow:hidden;font-family:Inter">
+  <div style="background:#1A4870;color:#fff;padding:26px 36px;display:flex;justify-content:space-between;align-items:center"><span style="font-size:28px;font-weight:800">${t.titulo}</span><img src="${LB}" style="height:34px"></div>
+  <div style="padding:26px 36px 18px"><div style="font-size:24px;font-weight:700;color:#5B6B7F">${t.rotuloTotal || 'Total'}</div><div style="font-family:Anton;font-size:84px;color:#0B2D50;line-height:1.1">${t.total}</div>${linhas}
+  ${t.alerta ? `<div style="margin-top:8px;background:#FBF3E0;border-radius:18px;padding:18px 22px;font-size:25px;font-weight:800;color:#8A5A00">🔔 ${t.alerta}</div>` : ''}</div>
+  <div style="position:absolute;top:96px;right:24px;background:#C0392B;color:#fff;font-size:18px;font-weight:800;padding:6px 14px;border-radius:8px;transform:rotate(3deg)">EXEMPLO</div></div>`;
+}
+
 function html(a) {
+  if (a.layout === 'tela') {
+    const frase = a.frase.replace(/\*(.+?)\*/g, `<span style="color:${M}">$1</span>`);
+    return `<style>@font-face{font-family:Anton;src:url(${fnt('anton.woff2')})}@font-face{font-family:Mont;font-weight:800;src:url(${fnt('montserrat-800.woff2')})}@font-face{font-family:Mont;font-weight:900;src:url(${fnt('montserrat-900.woff2')})}
+*{margin:0;padding:0;box-sizing:border-box}body{width:${W}px;height:${H}px;overflow:hidden;font-family:Inter;color:#fff;background:radial-gradient(120% 80% at 80% 10%,#1A4870 0%,#0B2D50 55%,#061628 100%)}</style>
+<img src="${LB}" style="position:absolute;top:56px;left:64px;height:52px">
+<div style="position:absolute;top:140px;left:60px;right:60px;font-family:Anton;font-size:${a.tamanho || 104}px;line-height:1.02;text-transform:uppercase">${frase}</div>
+${tela(a.tela)}
+<div style="position:absolute;left:64px;right:64px;bottom:80px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+  <div style="font-family:Mont;font-weight:800;font-size:28px;line-height:1.25">${a.cta || 'Veja o Arato com os<br>números da sua fazenda.'}</div>
+  <div style="background:${M};color:${N};font-family:Mont;font-weight:900;font-size:32px;padding:24px 34px;border-radius:999px;white-space:nowrap">${a.botao || 'Chame no WhatsApp'}</div></div>
+<div style="position:absolute;left:64px;bottom:34px;font-size:20px;font-weight:600;opacity:.6">Tela ilustrativa · valores de exemplo</div>`;
+  }
   const [fundo, grifo] = a.layout === 'bloco' ? CORES[a.cor || 'azul'] : ['#061628', M];
   const frase = a.frase.replace(/\*(.+?)\*/g, `<span style="color:${grifo}">$1</span>`);
   const css = `@font-face{font-family:Anton;src:url(${fnt('anton.woff2')})}@font-face{font-family:Mont;font-weight:800;src:url(${fnt('montserrat-800.woff2')})}@font-face{font-family:Mont;font-weight:900;src:url(${fnt('montserrat-900.woff2')})}
