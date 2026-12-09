@@ -102,12 +102,16 @@ Dores: planilha pra tudo; sistema desktop num PC só; lançar a mesma informaç�
 "O sistema que trabalha pelo produtor": se o sistema pode fazer sozinho, faz; se precisa do usuário, é um clique. Frase antiga: "Menos cliques, mais campo". Azul = sistema fez sozinho; mostarda = usuário fez. Contra sistemas desktop antigos, de tela cinza. **Não citar concorrentes.**
 
 ### Funções reais (não prometer nada fora desta lista)
-- **Lavoura e safra:** fazendas, talhões, safras, ciclos; plantio, adubação, pulverização, correção, colheita com baixa automática de estoque (custo médio); planejamento × realizado; DRE Agrícola (receita, custo, margem, ponto de equilíbrio em sc/ha, retorno); romaneio com pesagem e classificação.
+- **Lavoura e safra:** fazendas, talhões, safras, ciclos; plantio, adubação, pulverização, correção, colheita com baixa automática de estoque (custo médio); planejamento × realizado; DRE Agrícola (receita, custo, margem, ponto de equilíbrio em sc/ha, retorno); tela de ponto de equilíbrio por saca: quanto custou produzir cada saca e quantas sacas/ha são o P.E. (confirmado pelo Gino em 09/12/2026); romaneio com pesagem e classificação.
 - **Grãos:** contratos fixo / a fixar / barter com saldo entregue; cada nota de venda vira conta a receber e abate do contrato; expedição com rotas, MDF-e, correção de peso no destino; compromissos em grãos (arrendamento, barter, compra de terra em sacas).
 - **Fiscal (forte):** NF-e, CT-e, MDF-e, CIOT; notas recebidas buscadas automaticamente (SIEG), processar = entrada no estoque + conta a pagar; remessa/retorno de armazém, entrega futura, devolução; LCDPR no leiaute oficial; SPED Contábil; auditor de estoque fiscal × físico.
 - **Financeiro:** contas a pagar/receber, fluxo de caixa, conciliação OFX, borderô; cartão de crédito integrado (sai do caixa quando paga a fatura); contratos financeiros (custeio, investimento, CPR) SAC/Price, carência, dívida em dólar pela PTAX; endividamento ano a ano; previsto × realizado, seguros, consórcios, tesouraria; folha e 13º.
 - **Gestão:** BI (safra, custos, endividamento); preços de soja/milho/algodão em Chicago e dólar no painel; alertas por e-mail de vencimentos e relatório semanal às segundas; várias fazendas e CPFs/CNPJs na mesma conta; relatórios PDF/Excel/WhatsApp.
 - **Complementos pagos à parte:** App Campo (funciona sem internet, gestor aprova depois); IA que lê PDF de cédula de crédito e preenche contrato e parcelas; Módulo Algodão (bicudo, módulos, beneficiamento, HVI); Hedge/proteção de margem (ferramenta do consultor Raccolto).
+
+### Oferta comercial (confirmado pelo Gino em 09/12/2026)
+- **Teste grátis de 14 dias.** Pode ser citado em anúncio (não é preço).
+- Página de demonstração (destino dos anúncios): `https://app.raccolto.com.br/arato-assistir/`
 
 ### Tom de voz
 Direto, prático, de quem é do campo, sem tecniquês. Palavras do produtor: saca, safra, talhão, romaneio, barter, arrendamento, custeio, LCDPR, nota. Problema primeiro, solução depois. Sem "revolucionário", "o melhor do Brasil" ou economia sem número real. Frases curtas, linguagem do produtor de grãos brasileiro (alcance nacional). Emoji com moderação (🌱🚜🌽).
