@@ -19,17 +19,17 @@ Capítulos:
 0:30 Navegação e tela inicial
 1:20 Cadastros e implantação
 2:33 Planejamento de safra
-3:17 Compras e notas fiscais de entrada
-4:38 Contratos financeiros com leitura por IA
-5:26 Operações de campo
-6:58 Colheita e estoque de grãos
-8:06 Comercialização
-9:05 Saídas, transporte e expedição
-9:59 Financeiro
-11:04 Fiscal e reforma tributária
-12:00 Resultados
-12:53 Configurações, automações e suporte
-13:37 Fecho
+3:24 Compras e notas fiscais de entrada
+4:45 Contratos financeiros com leitura por IA
+5:33 Operações de campo
+7:04 Colheita e estoque de grãos
+8:13 Comercialização
+9:12 Saídas, transporte e expedição
+10:06 Financeiro
+11:10 Fiscal e reforma tributária
+12:07 Resultados
+13:09 Configurações, automações e suporte
+13:53 Fecho
 
 ## Mensagem de WhatsApp (após o cadastro ou o pedido de demonstração)
 Olá, {nome}! Aqui é da Raccolto. Separamos a apresentação técnica do Arato, com o sistema funcionando, módulo a módulo: cadastros, planejamento, notas, campo, colheita, comercialização, financeiro, fiscal e resultados. São 14 minutos, e você pode pular direto para o módulo que mais interessa pelos capítulos.

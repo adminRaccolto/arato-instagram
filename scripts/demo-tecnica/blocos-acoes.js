@@ -37,7 +37,7 @@ module.exports = {
       [1, async h => { await h.hover(T(h.p, /^Margem Líquida/), 1500); await h.hover(T(h.p, /^Deduções Fiscais/), 1500); await h.hover(T(h.p, /^Ponto de Equilíbrio/), 1500); await h.hover(T(h.p, /^Folga acima do PE|Safra VIÁVEL/)); }],
       [2, async h => { for (const c of ['Sementes', 'Fertilizantes', 'Defensivos']) await h.hover(linha(h.p, c), 1000); await h.hover(h.p.getByRole('button', { name: '+ Item' }).first()); }],
       [3, async h => { await h.click(h.p.getByRole('button', { name: 'Planejado × Realizado' }), 1500); await h.hover(linha(h.p, 'Sementes'), 900); await h.hover(linha(h.p, 'Fertilizantes')); }],
-      [4, async h => { await h.hover(linha(h.p, 'Defensivos'), 600); await h.hover(T(h.p, /\+14,9%/)); }],
+      [4, async h => { await h.click(h.p.getByRole('button', { name: 'Orçamento', exact: true }), 1200); await h.hover(T(h.p, /^Ponto de Equilíbrio/), 2000); await h.hover(T(h.p, /^Folga acima do PE/), 1500); const s = h.p.locator('select'); const o = await s.nth(1).locator('option').allInnerTexts(); await h.sel(s.nth(1), o.find(x => x.startsWith('Milho 2ª 2026'))); await h.pausa(1500); await h.hover(T(h.p, /^Ponto de Equilíbrio/), 1500); await h.hover(T(h.p, /^Folga acima do PE/)); }],
     ],
   },
   5: { // Notas de entrada
@@ -142,7 +142,7 @@ module.exports = {
   13: { // Resultados
     setup: async h => { await h.ir('/custos?aba=dre'); const p = h.p; await p.waitForTimeout(1500);
       const s = p.locator('select:visible'); for (let i = 0; i < await s.count(); i++) { const o = await s.nth(i).locator('option').allInnerTexts(); if (o.includes('Fazenda Santa Rita')) await s.nth(i).selectOption({ label: 'Fazenda Santa Rita' }); if (o.includes('2025/2026')) await s.nth(i).selectOption({ label: '2025/2026' }); }
-      await p.waitForTimeout(1200); const bs = p.locator('select').filter({ has: p.locator('option[value=contratada]') }); if (await bs.count()) await bs.first().selectOption('contratada');
+      await p.waitForTimeout(1200); const bs = p.locator('select').filter({ has: p.locator('option[value=contratada]') }); if (await bs.count()) await bs.first().selectOption('estimada');
       const todos = p.getByRole('button', { name: 'Todos', exact: true }); if (await todos.count()) await todos.first().click(); await h.mover(900, 400); },
     passos: [
       [0, async h => { await h.click(h.p.getByRole('button', { name: 'Gerar relatório' }), 2000); await h.hover(T(h.p, /^Margem bruta/), 900); await h.hover(T(h.p, /^EBITDA/), 900); await h.hover(T(h.p, /^Resultado gerencial/)); }],

@@ -146,694 +146,713 @@ segunda safra em mil e oitocentos.
 custos, a produção e a receita.
 
 32
-00:02:35,099 --> 00:02:40,486
+00:02:35,087 --> 00:02:40,480
 No Planejamento de Safra, escolha o ano-safra e
 o ciclo e crie o orçamento com área,
 
 33
-00:02:40,536 --> 00:02:43,449
+00:02:40,530 --> 00:02:43,447
 produtividade esperada e
 preço de referência.
 
 34
-00:02:43,599 --> 00:02:48,615
+00:02:43,597 --> 00:02:48,447
 Com isso o sistema calcula a receita
 esperada, as deduções de Funrural e SENAR, a
 
 35
-00:02:48,665 --> 00:02:52,419
+00:02:48,497 --> 00:02:52,127
 margem líquida e o ponto de
 equilíbrio em sacas por hectare.
 
 36
-00:02:52,569 --> 00:02:58,179
+00:02:52,277 --> 00:02:57,752
 Os itens do orçamento são lançados por
 categoria: sementes, fertilizantes,
 
 37
-00:02:58,229 --> 00:03:03,049
+00:02:57,802 --> 00:03:02,507
 defensivos, correção de solo,
 operações, arrendamento e outros.
 
 38
-00:03:03,199 --> 00:03:08,183
+00:03:02,657 --> 00:03:08,043
 A aba Planejado contra Realizado compara cada
 categoria com o custo real, que vem do
 
 39
-00:03:08,233 --> 00:03:11,589
+00:03:08,093 --> 00:03:11,717
 consumo de estoque e dos títulos
 classificados no ciclo.
 
 40
-00:03:11,739 --> 00:03:16,419
-No exemplo, defensivos estão quatorze
-vírgula nove por cento acima do previsto.
+00:03:11,868 --> 00:03:16,781
+No exemplo, o orçamento da soja fecha com
+ponto de equilíbrio de quarenta e quatro
 
 41
-00:03:18,867 --> 00:03:23,487
+00:03:16,831 --> 00:03:21,805
+sacas por hectare e folga de dezoito sacas; no
+milho, noventa sacas de equilíbrio e
+
+42
+00:03:21,855 --> 00:03:23,248
+folga de vinte e cinco.
+
+43
+00:03:25,697 --> 00:03:30,317
 As notas de compra ficam em Documentos
 Fiscais, Notas de Fornecedores.
 
-42
-00:03:23,639 --> 00:03:29,586
+44
+00:03:30,469 --> 00:03:36,416
 A nota pode entrar de quatro formas: digitação
 manual, importação do XML, leitura da
 
-43
-00:03:29,636 --> 00:03:35,370
+45
+00:03:36,466 --> 00:03:42,200
 chave de acesso ou busca automática pela
 integração com o SIEG, que traz as notas
 
-44
-00:03:35,420 --> 00:03:38,419
+46
+00:03:42,250 --> 00:03:45,249
 emitidas contra o CPF ou CNPJ do produtor.
 
-45
-00:03:38,569 --> 00:03:40,589
+47
+00:03:45,399 --> 00:03:47,419
 No primeiro passo, o cabeçalho.
 
-46
-00:03:40,739 --> 00:03:45,750
+48
+00:03:47,569 --> 00:03:52,580
 O tipo de entrada define o destino: insumo
 para estoque, peças e manutenção,
 
-47
-00:03:45,800 --> 00:03:49,729
+49
+00:03:52,630 --> 00:03:56,559
 apropriação direta em custo,
 imobilizado ou entrega futura.
 
-48
-00:03:49,879 --> 00:03:53,795
+50
+00:03:56,709 --> 00:04:00,625
 Ali também ficam a forma e a condição de
 pagamento, a operação gerencial, o
 
-49
-00:03:53,845 --> 00:03:56,279
+51
+00:04:00,675 --> 00:04:03,109
 ano-safra e o ciclo, e o
 vínculo para o LCDPR.
 
-50
-00:03:58,716 --> 00:04:04,761
+52
+00:04:05,546 --> 00:04:11,591
 No segundo passo, cada item da nota é
 associado a um produto do catálogo de insumos
 
-51
-00:04:04,811 --> 00:04:05,986
+53
+00:04:11,641 --> 00:04:12,816
 e a um depósito.
 
-52
-00:04:06,136 --> 00:04:12,276
+54
+00:04:12,966 --> 00:04:19,106
 Ao processar, o sistema dá entrada no estoque,
 atualiza o custo médio do produto e
 
-53
-00:04:12,326 --> 00:04:16,176
+55
+00:04:19,156 --> 00:04:23,006
 gera o título no contas a
 pagar com os vencimentos.
 
-54
-00:04:16,326 --> 00:04:19,216
+56
+00:04:23,156 --> 00:04:26,046
 Uma nota processada fica
 bloqueada para edição.
 
-55
-00:04:19,366 --> 00:04:21,596
+57
+00:04:26,196 --> 00:04:28,426
 Para corrigir, use estornar, que
 desfaz o estoque e o financeiro.
 
-56
-00:04:21,746 --> 00:04:25,486
+58
+00:04:28,576 --> 00:04:32,316
 Também é possível devolver,
 reclassificar ou emitir remessa.
 
-57
-00:04:26,101 --> 00:04:33,271
+59
+00:04:32,931 --> 00:04:40,101
 As Regras de Classificação Automática usam o
 NCM do produto para definir a categoria
 
-58
-00:04:33,321 --> 00:04:34,221
+60
+00:04:40,151 --> 00:04:41,051
 do título.
 
-59
-00:04:34,331 --> 00:04:37,761
+61
+00:04:41,161 --> 00:04:44,591
 O Arato já traz os padrões do
 agronegócio prontos para carregar.
 
-60
-00:04:40,210 --> 00:04:46,457
+62
+00:04:47,040 --> 00:04:53,287
 Em Financeiro, Contratos Financeiros, ficam
 custeios, investimentos, CPR e outras
 
-61
-00:04:46,507 --> 00:04:48,140
+63
+00:04:53,337 --> 00:04:54,970
 operações de crédito.
 
-62
-00:04:48,290 --> 00:04:53,963
+64
+00:04:55,120 --> 00:05:00,793
 No cadastro, você anexa o PDF da cédula, e a
 inteligência artificial do Arato lê o
 
-63
-00:04:54,013 --> 00:04:59,617
+65
+00:05:00,843 --> 00:05:06,447
 documento e preenche os campos: descrição,
 linha de crédito, credor, valor, data,
 
-64
-00:04:59,667 --> 00:05:05,341
+66
+00:05:06,497 --> 00:05:12,171
 taxa de juros, sistema de amortização e
 periodicidade, com o nível de confiança da
 
-65
-00:05:05,391 --> 00:05:06,050
+67
+00:05:12,221 --> 00:05:12,880
 leitura.
 
-66
-00:05:06,100 --> 00:05:11,063
+68
+00:05:12,930 --> 00:05:17,893
 Depois de conferir, você registra a liberação
 do recurso na conta bancária e calcula
 
-67
-00:05:11,113 --> 00:05:12,013
+69
+00:05:17,943 --> 00:05:18,843
 as parcelas.
 
-68
-00:05:12,605 --> 00:05:18,025
+70
+00:05:19,435 --> 00:05:24,855
 Juros e amortização viram títulos separados
 no contas a pagar, ligados ao ciclo.
 
-69
-00:05:19,747 --> 00:05:25,947
+71
+00:05:26,577 --> 00:05:32,777
 A mesma leitura por IA existe para apólices
 de seguro, em Seguros e Apólices.
 
-70
-00:05:28,418 --> 00:05:33,929
+72
+00:05:35,248 --> 00:05:40,759
 As operações ficam em Produção, Operações de
 Campo: plantio, tratamento de sementes,
 
-71
-00:05:33,979 --> 00:05:39,078
+73
+00:05:40,809 --> 00:05:45,908
 adubação de base, correção de solo,
 pulverização terrestre e aplicação aérea.
 
-72
-00:05:41,681 --> 00:05:46,601
+74
+00:05:48,511 --> 00:05:53,431
 No plantio, você informa o ciclo, o talhão, a
 semente, a dose por hectare, a área e
 
-73
-00:05:46,651 --> 00:05:47,551
+75
+00:05:53,481 --> 00:05:54,381
 a data.
 
-74
-00:05:49,805 --> 00:05:56,562
+76
+00:05:56,635 --> 00:06:03,392
 O sistema calcula a quantidade total, baixa o
 estoque da semente e apropria o custo
 
-75
-00:05:56,612 --> 00:05:58,335
+77
+00:06:03,442 --> 00:06:05,165
 no talhão e no ciclo.
 
-76
-00:05:58,484 --> 00:06:03,769
+78
+00:06:05,315 --> 00:06:10,599
 Também ficam registradas a colheita prevista,
 a produtividade esperada e a receita
 
-77
-00:06:03,819 --> 00:06:04,504
+79
+00:06:10,649 --> 00:06:11,335
 esperada.
 
-78
-00:06:04,554 --> 00:06:07,114
+80
+00:06:11,385 --> 00:06:13,945
 Na pulverização, uma aplicação
 pode cobrir vários talhões.
 
-79
-00:06:07,265 --> 00:06:12,681
+81
+00:06:14,095 --> 00:06:19,511
 Para cada produto, você informa a dose por
 hectare, e o sistema calcula o consumo e
 
-80
-00:06:12,731 --> 00:06:14,905
+82
+00:06:19,561 --> 00:06:21,735
 baixa o estoque pelo custo médio.
 
-81
-00:06:15,054 --> 00:06:19,796
+83
+00:06:21,885 --> 00:06:26,626
 Quando o insumo é aplicado no talhão, o custo
 vai direto para aquele talhão, por
 
-82
-00:06:19,846 --> 00:06:20,484
+84
+00:06:26,676 --> 00:06:27,315
 absorção.
 
-83
-00:06:20,534 --> 00:06:26,019
+85
+00:06:27,365 --> 00:06:32,849
 Quando a aplicação é lançada num centro de
 custo, o custo é dividido entre os
 
-84
-00:06:26,069 --> 00:06:26,744
+86
+00:06:32,899 --> 00:06:33,575
 talhões.
 
-85
-00:06:26,794 --> 00:06:30,625
+87
+00:06:33,625 --> 00:06:37,455
 Esses lançamentos também podem ser
 feitos fora do escritório.
 
-86
-00:06:30,775 --> 00:06:36,552
+88
+00:06:37,605 --> 00:06:43,382
 Pelo App Campo, no celular, o operador
 registra aplicações, abastecimentos e chuva,
 
-87
-00:06:36,602 --> 00:06:40,954
+89
+00:06:43,432 --> 00:06:47,784
 mesmo sem sinal, e os dados
 sincronizam quando houver conexão.
 
-88
-00:06:41,104 --> 00:06:45,895
+90
+00:06:47,935 --> 00:06:52,725
 E o Arato também atende pelo WhatsApp: você
 envia a foto de uma nota fiscal, um
 
-89
-00:06:45,945 --> 00:06:49,314
+91
+00:06:52,775 --> 00:06:56,145
 áudio ou uma mensagem de texto,
 e o lançamento é feito.
 
-90
-00:06:49,465 --> 00:06:54,865
+92
+00:06:56,295 --> 00:07:01,695
 No mesmo WhatsApp está a Olívia, o agente do
 Arato, que tira dúvidas de uso, faz o
 
-91
-00:06:54,915 --> 00:06:57,174
+93
+00:07:01,745 --> 00:07:04,005
 suporte e acompanha a implantação.
 
-92
-00:07:01,539 --> 00:07:07,071
+94
+00:07:08,369 --> 00:07:13,901
 Em Produção, Colheita, cada colheita é
 aberta por ciclo, talhão e armazém de
 
-93
-00:07:07,121 --> 00:07:08,021
+95
+00:07:13,951 --> 00:07:14,851
 destino.
 
-94
-00:07:09,140 --> 00:07:13,457
+96
+00:07:15,970 --> 00:07:20,287
 Cada caminhão é um romaneio: data, placa,
 motorista, peso bruto e tara, por balança
 
-95
-00:07:13,507 --> 00:07:14,560
+97
+00:07:20,337 --> 00:07:21,390
 física ou digitação.
 
-96
-00:07:16,206 --> 00:07:21,363
+98
+00:07:23,036 --> 00:07:28,193
 Com a umidade, a impureza e os grãos
 avariados, o sistema aplica a tabela de
 
-97
-00:07:21,413 --> 00:07:25,456
+99
+00:07:28,243 --> 00:07:32,286
 classificação, desconta o peso e
 calcula as sacas líquidas.
 
-98
-00:07:25,776 --> 00:07:30,966
+100
+00:07:32,606 --> 00:07:37,796
 O romaneio confirmado dá
 entrada no estoque de grãos.
 
-99
-00:07:34,464 --> 00:07:39,918
+101
+00:07:41,294 --> 00:07:46,748
 Se houver erro, o romaneio pode ser estornado,
 volta a rascunho e pode ser corrigido
 
-100
-00:07:39,968 --> 00:07:40,868
+102
+00:07:46,798 --> 00:07:47,698
 ou excluído.
 
-101
-00:07:44,279 --> 00:07:49,167
+103
+00:07:51,109 --> 00:07:55,997
 Ao finalizar a colheita, o sistema registra a
 produtividade do talhão em sacas por
 
-102
-00:07:49,217 --> 00:07:50,117
+104
+00:07:56,047 --> 00:07:56,947
 hectare.
 
-103
-00:07:50,895 --> 00:07:56,152
+105
+00:07:57,725 --> 00:08:02,982
 No exemplo, a soja variou de cinquenta e sete
 a sessenta e cinco sacas por hectare,
 
-104
-00:07:56,202 --> 00:07:59,015
+106
+00:08:03,032 --> 00:08:05,845
 e o menor resultado é o do
 talhão arrendado.
 
-105
-00:07:59,165 --> 00:08:05,058
+107
+00:08:05,995 --> 00:08:11,888
 O Estoque de Grãos mostra entradas, saídas,
 quebra técnica e saldo por produto e por
 
-106
-00:08:05,108 --> 00:08:06,008
+108
+00:08:11,938 --> 00:08:12,838
 depósito.
 
-107
-00:08:10,106 --> 00:08:15,554
+109
+00:08:16,936 --> 00:08:22,384
 Em Comercial e Logística, Contratos de Grãos,
 cada contrato de venda tem comprador,
 
-108
-00:08:15,604 --> 00:08:20,706
+110
+00:08:22,434 --> 00:08:27,536
 produto, safra, volume, preço, prazo de
 entrega e a operação fiscal da venda.
 
-109
-00:08:22,250 --> 00:08:27,330
+111
+00:08:29,080 --> 00:08:34,160
 A lista mostra o volume contratado, o
 entregue e o saldo de cada contrato.
 
-110
-00:08:28,573 --> 00:08:33,563
+112
+00:08:35,403 --> 00:08:40,393
 O arrendamento é cadastrado em Contratos de
 Arrendamento, com o proprietário, a área
 
-111
-00:08:33,612 --> 00:08:36,433
+113
+00:08:40,443 --> 00:08:43,263
 e o pagamento em sacas por
 hectare ou em reais.
 
-112
-00:08:36,582 --> 00:08:41,860
+114
+00:08:43,413 --> 00:08:48,690
 No pagamento em sacas, a função Gerar por
 Safra cria um contrato de grãos de
 
-113
-00:08:41,910 --> 00:08:44,153
+115
+00:08:48,740 --> 00:08:50,983
 comprometimento para cada safra.
 
-114
-00:08:44,303 --> 00:08:49,224
+116
+00:08:51,133 --> 00:08:56,054
 No exemplo, seiscentos hectares a dez sacas
 por hectare geram seis mil sacas por
 
-115
-00:08:49,274 --> 00:08:49,623
+117
+00:08:56,104 --> 00:08:56,453
 ano.
 
-116
-00:08:49,673 --> 00:08:54,266
+118
+00:08:56,503 --> 00:09:01,096
 Em Compromissos em Grãos ficam todas as
 sacas já comprometidas: vendas,
 
-117
-00:08:54,316 --> 00:08:56,933
+119
+00:09:01,146 --> 00:09:03,763
 arrendamentos, compra de terra e barter.
 
-118
-00:08:57,083 --> 00:09:02,428
+120
+00:09:03,913 --> 00:09:09,258
 A Posição de Comercialização gera o relatório
 sintético ou analítico de contratado,
 
-119
-00:09:02,478 --> 00:09:04,883
+121
+00:09:09,308 --> 00:09:11,713
 entregue e saldo, em PDF ou planilha.
 
-120
-00:09:09,240 --> 00:09:14,410
+122
+00:09:16,070 --> 00:09:21,240
 A venda é faturada em Documentos
 Fiscais, Saídas, Venda por Contrato.
 
-121
-00:09:14,612 --> 00:09:19,762
+123
+00:09:21,442 --> 00:09:26,592
 Ao escolher o contrato, o sistema traz o
 comprador, o produto, o preço e o saldo, e
 
-122
-00:09:19,812 --> 00:09:24,512
+124
+00:09:26,642 --> 00:09:31,342
 a nota pode ser emitida a partir dos
 romaneios de saída ou de forma direta.
 
-123
-00:09:25,150 --> 00:09:31,426
+125
+00:09:31,980 --> 00:09:38,256
 Transportadoras, veículos e motoristas são
 cadastrados em Fretes e Transporte, com
 
-124
-00:09:31,476 --> 00:09:37,597
+126
+00:09:38,306 --> 00:09:44,427
 RNTRC, tipo de carroceria, tara e capacidade,
 e são usados na NF-e, no CT-e e no
 
-125
-00:09:37,647 --> 00:09:38,547
+127
+00:09:44,477 --> 00:09:45,377
 MDF-e.
 
-126
-00:09:40,417 --> 00:09:44,747
+128
+00:09:47,247 --> 00:09:51,577
 O Acerto de Frete fecha o pagamento do
 motorista autônomo por período.
 
-127
-00:09:47,389 --> 00:09:52,762
+129
+00:09:54,219 --> 00:09:59,592
 Em Expedição de Grãos, cada contrato mostra
 o volume já embarcado e o saldo a
 
-128
-00:09:52,812 --> 00:09:58,185
+130
+00:09:59,642 --> 00:10:05,015
 embarcar, e as Cargas em Trânsito
 acompanham o que saiu e ainda não chegou ao
 
-129
-00:09:58,235 --> 00:09:59,135
+131
+00:10:05,065 --> 00:10:05,965
 comprador.
 
-130
-00:10:03,307 --> 00:10:08,340
+132
+00:10:10,137 --> 00:10:15,170
 O Contas a Pagar reúne os títulos gerados
 pelas notas, contratos financeiros,
 
-131
-00:10:08,390 --> 00:10:10,767
+133
+00:10:15,220 --> 00:10:17,597
 arrendamentos e lançamentos manuais.
 
-132
-00:10:10,917 --> 00:10:16,614
+134
+00:10:17,747 --> 00:10:23,444
 Cada título tem a origem, a operação
 gerencial, a safra, o ciclo e o centro de
 
-133
-00:10:16,664 --> 00:10:17,207
+135
+00:10:23,494 --> 00:10:24,037
 custo.
 
-134
-00:10:17,257 --> 00:10:23,067
+136
+00:10:24,087 --> 00:10:29,897
 Os filtros separam vencidos, a vencer,
 parciais e baixados, e a baixa registra a
 
-135
-00:10:23,117 --> 00:10:26,487
+137
+00:10:29,947 --> 00:10:33,317
 data, a forma de pagamento e
 a conta bancária.
 
-136
-00:10:26,637 --> 00:10:30,167
+138
+00:10:33,467 --> 00:10:36,997
 O Contas a Receber funciona da
 mesma forma para as receitas.
 
-137
-00:10:31,936 --> 00:10:36,936
+139
+00:10:38,766 --> 00:10:43,766
 Na Conciliação Bancária, você importa o
 extrato OFX de qualquer banco.
 
-138
-00:10:37,086 --> 00:10:42,186
+140
+00:10:43,916 --> 00:10:49,016
 O sistema compara cada transação com as baixas
 por valor e data e sugere os pares.
 
-139
-00:10:42,336 --> 00:10:43,116
+141
+00:10:49,166 --> 00:10:49,946
 No exemplo, foram vinte e nove sugestões.
 
-140
-00:10:43,166 --> 00:10:47,556
+142
+00:10:49,996 --> 00:10:54,386
 O que não tem correspondência fica
 pendente, como tarifas e IOF.
 
-141
-00:10:47,706 --> 00:10:53,672
+143
+00:10:54,536 --> 00:11:00,502
 O Fluxo de Caixa mostra o previsto e o
 realizado por dia, mês ou ano, com saldo
 
-142
-00:10:53,722 --> 00:10:55,246
+144
+00:11:00,552 --> 00:11:02,076
 acumulado por conta.
 
-143
-00:10:56,298 --> 00:11:01,889
+145
+00:11:03,128 --> 00:11:08,719
 E o relatório de Endividamento organiza os
 contratos bancários por instituição e por
 
-144
-00:11:01,939 --> 00:11:03,148
+146
+00:11:08,769 --> 00:11:09,978
 ano de vencimento.
 
-145
-00:11:05,637 --> 00:11:11,857
+147
+00:11:12,467 --> 00:11:18,687
 Em Configurações, Parâmetros do Sistema, a aba
 Tributação por NCM define ICMS, PIS,
 
-146
-00:11:11,907 --> 00:11:18,177
+148
+00:11:18,737 --> 00:11:25,007
 COFINS, IBS e CBS de cada produto, e o sistema
 aplica essa tabela ao emitir a NF-e.
 
-147
-00:11:18,327 --> 00:11:23,863
+149
+00:11:25,157 --> 00:11:30,693
 O Arato traz os padrões do agro de Mato
 Grosso: grãos com ICMS diferido nas
 
-148
-00:11:23,913 --> 00:11:29,821
+150
+00:11:30,743 --> 00:11:36,651
 operações internas e base reduzida nas
 interestaduais, PIS e COFINS com alíquota
 
-149
-00:11:29,871 --> 00:11:36,078
+151
+00:11:36,701 --> 00:11:42,908
 zero, e a classificação tributária de IBS e CBS
 da Lei Complementar 214, com redução
 
-150
-00:11:36,128 --> 00:11:42,334
+152
+00:11:42,958 --> 00:11:49,164
 de sessenta por cento para produto agropecuário
 in natura e para os insumos do anexo
 
-151
-00:11:42,384 --> 00:11:42,857
+153
+00:11:49,214 --> 00:11:49,687
 nove.
 
-152
-00:11:42,907 --> 00:11:48,863
+154
+00:11:49,737 --> 00:11:55,693
 Em Fiscal ficam também o LCDPR, gerado a
 partir das baixas do financeiro, as
 
-153
-00:11:48,913 --> 00:11:55,265
+155
+00:11:55,743 --> 00:12:02,095
 certidões negativas com o controle de
 validade, o certificado digital e a tela de
 
-154
-00:11:55,315 --> 00:12:00,057
+156
+00:12:02,145 --> 00:12:06,887
 IBS e CBS 2027, com o cronograma e
 a calculadora da reforma.
 
-155
-00:12:02,547 --> 00:12:07,625
+157
+00:12:09,327 --> 00:12:14,511
 Em Resultados, o DRE Agrícola mostra receita,
 custos por categoria, margem bruta,
 
-156
-00:12:07,675 --> 00:12:11,727
+158
+00:12:14,561 --> 00:12:18,697
 EBITDA, despesas financeiras e
 resultado, por safra e por ciclo.
 
-157
-00:12:11,878 --> 00:12:17,401
+159
+00:12:18,847 --> 00:12:24,503
 A receita pode vir dos títulos reais do
 contas a receber, dos contratos de venda
 
-158
-00:12:17,451 --> 00:12:22,328
+160
+00:12:24,553 --> 00:12:29,547
 confirmados ou de uma estimativa pela
 colheita e o preço do orçamento.
 
-159
-00:12:22,478 --> 00:12:27,703
+161
+00:12:29,698 --> 00:12:34,696
 Os valores podem ser vistos em reais, por
 hectare, por saca ou em percentual da
 
-160
-00:12:27,753 --> 00:12:28,653
+162
+00:12:34,746 --> 00:12:35,646
 receita.
 
-161
-00:12:28,793 --> 00:12:33,623
-No exemplo, a safra 2025/2026 fechou com
-receita de vinte e oito milhões de reais,
-
-162
-00:12:33,673 --> 00:12:38,613
-custo de quatorze vírgula sete milhões e
-resultado de treze vírgula quatro milhões.
-
 163
-00:12:38,763 --> 00:12:44,283
+00:12:36,099 --> 00:12:40,859
+No exemplo, com a receita estimada pela
+colheita, a safra 2025/2026 fechou com
+
+164
+00:12:40,909 --> 00:12:45,730
+receita de trinta e dois vírgula quatro
+milhões de reais, custo de vinte e três
+
+165
+00:12:45,780 --> 00:12:50,664
+vírgula sete milhões e resultado de oito
+vírgula sete milhões: dezoito sacas por
+
+166
+00:12:50,714 --> 00:12:53,859
+hectare de margem na soja e
+vinte e cinco no milho.
+
+167
+00:12:54,009 --> 00:12:59,784
 O Custo por hectare e a Produtividade mostram
 os mesmos números por ciclo, e cada
 
-164
-00:12:44,333 --> 00:12:48,803
+168
+00:12:59,834 --> 00:13:04,509
 valor pode ser aberto para conferir
 os lançamentos que o compõem.
 
-165
-00:12:48,953 --> 00:12:53,053
+169
+00:13:04,659 --> 00:13:09,069
 As Regras de Rateio distribuem as despesas
 gerais da safra entre os ciclos.
 
-166
-00:12:57,407 --> 00:13:03,070
+170
+00:13:13,417 --> 00:13:19,080
 Em Configurações, Usuários e Permissões, cada
 usuário recebe um grupo de permissões,
 
-167
-00:13:03,120 --> 00:13:05,977
+171
+00:13:19,130 --> 00:13:21,987
 e a Auditoria registra quem alterou o quê.
 
-168
-00:13:08,109 --> 00:13:13,454
+172
+00:13:24,119 --> 00:13:29,464
 As Automações rodam todos os dias: alerta
 por e-mail de contas, arrendamentos e
 
-169
-00:13:13,504 --> 00:13:18,918
+173
+00:13:29,514 --> 00:13:34,928
 certificado a vencer, relatório financeiro
 semanal, atualização das cotações e a
 
-170
-00:13:18,968 --> 00:13:21,769
+174
+00:13:34,978 --> 00:13:37,779
 importação automática de notas pelo SIEG.
 
-171
-00:13:21,919 --> 00:13:27,132
+175
+00:13:37,929 --> 00:13:43,142
 E para dúvidas de uso, a Olívia, assistente do
 Arato, responde dentro do sistema e
 
-172
-00:13:27,182 --> 00:13:29,879
+176
+00:13:43,192 --> 00:13:45,889
 pelo WhatsApp, com o caminho de cada tela.
 
-173
-00:13:38,662 --> 00:13:41,242
+177
+00:13:54,672 --> 00:13:57,252
 Esta foi a apresentação técnica do Arato.
 
-174
-00:13:41,392 --> 00:13:49,288
+178
+00:13:57,402 --> 00:14:05,298
 Para testar com os dados da sua fazenda, comece
 o teste de quatorze dias, gratuito e
 
-175
-00:13:49,338 --> 00:13:53,122
+179
+00:14:05,348 --> 00:14:09,132
 sem cartão, em arato ponto agr ponto br.
 
-176
-00:13:53,272 --> 00:13:58,615
+180
+00:14:09,282 --> 00:14:14,625
 Ou fale com um consultor pelo WhatsApp,
 (65) 9 9288-5434, ou pelo e-mail
 
-177
-00:13:58,665 --> 00:14:00,462
+181
+00:14:14,675 --> 00:14:16,472
 contato@raccolto.com.br.
 

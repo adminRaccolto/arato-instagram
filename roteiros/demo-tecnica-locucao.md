@@ -33,7 +33,7 @@ No exemplo, a safra 2025/2026 tem dois ciclos: soja em três mil hectares e milh
 No Planejamento de Safra, escolha o ano-safra e o ciclo e crie o orçamento com área, produtividade esperada e preço de referência.
 Com isso o sistema calcula a receita esperada, as deduções de Funrural e SENAR, a margem líquida e o ponto de equilíbrio em sacas por hectare.
 Os itens do orçamento são lançados por categoria: sementes, fertilizantes, defensivos, correção de solo, operações, arrendamento e outros.
-A aba Planejado contra Realizado compara cada categoria com o custo real, que vem do consumo de estoque e dos títulos classificados no ciclo. No exemplo, defensivos estão quatorze vírgula nove por cento acima do previsto.
+A aba Planejado contra Realizado compara cada categoria com o custo real, que vem do consumo de estoque e dos títulos classificados no ciclo. No exemplo, o orçamento da soja fecha com ponto de equilíbrio de quarenta e quatro sacas por hectare e folga de dezoito sacas; no milho, noventa sacas de equilíbrio e folga de vinte e cinco.
 
 ## 5. Compras e notas fiscais de entrada · ~110 s
 As notas de compra ficam em Documentos Fiscais, Notas de Fornecedores.
@@ -99,7 +99,7 @@ Em Fiscal ficam também o LCDPR, gerado a partir das baixas do financeiro, as ce
 Em Resultados, o DRE Agrícola mostra receita, custos por categoria, margem bruta, EBITDA, despesas financeiras e resultado, por safra e por ciclo.
 A receita pode vir dos títulos reais do contas a receber, dos contratos de venda confirmados ou de uma estimativa pela colheita e o preço do orçamento.
 Os valores podem ser vistos em reais, por hectare, por saca ou em percentual da receita.
-No exemplo, a safra 2025/2026 fechou com receita de vinte e oito milhões de reais, custo de quatorze vírgula sete milhões e resultado de treze vírgula quatro milhões.
+No exemplo, com a receita estimada pela colheita, a safra 2025/2026 fechou com receita de trinta e dois vírgula quatro milhões de reais, custo de vinte e três vírgula sete milhões e resultado de oito vírgula sete milhões: dezoito sacas por hectare de margem na soja e vinte e cinco no milho.
 O Custo por hectare e a Produtividade mostram os mesmos números por ciclo, e cada valor pode ser aberto para conferir os lançamentos que o compõem.
 As Regras de Rateio distribuem as despesas gerais da safra entre os ciclos.
 
@@ -114,7 +114,10 @@ Para testar com os dados da sua fazenda, comece o teste de quatorze dias, gratui
 Ou fale com um consultor pelo WhatsApp, (65) 9 9288-5434, ou pelo e-mail contato@raccolto.com.br.
 
 ---
-### Respostas do Gino (08/12/2026)
+### Ajuste de 09/12/2026
+Números da conta demo corrigidos pelo Gino: soja com ponto de equilíbrio 44 sc/ha e margem 18 sc/ha; milho com PE 90 sc/ha e margem 25 sc/ha (115 sc/ha). Blocos 4 e 13 regravados.
+
+## Respostas do Gino (08/12/2026)
 1. Voz: Lucilene (a mesma das videoaulas).
 2. Abertura e fecho: cartela. Personagem fictício da Olívia só se ficar realmente natural (testar à parte).
 3. Estoque por custo médio. Insumo aplicado no talhão: custo por absorção no talhão. Lançado em centro de custo: dividido entre os talhões.
