@@ -11,3 +11,6 @@ Quanto você deve hoje, somando todas as fazendas? Se a resposta depende de liga
 Custeio, CPR e investimento numa tela só: saldo, carência, dívida em dólar convertida pela PTAX e aviso de vencimento por e-mail antes da parcela chegar.
 Chame no WhatsApp e veja o Arato com os números da sua fazenda.
 Arato. Clareza para decidir.
+
+## Cards "aparelho" (lucro e dívida, 09/12/2026): destino do botão
+Botão de link externo "Veja a demonstração" → https://app.raccolto.com.br/arato-assistir/ (confirmado pelo Gino no chat de anúncios). Aguardando o "sim" do Gino para impulsionar.
