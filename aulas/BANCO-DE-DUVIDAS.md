@@ -29,4 +29,9 @@
 | 23 | "Lancei os romaneios dentro da colheita, mas o card continua **⚖ Aguardando pesagem** e o **Finalizar Colheita** mostra **0,0 sc**." | Falha do sistema (07/12/2026): o total da colheita não somava os romaneios. | **Corrigido no sistema em 07/12/2026**: o card mostra peso, sacas e sc/ha, e o Finalizar avisa que a entrada já foi feita pelos romaneios. | ✅ corrigido |
 | 24 | "Cliquei em **Finalizar Colheita** e a janela fechou, mas a colheita **continua aberta**." | Falha do sistema (07/12/2026): o botão fecha a janela sem gravar nada (nenhuma chamada ao servidor). | **Corrigido no sistema em 07/12/2026.** | ✅ corrigido |
 
-_Atualizado em 06/12/2026 (Aulas 02 a 05 e preparação da conta demo)._
+| 25 | "No cadastro da máquina, digitei 2022 no **Ano de fabricação** e apareceu **2.022**." | Falha de máscara (10/12/2026): o campo usa separador de milhar. O ano é gravado certo, só a exibição fica estranha. Para o Gino: tirar a máscara numérica do campo de ano. |
+| 26 | "No **Proprietário / Locador** do arrendamento não aparece ninguém." | Só aparecem pessoas com a subcategoria **Arrendante** (Cadastros → Entidades → Pessoas e Entidades). Cadastre o dono da terra com essa subcategoria e volte ao arrendamento (Aula 08). |
+| 27 | "Digitei 600 na área arrendada e ficou 6,00." | A área conta os centavos: para 600 ha, digite **60000**. O mesmo vale para estoque, valor unitário e saldo inicial (Aulas 08, 09 e 11). |
+| 28 | "Salvei a conta bancária e não apareceu a janela de **Confirmar**." | Normal: a conta bancária salva direto. As outras fichas pedem confirmação. |
+
+_Atualizado em 10/12/2026 (Aulas 06 a 12, layout novo)._
