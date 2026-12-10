@@ -29,7 +29,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 11 | Insumos e depósitos | Cadastros → Agrícola → Catálogo de Insumos, Grupos de Insumos, Unidades de Medida, Princípios Ativos, Depósitos & Armazéns, Itens Gerais | ✅ (layout novo; depósito "Barracão de Insumos" e insumo fictício "Herbicida Exemplo 480"; grupos, unidades e princípios ativos só citados) |
 | 12 | Máquinas e combustível | Cadastros → Patrimônio → Máquinas e Veículos; Agrícola → Combustíveis & Bombas | ✅ (layout novo; "Trator 01" e "Tanque da Sede" fictícios) |
 | 13 | Funcionários, empresas e patrimônio | Cadastros → Funcionários, Empresas, Imóveis Urbanos, Benfeitorias, Bens (Alienação) | ✅ (layout novo; funcionário fictício e benfeitoria "Casa Sede"; tabela de funcionários reais borrada; empresas, imóveis e bens só citados) |
-| 14 | Usuários e permissões | Configurações → Usuários e Permissões; Auditoria | ⏳ |
+| 14 | Usuários e permissões | Configurações → Usuários e Permissões; Auditoria | ✅ (layout novo; grupo "Equipe Financeira" pelo perfil pronto; nenhum usuário criado; nomes e e-mails borrados) |
 
 ## Bloco 2. Planejamento e lavoura
 | # | Aula | Telas | Status |
