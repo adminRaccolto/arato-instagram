@@ -124,7 +124,8 @@ Citar concorrentes pelo nome · citar clientes/fazendas sem autorização · pro
 - **Operação: manual pelo Gino** (decisão de 09/12: não subir o plano do Windsor). O Claude prepara as configurações e os textos e analisa os números que o Gino trouxer; o Gino (ou o plugin do Chrome, com o "sim" dele) monta e ativa.
 - **Google Ads:** R$ 15/dia, rede de pesquisa. Textos em `anuncios/google-ads-rsa.md`.
 - **Destinos:** teste grátis de 14 dias `https://web.arato.agr.br/cadastro?fluxo=teste`; demonstração `https://www.arato.agr.br/demonstracao` (vídeo curto de apresentação; o vídeo de 14 min saiu do ar, 10/12/2026).
-- ⏳ Falta: verba do Meta; confirmar a tag do Google (GTM-PZC86T4R) nas duas páginas de destino.
+- **Meta Ads ATIVO desde 10/12/2026** (Gino): campanha "Arato | Tráfego | Demonstração", anúncio "Incerteza 2027" (`anuncios/2026-12-incerteza-2027.jpg`), R$ 20/dia, 14 dias (até ~24/12), limite da conta R$ 280, só feeds, 9 estados. Revisões: 14/12, 17/12 e 24/12 (números trazidos pelo Gino).
+- ⏳ Falta: confirmar a tag do Google (GTM-PZC86T4R) nas duas páginas de destino.
 
 ## 14. Comentários e Directs (aprovado 25/11)
 - **Comentários:** o Claude responde pelo Windsor.ai **sem aprovação prévia**, dentro destas regras:
