@@ -26,7 +26,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 08 | **Arrendamento (aula exclusiva)** | Editar Fazenda → Arrendamentos → Comercial & Logística → Contratos de Arrendamento (Gerar por Safra) → em sacas: Contrato de Grãos de comprometimento → Compromissos em Grãos; em R$: Contas a Pagar → Baixar | ✅ (layout novo; arrendante fictício José Antônio Ribeiro, 600 ha, 10 sc/ha, 5 safras) |
 | 09 | Contas bancárias e formas de pagamento | Cadastros → Financeiro → Contas Bancárias; Formas de Pagamento | ✅ (layout novo; conta fictícia Sicredi e forma 30/60/90; banco das contas existentes borrado) |
 | 10 | Centros de custo e operações gerenciais | Cadastros → Financeiro → Centros de Custo; Configurações → Operações Gerenciais; Plano de Contas | ✅ (layout novo; centro de custo "Lavoura Boa Esperança"; operações gerenciais e plano de contas apresentados) |
-| 11 | Insumos e depósitos | Cadastros → Agrícola → Catálogo de Insumos, Grupos de Insumos, Unidades de Medida, Princípios Ativos, Depósitos & Armazéns, Itens Gerais | ⏳ |
+| 11 | Insumos e depósitos | Cadastros → Agrícola → Catálogo de Insumos, Grupos de Insumos, Unidades de Medida, Princípios Ativos, Depósitos & Armazéns, Itens Gerais | ✅ (layout novo; depósito "Barracão de Insumos" e insumo fictício "Herbicida Exemplo 480"; grupos, unidades e princípios ativos só citados) |
 | 12 | Máquinas e combustível | Cadastros → Patrimônio → Máquinas e Veículos; Agrícola → Combustíveis & Bombas | ⏳ |
 | 13 | Funcionários, empresas e patrimônio | Cadastros → Funcionários, Empresas, Imóveis Urbanos, Benfeitorias, Bens (Alienação) | ⏳ |
 | 14 | Usuários e permissões | Configurações → Usuários e Permissões; Auditoria | ⏳ |
