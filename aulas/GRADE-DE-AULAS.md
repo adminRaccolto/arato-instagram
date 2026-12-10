@@ -24,7 +24,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 06 | Safras e ciclos | Produção → Planejamento → Safras e Ciclos | ✅ (gravada no layout novo, menu do dock) |
 | 07 | Pessoas e entidades | Cadastros → Entidades → Pessoas e Entidades (fornecedor, comprador, proprietário de terra; busca na Receita) | ✅ (layout novo; exemplo com CNPJ público do Banco do Brasil) |
 | 08 | **Arrendamento (aula exclusiva)** | Editar Fazenda → Arrendamentos → Comercial & Logística → Contratos de Arrendamento (Gerar por Safra) → em sacas: Contrato de Grãos de comprometimento → Compromissos em Grãos; em R$: Contas a Pagar → Baixar | ✅ (layout novo; arrendante fictício José Antônio Ribeiro, 600 ha, 10 sc/ha, 5 safras) |
-| 09 | Contas bancárias e formas de pagamento | Cadastros → Financeiro → Contas Bancárias; Formas de Pagamento | ⏳ |
+| 09 | Contas bancárias e formas de pagamento | Cadastros → Financeiro → Contas Bancárias; Formas de Pagamento | ✅ (layout novo; conta fictícia Sicredi e forma 30/60/90; banco das contas existentes borrado) |
 | 10 | Centros de custo e operações gerenciais | Cadastros → Financeiro → Centros de Custo; Configurações → Operações Gerenciais; Plano de Contas | ⏳ |
 | 11 | Insumos e depósitos | Cadastros → Agrícola → Catálogo de Insumos, Grupos de Insumos, Unidades de Medida, Princípios Ativos, Depósitos & Armazéns, Itens Gerais | ⏳ |
 | 12 | Máquinas e combustível | Cadastros → Patrimônio → Máquinas e Veículos; Agrícola → Combustíveis & Bombas | ⏳ |
