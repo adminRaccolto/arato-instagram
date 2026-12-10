@@ -32,7 +32,7 @@
 
 | 09/12/2026 | tarde (pub. 18:30) | Milho MT precisa de 83 sc/ha para o custo operacional (Canal Rural / Cepea) | biblioteca/milho-1 | sem aprovação até 18:30, não publicado (Gino reprovou a trilha sintética; mandei versões com música do banco da HeyGen, sem escolha a tempo) | |
 
-| 10/12/2026 | noite→manhã (pub. 06:30) | Milho MT 83 sc/ha (reaproveitado da tarde de 09/12) | biblioteca/milho-1 | sem aprovação até 06:30, não publicado; Gino pediu ajuste do texto em 10/12 | |
+| 10/12/2026 | noite→manhã (pub. 06:30) | Milho MT 93 sc/ha só para empatar (fonte Raccolto Gestão, a pedido do Gino; antes 83 sc/ha Cepea) | biblioteca/milho-1 | não saiu às 06:30; refeito e publicado ~08:15 ("Publica agora") | Story IG 18261357658308915 · Story FB 3241110882753742 |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
