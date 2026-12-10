@@ -56,6 +56,21 @@ pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma
 
 > ⏳ **Trilha dos vídeos** (Gino, 07/12): a trilha sintética precisa melhorar. Manter por enquanto; explorar alternativas (trilhas livres de direitos) depois.
 
+## PLANO ENXUTO (Gino, 10/12/2026; vale a partir de sex 11/12) — substitui as quantidades abaixo
+Por semana, Instagram e Facebook: **14 peças** (antes 36). TikTok: **8 vídeos**. Planilha: https://claude.ai/artifact/5MLYwSGwcunsfySKw8JRFc
+| Peça | Quando | IG + FB | TikTok |
+|---|---|---|---|
+| Reel "problema" | seg 05:30 | 1 | 1 |
+| Clone de gestão | ter 05:30 | 1 | 1 |
+| Carrossel educativo | qua 05:30 | 1 | — |
+| Clone do Arato | qui 05:30 | 1 | 1 |
+| Story gancho (um por post do feed) | seg a qui 05:30 | 4 | — |
+| Story de notícia | seg a sex 06:30 (rodada da noite, dom a qui 21:38) | 5 | 5 (vídeo da mesma notícia, 06:30) |
+| Story de fim de semana | dom 12:00 | 1 | — |
+**Saem da rotina:** Reel "problema resolvido na tela" de sexta, Stories de interação (12:00), Stories de CTA (19:00), Story de sábado,
+rodada de notícias da tarde (16:38 / 18:30) e notícias no fim de semana. LinkedIn (Gino e página): só os 2 clones por semana.
+Vídeos: trilha do banco de músicas da HeyGen (a sintética foi reprovada em 09/12).
+
 ## A. Rodada de notícias (desde 06/12/2026: 2 por dia)
 | Rodada (disparo) | Publicação | Onde |
 |---|---|---|
