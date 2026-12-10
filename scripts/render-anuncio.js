@@ -40,7 +40,7 @@ function aparelho(a) {
   return `<style>@font-face{font-family:Anton;src:url(${fnt('anton.woff2')})}@font-face{font-family:Mont;font-weight:800;src:url(${fnt('montserrat-800.woff2')})}@font-face{font-family:Mont;font-weight:900;src:url(${fnt('montserrat-900.woff2')})}
 *{margin:0;padding:0;box-sizing:border-box}body{width:${W}px;height:${H}px;overflow:hidden;font-family:Inter;color:#fff;background:${a.fundo ? `#061628 url(${u(a.fundo)}) center/cover` : 'radial-gradient(110% 70% at 70% 45%,#1E5A8A 0%,#0B2D50 50%,#061628 100%)'}}</style>
 <div style="position:absolute;top:56px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center">
-  <img src="${LB}" style="height:50px"><div style="border:2px solid rgba(255,255,255,.5);border-radius:999px;padding:10px 22px;font-family:Mont;font-weight:800;font-size:22px">${a.tag || 'Sistema de gestão para fazendas de grãos'}</div></div>
+  <img src="${LB}" style="height:50px"><div style="border:2px solid rgba(255,255,255,.5);border-radius:999px;padding:10px 22px;font-family:Mont;font-weight:800;font-size:22px">${a.tag || 'Gestão para Fazendas'}</div></div>
 <div style="position:absolute;top:150px;left:60px;right:60px;font-family:Anton;font-size:${a.tamanho || 100}px;line-height:1.02;text-transform:uppercase">${frase}</div>
 <!-- notebook -->
 <div style="position:absolute;left:40px;top:${a.topo || 470}px">
