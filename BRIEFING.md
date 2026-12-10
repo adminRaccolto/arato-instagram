@@ -111,7 +111,7 @@ Dores: planilha pra tudo; sistema desktop num PC só; lançar a mesma informaç�
 
 ### Oferta comercial (confirmado pelo Gino em 09/12/2026)
 - **Teste grátis de 14 dias.** Pode ser citado em anúncio (não é preço).
-- Página de demonstração (destino dos anúncios): `https://app.raccolto.com.br/arato-assistir/`
+- Página de demonstração (destino dos anúncios): `https://www.arato.agr.br/demonstracao` (vídeo curto de apresentação; o vídeo de 14 min saiu do ar, 10/12/2026)
 
 ### Tom de voz
 Direto, prático, de quem é do campo, sem tecniquês. Palavras do produtor: saca, safra, talhão, romaneio, barter, arrendamento, custeio, LCDPR, nota. Problema primeiro, solução depois. Sem "revolucionário", "o melhor do Brasil" ou economia sem número real. Frases curtas, linguagem do produtor de grãos brasileiro (alcance nacional). Emoji com moderação (🌱🚜🌽).

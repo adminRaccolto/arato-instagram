@@ -123,7 +123,7 @@ Citar concorrentes pelo nome · citar clientes/fazendas sem autorização · pro
 - **Contas (09/12/2026):** Meta: conta de anúncios "Arato - Anúncios" no portfólio "Arato" (fuso Cuiabá, BRL). Google Ads: conta "Arato". Faturamento no CNPJ da empresa.
 - **Operação: manual pelo Gino** (decisão de 09/12: não subir o plano do Windsor). O Claude prepara as configurações e os textos e analisa os números que o Gino trouxer; o Gino (ou o plugin do Chrome, com o "sim" dele) monta e ativa.
 - **Google Ads:** R$ 15/dia, rede de pesquisa. Textos em `anuncios/google-ads-rsa.md`.
-- **Destinos:** teste grátis de 14 dias `https://web.arato.agr.br/cadastro?fluxo=teste`; demonstração `https://app.raccolto.com.br/arato-assistir/`.
+- **Destinos:** teste grátis de 14 dias `https://web.arato.agr.br/cadastro?fluxo=teste`; demonstração `https://www.arato.agr.br/demonstracao` (vídeo curto de apresentação; o vídeo de 14 min saiu do ar, 10/12/2026).
 - ⏳ Falta: verba do Meta; confirmar a tag do Google (GTM-PZC86T4R) nas duas páginas de destino.
 
 ## 14. Comentários e Directs (aprovado 25/11)

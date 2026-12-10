@@ -2,7 +2,7 @@
 
 Status: textos aprovados pelo Gino, com as trocas aprovadas em 09/12. NADA sobe nem gasta verba sem o "sim" dele para a campanha.
 URL final (proposta): `https://web.arato.agr.br/cadastro?fluxo=teste` (página do teste grátis de 14 dias).
-Sitelink para a demonstração: `https://app.raccolto.com.br/arato-assistir/`.
+Sitelink para a demonstração: `https://www.arato.agr.br/demonstracao` (vídeo curto de apresentação; o vídeo de 14 min saiu do ar, 10/12/2026).
 
 ## Títulos (≤30 caracteres; contados)
 1. ERP Para Fazendas de Grãos (26). **FIXAR na posição 1** (único fixado).
@@ -43,5 +43,5 @@ programa para gestão de fazenda · controle financeiro fazenda
 download · crack · curso · apostila · pdf · tcc · faculdade · vaga · emprego · estágio · salário · planilha · excel · modelo
 
 ## Extensões
-- Sitelinks: "Teste Grátis 14 Dias" (cadastro) · "Assista à Demonstração" (arato-assistir)
+- Sitelinks: "Teste Grátis 14 Dias" (cadastro) · "Assista à Demonstração" (www.arato.agr.br/demonstracao)
 - Frases de destaque (≤25): "Teste grátis por 14 dias" · "LCDPR no leiaute oficial" · "NF-e, CT-e e MDF-e" · "Criado em Nova Mutum-MT" 
