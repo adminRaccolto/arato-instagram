@@ -62,3 +62,4 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | qua 09/12 ~21:10 | Story de continuidade do carrossel (qua-2100-carrossel.jpg), aprovado pelo Gino ("As duas coisas") | IG + FB | **publicado**: Story IG 18501990400108863 · Story FB 1879829466694931 | manual |
 | qua 09/12 | Story 19:00 "Salva o carrossel de hoje" | IG + FB | Gino pediu para apagar. A API não deixa (IG: falta a permissão instagram_manage_contents no Windsor; FB: o story não aceita delete_post). **O Gino apaga pelo app.** | |
 | qua 09/12 | Story de continuidade (IG 18501990400108863 · FB 1879829466694931) | IG + FB | Gino pediu para apagar ("continua sem carrossel"). A API não deixa (mesma limitação). **O Gino apaga pelo app.** Carrossel conferido pela API: IG 18080267033758317 está no perfil, https://www.instagram.com/p/DguW3eLjnQy/ | |
+| qui 10/12 12:00 | Story interação (qui-1200-interacao.jpg) | IG + FB | **publicado** | Story IG 18461251474124916 · Story FB 1695259835549415 |
