@@ -34,7 +34,7 @@
 
 | 10/12/2026 | noite→manhã (pub. 06:30) | Milho MT 93 sc/ha só para empatar (fonte Raccolto Gestão, a pedido do Gino; antes 83 sc/ha Cepea) | biblioteca/milho-1 | não saiu às 06:30; refeito e publicado ~08:15 ("Publica agora") | Story IG 18261357658308915 · Story FB 3241110882753742 |
 
-| 10/12/2026 | tarde (pub. 18:30) | Revenda de insumos fecha: Nutrien encerra varejo no Brasil (Canal Rural / Estadão Conteúdo) | catalogo 02-004 (United Soybean Board, CC BY 2.0) | aprovado pelo Gino ("Sim"), agendado 18:30: Story IG + FB (lembrete trig_019qicvbhnWszik7WY9EYKrg) + TikTok (trilha A do banco HeyGen) | TikTok job f9ed9d5fe43c4e92b9ba471a7f325ea1 · asset fc1d1956c6ab484e980b6242052bdac5 |
+| 10/12/2026 | tarde (pub. 18:30) | Revenda de insumos fecha: Nutrien encerra varejo no Brasil (Canal Rural / Estadão Conteúdo) | catalogo 02-004 (United Soybean Board, CC BY 2.0) | aprovado pelo Gino ("Sim"), **publicado 18:30**: Story IG + FB + TikTok (trilha A do banco HeyGen) | Story IG 18132344974850836 · Story FB 999980462751760 · TikTok job f9ed9d5fe43c4e92b9ba471a7f325ea1 · asset fc1d1956c6ab484e980b6242052bdac5 |
 
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
