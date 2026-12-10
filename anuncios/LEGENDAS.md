@@ -12,21 +12,19 @@ Custeio, CPR e investimento numa tela só: saldo, carência, dívida em dólar c
 Chame no WhatsApp e veja o Arato com os números da sua fazenda.
 Arato. Clareza para decidir.
 
-## Cards "aparelho" (lucro e dívida, 09/12/2026): campanha Meta (proposta de 10/12/2026)
-Destino: https://www.arato.agr.br/demonstracao (vídeo curto de apresentação). O link antigo (app.raccolto.com.br/arato-assistir, vídeo de 14 min) saiu do ar.
-Links com rastreio: `?utm_source=meta&utm_medium=paid&utm_campaign=arato-demo&utm_content=lucro` (ou `divida`).
-Botão do Meta: "Saiba mais". Textos abaixo substituem o "Chame no WhatsApp" (o anúncio leva à demonstração). Aguardando o "sim" do Gino.
+## Cards "aparelho" lucro e dívida (09/12/2026): SUBSTITUÍDOS na campanha Meta pelo card "2027" (10/12/2026)
 
-### Lucro
-Sua fazenda fatura milhões. Mas quanto sobrou dessa safra, de verdade?
-No Arato, a margem de cada safra e de cada talhão aparece direto no sistema: custo, receita e ponto de equilíbrio em sacas por hectare. Sem planilha, sem esperar o fechamento do contador.
-Assista à demonstração e veja como funciona. Se fizer sentido, teste grátis por 14 dias.
-Arato. Clareza para decidir.
-Título: Quanto sobrou da sua safra? · Descrição: Gestão para fazendas de grãos
+## 2026-12-incerteza-2027 — APROVADO pelo Gino em 10/12/2026 (campanha Meta "Arato | Tráfego | Demonstração")
+Card: `anuncios/2026-12-incerteza-2027.jpg` (gerador `scripts/render-anuncio-incerteza.js`).
+Visual: bloco verde com produtor aliviado ao fundo (foto de IA, `fotos/ia/produtor-aliviado-1.jpg`), "2027" gigante,
+"Incerteza? Nos seus números, não."; notebook com o relatório de custos totais (tela real, nomes e fazenda alterados,
+`anuncios/telas/relatorio-custos.jpg`) e celular com a tela Início da conta demo. Selo "Gestão para Fazendas" (sem "de grãos").
+Destino: https://www.arato.agr.br/demonstracao?utm_source=meta&utm_medium=paid&utm_campaign=arato-demo&utm_content=incerteza-2027
+Botão do Meta: "Saiba mais". Posicionamento: só feeds (Instagram e Facebook). Verba: R$ 20/dia.
 
-### Dívida
-Quanto você deve hoje, somando todas as fazendas? Se a resposta depende de ligar pro banco ou pro contador, o Arato resolve.
-Custeio, CPR e investimento numa tela só: saldo, carência, dívida em dólar convertida pela PTAX e aviso de vencimento por e-mail antes da parcela chegar.
-Assista à demonstração e veja como funciona. Se fizer sentido, teste grátis por 14 dias.
+Texto principal:
+2027 já começa cheio de incerteza: clima, preço, juros, câmbio. Isso você não controla. Seus números, sim.
+No Arato, custo, margem e ponto de equilíbrio da safra ficam claros num sistema só, por talhão, em sacas por hectare.
+Assista à demonstração. Se fizer sentido, teste grátis por 14 dias.
 Arato. Clareza para decidir.
-Título: Todas as dívidas numa tela só · Descrição: Gestão para fazendas de grãos
+Título: Seus números não podem ser incerteza · Descrição: Gestão para Fazendas
