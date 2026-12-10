@@ -6,3 +6,4 @@ scripts/aulas/videos/
 
 # Tela de cliente real (aguardando Gino confirmar) — não subir para o repositório público
 anuncios/telas/endividamento-bancos.png
+__pycache__/
