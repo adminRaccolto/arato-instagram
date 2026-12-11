@@ -45,4 +45,7 @@
 
 | 36 | "Cliquei em **Criar Colheita** e apareceu *Escolha o produto (grão) em Produtos cadastrados*." | O campo Produto já vem marcado com "Soja" da lista de **classificação padrão**, que não vale. Escolha o "Soja" do grupo **Produtos cadastrados**. Para o Gino: abrir o campo já no produto cadastrado (ou esconder a lista padrão). |
 
-_Atualizado em 11/12/2026 (Aulas 06 a 21, layout novo)._
+| 37 | "Quero trocar o combustível ligado a uma bomba e não acho o Editar." | A lista de Bombas & Tanques só tem o botão Movimentos: a bomba não pode ser editada nem excluída depois de criada. Para o Gino: incluir Editar/Inativar na bomba. |
+| 38 | "Tenho estoque de diesel no catálogo, mas a bomba mostra 0 L." | O saldo da bomba é separado do catálogo: o diesel entra na bomba pela nota de compra (entrada de combustível). Sem isso, o abastecimento não tem saldo. |
+
+_Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo)._
