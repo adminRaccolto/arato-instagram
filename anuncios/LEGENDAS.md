@@ -28,3 +28,16 @@ No Arato, custo, margem e ponto de equilíbrio da safra ficam claros num sistema
 Assista à demonstração. Se fizer sentido, teste grátis por 14 dias.
 Arato. Clareza para decidir.
 Título: Seus números não podem ser incerteza · Descrição: Gestão para Fazendas
+
+## video-quanto-sobrou-v2 — APROVADO pelo Gino em 11/12/2026 (opção A: conjunto próprio em Reels e Stories, +R$ 10/dia)
+Vídeo: `anuncios/video-quanto-sobrou-v2.mp4` (9:16, 39,5 s; v1 tinha "colheu 61", corrigido para 62 = PE 44 + 18).
+Conjunto: "Vídeo | Reels e Stories" na campanha "Arato | Tráfego | Demonstração", mesmo público do card, R$ 10/dia.
+Destino: https://www.arato.agr.br/demonstracao?utm_source=meta&utm_medium=paid&utm_campaign=arato-demo&utm_content=video-quanto-sobrou
+Botão: "Saiba mais". Declarar conteúdo gerado por IA.
+
+Texto principal:
+A safra fechou. Quanto sobrou, de verdade?
+No Arato, o ponto de equilíbrio em sacas, o custo e o resultado de cada safra aparecem num lugar só. E pelo WhatsApp você manda a nota ou um áudio, e o lançamento é feito.
+Assista à demonstração. Se fizer sentido, teste grátis por 14 dias.
+Arato. Clareza para decidir.
+Título: Quanto sobrou da sua safra? · Descrição: Gestão para Fazendas
