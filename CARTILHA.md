@@ -122,7 +122,7 @@ Citar concorrentes pelo nome · citar clientes/fazendas sem autorização · pro
 - **Objetivo:** mensagens (WhatsApp/Direct) = lead.
 - **Contas (09/12/2026):** Meta: conta de anúncios "Arato - Anúncios" no portfólio "Arato" (fuso Cuiabá, BRL). Google Ads: conta "Arato". Faturamento no CNPJ da empresa.
 - **Operação: manual pelo Gino** (decisão de 09/12: não subir o plano do Windsor). O Claude prepara as configurações e os textos e analisa os números que o Gino trouxer; o Gino (ou o plugin do Chrome, com o "sim" dele) monta e ativa.
-- **Google Ads:** R$ 15/dia, rede de pesquisa. Textos em `anuncios/google-ads-rsa.md`.
+- **Google Ads ATIVO (confirmado pelo Gino em 11/12/2026):** campanha de pesquisa, R$ 15/dia (teto mensal ~R$ 456). Textos em `anuncios/google-ads-rsa.md`. Revisões junto com o Meta: 14/12, 17/12 e 24/12.
 - **Destinos:** teste grátis de 14 dias `https://web.arato.agr.br/cadastro?fluxo=teste`; demonstração `https://www.arato.agr.br/demonstracao` (vídeo curto de apresentação; o vídeo de 14 min saiu do ar, 10/12/2026).
 - **Meta Ads ATIVO desde 10/12/2026** (Gino): campanha "Arato | Tráfego | Demonstração", anúncio "Incerteza 2027" (`anuncios/2026-12-incerteza-2027.jpg`), R$ 20/dia, 14 dias (até ~24/12), limite da conta R$ 280, só feeds, 9 estados. Revisões: 14/12, 17/12 e 24/12 (números trazidos pelo Gino).
 - ⏳ Falta: confirmar a tag do Google (GTM-PZC86T4R) nas duas páginas de destino.
