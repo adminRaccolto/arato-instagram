@@ -52,6 +52,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 23 | Pedido de compra | Comercial & Logística → Pedido de Compras | ✅ `aula23-pedido-de-compra.mp4` (2min06). Relatório de Pedidos fica para depois. |
 | 24 | Nota de fornecedor | Documentos Fiscais → Entradas → Notas de Fornecedores (nota manual ligada ao pedido, itens, processar) | ✅ `aula24-nota-de-fornecedor.mp4` (2min59). |
 | 24b | Nota de fornecedor por XML | Documentos Fiscais → Entradas → Notas de Fornecedores → Nova NF (XML) | ✅ `aula24b-nota-por-xml.mp4` (2min11). XML anonimizado a partir de NF-e real. SIEG fica para depois (conta sem chave). |
+| 24c | Conversão de unidade na entrada | Nota de fornecedor em BAG × cadastro em kg (Bag → Kg, lote de semente) e conferência no Kardex | ✅ `aula24c-conversao-de-unidade.mp4` (2min00) |
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras; Pendências de Classificação | ⏳ |
 | 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
 | 27 | Kardex e transferência entre fazendas | Comercial & Logística → Relatórios → Kardex; Estoque → Transferência entre Fazendas | ✅ `aula27-kardex-e-transferencia.mp4` (2min09). A transferência fica em rascunho (a NF de remessa não é emitida na gravação). |
