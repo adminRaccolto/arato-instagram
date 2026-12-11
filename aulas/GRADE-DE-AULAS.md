@@ -40,8 +40,8 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 16b | Tratamento de sementes | Produção → Operações de Campo → Tratamento de Sementes | ⛔ aguardando correção: erro de permissão ao salvar a ordem (tratamento_sementes) |
 | 17 | Adubação e correção de solo | Adubação de Base; Correção de Solo | ✅ (layout novo; Talhão 01: calcário 2 t/ha e MAP 200 kg/ha no sulco) |
 | 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ✅ (layout novo; terrestre 100 ha com Herbicida Exemplo 480; aérea por drone, Aviação Exemplo) |
-| 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⏳ |
-| 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⏳ |
+| 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⛔ aguardando correção: erro de permissão ao salvar a recomendação (tabela recomendacoes). Roteiro e áudios prontos. |
+| 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⛔ aguardando correção: Pragas & Doenças com erro de permissão (monitoramento_pragas); Pluviometria recusa a fonte padrão "Pluviômetro manual" |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ⏳ |
 | 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
 | 22 | Máquinas no dia a dia | Abastecimento de Máquinas; Manutenções; Custos por Máquina | ⏳ |

@@ -38,4 +38,9 @@
 | 30 | "Digito 200 na **Dose/100kg** do tratamento de sementes e aparece 2,000." | Falha de máscara (11/12/2026): ao digitar tecla por tecla, o campo não passa de um dígito antes da vírgula. Colando o valor, funciona (200,000). Para o Gino: revisar a máscara do campo. |
 | 31 | "No Tratamento de Sementes, o ciclo da minha fazenda não aparece." | O ciclo segue a fazenda escolhida no seletor do alto da tela. Escolha a fazenda primeiro. |
 
-_Atualizado em 11/12/2026 (Aulas 06 a 16, layout novo)._
+| 32 | "Cliquei em **Salvar Recomendação** e nada acontece." | Falha do sistema (11/12/2026): o servidor recusa com *new row violates row-level security policy for table recomendacoes*. Para o Gino: revisar a política de acesso (RLS) da tabela recomendacoes. |
+| 33 | "Cliquei em **Salvar Registro** no Monitoramento de Pragas & Doenças e nada acontece." | Falha do sistema (11/12/2026): *new row violates row-level security policy for table monitoramento_pragas*. Mesmo caso das tabelas tratamento_sementes e recomendacoes. |
+| 34 | "Lancei a chuva no pluviômetro e não salvou." | Falha do sistema (11/12/2026): o campo **Fonte / Equipamento** vem preenchido com "Pluviômetro manual", mas o banco só aceita valores como "manual" ou "pluviometro" (check constraint leituras_pluviometricas_fonte). Para o Gino: trocar o campo livre por uma lista com os valores aceitos. |
+| 35 | "A aba Dados Climáticos mostra *Erro ao buscar dados climáticos*." | Acontece quando a fazenda não tem coordenadas GPS (usa Nova Mutum como padrão) ou quando o serviço de clima está fora do ar. Cadastre as coordenadas da fazenda. |
+
+_Atualizado em 11/12/2026 (Aulas 06 a 20, layout novo)._
