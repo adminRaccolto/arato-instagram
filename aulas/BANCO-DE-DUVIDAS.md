@@ -34,4 +34,8 @@
 | 27 | "Digitei 600 na área arrendada e ficou 6,00." | A área conta os centavos: para 600 ha, digite **60000**. O mesmo vale para estoque, valor unitário e saldo inicial (Aulas 08, 09 e 11). |
 | 28 | "Salvei a conta bancária e não apareceu a janela de **Confirmar**." | Normal: a conta bancária salva direto. As outras fichas pedem confirmação. |
 
-_Atualizado em 10/12/2026 (Aulas 06 a 12, layout novo)._
+| 29 | "Cliquei em **Criar Ordem** no Tratamento de Sementes e apareceu *new row violates row-level security policy for table tratamento_sementes*." | Falha do sistema (11/12/2026): a permissão da tabela não deixa gravar a ordem. Para o Gino: revisar a política de acesso (RLS) da tabela tratamento_sementes. |
+| 30 | "Digito 200 na **Dose/100kg** do tratamento de sementes e aparece 2,000." | Falha de máscara (11/12/2026): ao digitar tecla por tecla, o campo não passa de um dígito antes da vírgula. Colando o valor, funciona (200,000). Para o Gino: revisar a máscara do campo. |
+| 31 | "No Tratamento de Sementes, o ciclo da minha fazenda não aparece." | O ciclo segue a fazenda escolhida no seletor do alto da tela. Escolha a fazenda primeiro. |
+
+_Atualizado em 11/12/2026 (Aulas 06 a 16, layout novo)._
