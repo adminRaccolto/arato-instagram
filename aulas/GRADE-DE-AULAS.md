@@ -32,9 +32,10 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 14 | Usuários e permissões | Configurações → Usuários e Permissões; Auditoria | ✅ (layout novo; grupo "Equipe Financeira" pelo perfil pronto; nenhum usuário criado; nomes e e-mails borrados) |
 
 ## Bloco 2. Planejamento e lavoura
+> Conta Raccolto, a mesma do Bloco 1 (Gino, 11/12: começar e terminar numa única conta; quanto mais vazia, mais aulas).
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 15 | Planejamento de safra e orçamento | Produção → Planejamento de Safra; Orçamento Planejado × Realizado | ⏳ |
+| 15 | Planejamento de safra e orçamento | Produção → Planejamento de Safra; Orçamento Planejado × Realizado | ✅ (layout novo; "Orçamento Soja 26/27" com 3 itens de exemplo) |
 | 16 | Plantio e tratamento de sementes | Produção → Operações de Campo → Plantio; Tratamento de Sementes | ⏳ |
 | 17 | Adubação e correção de solo | Adubação de Base; Correção de Solo | ⏳ |
 | 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ⏳ |
