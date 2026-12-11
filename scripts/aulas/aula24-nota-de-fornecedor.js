@@ -6,7 +6,8 @@ const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SALVAR = process.env.SALVAR === '1';
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = [10.56, 2.21, 2.03, 2.30, 9.08, 12.83, 11.85, 9.59, 10.40, 23.23, 4.78, 17.78, 9.71, 2.30, 6.14];
+const DUR = [10.56, 2.21, 2.03, 2.30, 9.08, 12.83, 11.85, 9.59, 10.40, 23.23, 4.78, 17.78, 9.71, 2.30, 6.14, 8.18];
+const PARTE = process.env.PARTE || 'A';
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 
 (async () => {
@@ -32,8 +33,16 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
   await p.goto('https://web.arato.agr.br/', { waitUntil: 'networkidle' });
   await pausa(p, 2500);
   const ent = p.getByRole('button', { name: 'Entendi' }); if (await ent.isVisible().catch(() => false)) { await ent.dispatchEvent('click'); await pausa(p, 600); }
-  const inicioUtil = (Date.now() - t0) / 1000;
+  const inicioUtil0 = (Date.now() - t0) / 1000;
 
+  if (PARTE === 'B') {
+    await p.goto('https://web.arato.agr.br/fiscal/documentos', { waitUntil: 'networkidle' }); await pausa(p, 2500);
+  }
+  const inicioB = (Date.now() - t0) / 1000;
+  if (PARTE === 'B') {
+    await fala(15, async () => { await pausa(p, 800); await tenta(p.getByText('Agro Insumos Exemplo Ltda')); await pausa(p, 1500); await tenta(p.getByText('Processada').first()); await pausa(p, 1500); await clicar(p, dock('Comercial & Logística'), 300); await clicar(p, dock(/^Relatórios$/), 400); await clicar(p, dock(/^Posição de Insumos$/), 400); });
+    await fala(16, async () => { await pausa(p, 1200); const fz = V(p.locator('select').filter({ has: p.locator('option', { hasText: 'Fazenda Boa Esperança' }) })); await escolher(p, fz, { label: 'Fazenda Boa Esperança' }, 800); await pausa(p, 1500); await tenta(p.getByText('Herbicida Exemplo 480')); await pausa(p, 1500); await tenta(p.locator('tr').filter({ hasText: 'Herbicida Exemplo 480' }).getByText(/200/).first()); });
+  } else {
   await fala(1, async () => { await p.mouse.move(800, 420, { steps: 30 }); await pausa(p, 8000); await moverPara(p, dock('Documentos Fiscais')); });
   await fala(2, async () => { await clicar(p, dock('Documentos Fiscais'), 500); });
   await fala(3, async () => { await clicar(p, dock(/^Entradas$/), 500); });
@@ -61,7 +70,9 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
   await fala(11, async () => { const s = V(m().getByRole('button', { name: /Próximo: Itens/ })); if (SALVAR) { await clicar(p, s, 700); await conf(); } else { await moverPara(p, s); await pausa(p, 400); await clicar(p, V(m().getByRole('button', { name: 'Cancelar', exact: true })), 500); } });
   if (SALVAR) {
     await fala(12, async () => {
-      await digita(V(m().getByPlaceholder('Descrição na NF')), 'HERBICIDA EXEMPLO 480', 1500, 60);
+      await pausa(p, 1500);
+      if (await m().getByText(/Total itens: R\$ 6\.500,00/).count()) { avisos.push('itens vieram do pedido'); await tenta(m().getByText(/Herbicida Exemplo 480/)); await pausa(p, 3000); await tenta(m().getByText(/Total itens/)); valores = { veio: 'pedido' }; return; }
+      const DS = V(m().getByPlaceholder('Descrição na NF')); await clicar(p, DS, 500); await p.keyboard.press('Control+A'); await DS.pressSequentially('HERBICIDA EXEMPLO 480', { delay: 60 });
       await clicar(p, V(m().getByText('— catálogo —')), 800); await p.keyboard.type('Herb', { delay: 100 }); await pausa(p, 800); await clicar(p, p.getByText(/^Herbicida Exemplo 480/).filter({ visible: true }).last(), 600);
       const U = V(m().getByPlaceholder('UN')); await clicar(p, U, 600); await p.keyboard.press('Control+A'); await U.pressSequentially('L', { delay: 100 });
       const Q = V(m().getByPlaceholder('0,000')); await clicar(p, Q, 800); await p.keyboard.press('Control+A'); await Q.pressSequentially('200', { delay: 160 });
@@ -74,10 +85,11 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
     await fala(14, async () => { await clicar(p, V(m().getByRole('button', { name: /Processar NF/ })), 600); await conf(); });
     await fala(15, async () => { await pausa(p, 2000); await tenta(p.getByText('Agro Insumos Exemplo Ltda')); await pausa(p, 1500); await tenta(p.getByText('Processada').first()); });
   }
-  await p.screenshot({ path: `${SAIDA}/aula24-final.png` });
+  }
+  await p.screenshot({ path: `${SAIDA}/aula24${PARTE}-final.png` });
   await pausa(p, 1500);
   const video = p.video(); await ctx.close(); await b.close();
   const caminho = await video.path();
-  fs.writeFileSync(`${SAIDA}/aula24-tempos.json`, JSON.stringify({ video: caminho, inicioUtil, marcas, avisos, valores, fim: (Date.now() - t0) / 1000 }, null, 1));
-  console.log(JSON.stringify({ video: caminho, inicioUtil, n: marcas.length, avisos, valores }));
+  fs.writeFileSync(`${SAIDA}/aula24${PARTE}-tempos.json`, JSON.stringify({ video: caminho, inicioUtil: PARTE === 'B' ? inicioB : inicioUtil0, marcas, avisos, valores, fim: (Date.now() - t0) / 1000 }, null, 1));
+  console.log(JSON.stringify({ video: caminho, inicioUtil: PARTE === 'B' ? inicioB : inicioUtil0, n: marcas.length, avisos, valores }));
 })();

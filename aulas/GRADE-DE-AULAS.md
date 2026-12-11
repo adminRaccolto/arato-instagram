@@ -50,7 +50,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 23 | Pedido de compra | Comercial & Logística → Pedido de Compras | ✅ `aula23-pedido-de-compra.mp4` (2min06). Relatório de Pedidos fica para depois. |
-| 24 | Nota de fornecedor (XML e SIEG) | Documentos Fiscais → Entradas → Notas de Fornecedores (processar, lote, estornar) | ⏳ |
+| 24 | Nota de fornecedor | Documentos Fiscais → Entradas → Notas de Fornecedores (nota manual ligada ao pedido, itens, processar) | ✅ `aula24-nota-de-fornecedor.mp4` (2min59). Importação por XML e SIEG fica para quando houver um XML de exemplo. |
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras; Pendências de Classificação | ⏳ |
 | 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
 | 27 | Estoque de insumos | Posição de Insumos; Kardex; Transferência entre Fazendas | ⏳ |

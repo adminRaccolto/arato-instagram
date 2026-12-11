@@ -52,4 +52,9 @@
 | 41 | "Na janela de Ajuste de Estoque aparece o **e-mail** de quem está lançando." | O rodapé "Operador" mostra nome e e-mail do usuário logado. **Corrigido no sistema em 11/12/2026**: agora mostra só o nome. |
 | 42 | "No Monitoramento de Pragas, o Ciclo mostra **Soja Safra 2026/2027 duas vezes**. Qual é o meu?" | Quando duas fazendas têm ciclo de soja na mesma safra, a lista não mostra o nome do ciclo nem a fazenda. Para o Gino: mostrar o nome do ciclo (ex.: Soja 26/27 Boa Esperança) como nas outras telas. |
 
+| 43 | "Cliquei em **Processar NF** e fica *Processando…*." | Normal: o processamento dá entrada no estoque, lança a conta a pagar e atualiza o pedido. Leva alguns segundos. Não feche a janela antes de terminar. |
+| 44 | "Vinculei o pedido, mas o **emitente** demorou a aparecer." | Os dados do pedido (fornecedor, safra, vencimento, emitente) chegam alguns segundos depois do vínculo. Espere antes de escolher o emitente no cadastro. |
+| 45 | "Vinculei o pedido de compra, mas os **itens** da nota vieram vazios." | Hoje os itens do pedido não são copiados para a nota: lance a descrição, associe o insumo do catálogo e informe quantidade e valor (Aula 24). Para o Gino: avaliar trazer os itens do pedido. |
+| 46 | "Não consigo **excluir** uma nota pendente: *column pendencias_fiscais.nf_entrada_id does not exist*." | Falha do sistema (11/12/2026). **Corrigido no sistema em 11/12/2026**: a nota pendente abre pelo **Abrir** e sai pelo 🗑. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
