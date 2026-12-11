@@ -54,7 +54,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 24b | Nota de fornecedor por XML | Documentos Fiscais → Entradas → Notas de Fornecedores → Nova NF (XML) | ✅ `aula24b-nota-por-xml.mp4` (2min11). XML anonimizado a partir de NF-e real. SIEG fica para depois (conta sem chave). |
 | 24c | Conversão de unidade na entrada | Nota de fornecedor em BAG × cadastro em kg (Bag → Kg, lote de semente) e conferência no Kardex | ✅ `aula24c-conversao-de-unidade.mp4` (2min00) |
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras (Padrões Arato + regra própria) | ✅ `aula25-classificacao-automatica.mp4` (1min55). Pendências de Classificação dependem da SIEG (sem chave na conta). |
-| 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
+| 26 | Devolução de compra, retornos e notas próprias | Notas de Fornecedores → Devolver (só registrar); Retornos Recebidos; Notas Próprias | ✅ `aula26-devolucao-retornos-notas-proprias.mp4` (2min11). Emissão pela SEFAZ não é feita na gravação. |
 | 27 | Kardex e transferência entre fazendas | Comercial & Logística → Relatórios → Kardex; Estoque → Transferência entre Fazendas | ✅ `aula27-kardex-e-transferencia.mp4` (2min09). A transferência fica em rascunho (a NF de remessa não é emitida na gravação). |
 | 28 | Rastreabilidade e auditoria | Rastreabilidade do Item; Auditor Fiscal × Físico; Entradas Fiscais por Produto | ✅ `aula28-rastreabilidade-e-auditoria.mp4` (2min08) |
 
