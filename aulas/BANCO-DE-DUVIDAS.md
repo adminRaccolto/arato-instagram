@@ -57,4 +57,7 @@
 | 45 | "Vinculei o pedido de compra, mas os **itens** da nota vieram vazios." | Hoje os itens do pedido não são copiados para a nota: lance a descrição, associe o insumo do catálogo e informe quantidade e valor (Aula 24). Para o Gino: avaliar trazer os itens do pedido. |
 | 46 | "Não consigo **excluir** uma nota pendente: *column pendencias_fiscais.nf_entrada_id does not exist*." | Falha do sistema (11/12/2026). **Corrigido no sistema em 11/12/2026**: a nota pendente abre pelo **Abrir** e sai pelo 🗑. |
 
+| 47 | "Importei o XML e o item veio com a conversão **Kg → Ton** marcada." | O Arato sugere uma conversão pela unidade da nota. Se o insumo do catálogo também é em kg, escolha **— sem conversão —**; senão a quantidade entra dividida por mil. |
+| 48 | "Importei o XML e o **Emitente (Fornecedor)** ficou em branco." | O fornecedor da nota não foi achado no cadastro pelo CNPJ. Escolha no cadastro ou use o botão **Cadastro Fornecedor**, que cria o fornecedor com os dados do XML. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
