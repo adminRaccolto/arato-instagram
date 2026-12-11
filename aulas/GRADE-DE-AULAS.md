@@ -37,11 +37,11 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 |---|---|---|---|
 | 15 | Planejamento de safra e orçamento | Produção → Planejamento de Safra; Orçamento Planejado × Realizado | ✅ (layout novo; "Orçamento Soja 26/27" com 3 itens de exemplo) |
 | 16 | Plantio | Produção → Operações de Campo → Plantio | ✅ (layout novo; Talhão 01, Semente de Soja Exemplo, 60 kg/ha) |
-| 16b | Tratamento de sementes | Produção → Operações de Campo → Tratamento de Sementes | ⛔ aguardando correção: erro de permissão ao salvar a ordem (tratamento_sementes) |
+| 16b | Tratamento de sementes | Produção → Operações de Campo → Tratamento de Sementes | ✅ `aula16b-tratamento-de-sementes.mp4` (1min44) |
 | 17 | Adubação e correção de solo | Adubação de Base; Correção de Solo | ✅ (layout novo; Talhão 01: calcário 2 t/ha e MAP 200 kg/ha no sulco) |
 | 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ✅ (layout novo; terrestre 100 ha com Herbicida Exemplo 480; aérea por drone, Aviação Exemplo) |
-| 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⛔ aguardando correção: erro de permissão ao salvar a recomendação (tabela recomendacoes). Roteiro e áudios prontos. |
-| 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⛔ aguardando correção: Pragas & Doenças com erro de permissão (monitoramento_pragas); Pluviometria recusa a fonte padrão "Pluviômetro manual" |
+| 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ✅ `aula19-recomendacoes.mp4` (2min15) |
+| 20 | Pragas, doenças e chuva | Produção → Monitoramento → Pragas & Doenças; Pluviometria | ✅ `aula20-pragas-doencas-e-chuva.mp4` (2min34) |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ✅ (layout novo; colheita do Talhão 01 com um romaneio de 500 sc no Silo Boa Esperança; sem finalizar) |
 | 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
 | 22 | Combustível: saldo inicial e abastecimento | Comercial & Logística → Relatórios → Posição de Insumos (Ajuste de saldo); Produção → Máquinas → Abastecimento de Máquinas | ✅ `aula22-combustivel-saldo-e-abastecimento.mp4` (3min07). Saldo inicial do Comboio por ajuste de estoque (inventário físico), não por compra. Manutenção e custos por máquina ficam para depois. |
