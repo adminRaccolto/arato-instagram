@@ -67,4 +67,6 @@
 
 | 53 | "Comprei semente em **bag**, mas o cadastro é em **kg**. O estoque entrou errado." | Na entrada da nota (passo 2), depois de associar o insumo, aparece o aviso **NF em BAG ≠ cadastro em kg**. Escolha **Bag → Kg (manual)** e informe o **total em kg** (ex.: 50 bags de 40 kg = 2.000 kg). Sem isso, 50 bags entram como 50 kg e o custo médio sobe 40 vezes. Para semente, informe também o lote e o peso (Aula 24c). |
 
+| 54 | "Cliquei em **Padrões Arato** e as regras entraram na hora, sem perguntar." | O botão do topo carrega as 28 regras padrão direto (sem a janela de Confirmar das outras telas). Se não queria, exclua as regras pela lista. Para o Gino: pedir confirmação antes de carregar. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
