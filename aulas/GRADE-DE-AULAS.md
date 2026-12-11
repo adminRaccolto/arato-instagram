@@ -44,7 +44,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⛔ aguardando correção: Pragas & Doenças com erro de permissão (monitoramento_pragas); Pluviometria recusa a fonte padrão "Pluviômetro manual" |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ✅ (layout novo; colheita do Talhão 01 com um romaneio de 500 sc no Silo Boa Esperança; sem finalizar) |
 | 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
-| 22 | Máquinas no dia a dia | Abastecimento de Máquinas; Manutenções; Custos por Máquina | ⏸ depende do Bloco 3: a bomba só tem saldo depois da entrada de diesel (NF de compra). Já criados: "Diesel S10 Exemplo" (10.000 L) e bomba "Comboio Boa Esperança" |
+| 22 | Combustível: saldo inicial e abastecimento | Comercial & Logística → Relatórios → Posição de Insumos (Ajuste de saldo); Produção → Máquinas → Abastecimento de Máquinas | ✅ `aula22-combustivel-saldo-e-abastecimento.mp4` (3min07). Saldo inicial do Comboio por ajuste de estoque (inventário físico), não por compra. Manutenção e custos por máquina ficam para depois. |
 
 ## Bloco 3. Compras, notas e estoque
 | # | Aula | Telas | Status |

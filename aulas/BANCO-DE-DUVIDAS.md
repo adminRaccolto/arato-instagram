@@ -46,6 +46,9 @@
 | 36 | "Cliquei em **Criar Colheita** e apareceu *Escolha o produto (grão) em Produtos cadastrados*." | O campo Produto já vem marcado com "Soja" da lista de **classificação padrão**, que não vale. Escolha o "Soja" do grupo **Produtos cadastrados**. Para o Gino: abrir o campo já no produto cadastrado (ou esconder a lista padrão). |
 
 | 37 | "Quero trocar o combustível ligado a uma bomba e não acho o Editar." | A lista de Bombas & Tanques só tem o botão Movimentos: a bomba não pode ser editada nem excluída depois de criada. Para o Gino: incluir Editar/Inativar na bomba. |
-| 38 | "Tenho estoque de diesel no catálogo, mas a bomba mostra 0 L." | O saldo da bomba é separado do catálogo: o diesel entra na bomba pela nota de compra (entrada de combustível). Sem isso, o abastecimento não tem saldo. |
+| 38 | "Tenho estoque de diesel no catálogo, mas a bomba mostra 0 L." | O saldo da bomba vem do estoque do combustível **na fazenda da bomba**. Em uso normal, entra pela nota de compra. Na implantação (diesel que já estava no tanque), use **Posição de Insumos → ± Movimentar → Ajuste de saldo / Inventário físico**, escolhendo a fazenda da bomba (Aula 22). |
+| 39 | "Registrei o abastecimento, o saldo da bomba baixou, mas a lista da tela diz **Nenhum abastecimento no período**." | Falha do sistema (11/12/2026): o abastecimento é gravado e baixa o estoque, mas não aparece na lista, nem filtrando pela bomba. Para o Gino: revisar a consulta da lista de abastecimentos. |
+| 40 | "O cadastro do insumo tem estoque, mas na Posição de Insumos da minha fazenda ele aparece **negativo**." | O "estoque atual" do cadastro gera uma entrada automática (estoque_inicial) no **saldo da fazenda do contexto** (no exemplo, Raccolto), enquanto plantio e adubação baixam da **fazenda da operação** (Boa Esperança). Para o Gino: lançar o saldo inicial na fazenda do depósito escolhido, ou perguntar a fazenda no cadastro. |
+| 41 | "Na janela de Ajuste de Estoque aparece o **e-mail** de quem está lançando." | O rodapé "Operador" mostra nome e e-mail do usuário logado. Em gravações e prints, cuidado: o e-mail fica visível. |
 
-_Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo)._
+_Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
