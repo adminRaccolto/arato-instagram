@@ -54,7 +54,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 24b | Nota de fornecedor por XML | Documentos Fiscais → Entradas → Notas de Fornecedores → Nova NF (XML) | ✅ `aula24b-nota-por-xml.mp4` (2min11). XML anonimizado a partir de NF-e real. SIEG fica para depois (conta sem chave). |
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras; Pendências de Classificação | ⏳ |
 | 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
-| 27 | Estoque de insumos | Posição de Insumos; Kardex; Transferência entre Fazendas | ⏳ |
+| 27 | Kardex e transferência entre fazendas | Comercial & Logística → Relatórios → Kardex; Estoque → Transferência entre Fazendas | ✅ `aula27-kardex-e-transferencia.mp4` (2min09). A transferência fica em rascunho (a NF de remessa não é emitida na gravação). |
 | 28 | Rastreabilidade e auditoria | Rastreabilidade do Item; Auditor Fiscal × Físico; Entradas Fiscais por Produto | ⏳ |
 
 ## Bloco 4. Comercialização e logística

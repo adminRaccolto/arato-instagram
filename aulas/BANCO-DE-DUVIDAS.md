@@ -60,4 +60,9 @@
 | 47 | "Importei o XML e o item veio com a conversão **Kg → Ton** marcada." | O Arato sugere uma conversão pela unidade da nota. Se o insumo do catálogo também é em kg, escolha **— sem conversão —**; senão a quantidade entra dividida por mil. |
 | 48 | "Importei o XML e o **Emitente (Fornecedor)** ficou em branco." | O fornecedor da nota não foi achado no cadastro pelo CNPJ. Escolha no cadastro ou use o botão **Cadastro Fornecedor**, que cria o fornecedor com os dados do XML. |
 
+| 49 | "O **Kardex** do insumo termina com um saldo diferente da Posição de Insumos." | Falha do sistema (11/12/2026): o Kardex não deixa o saldo ficar negativo (uma saída sem saldo fica com 0 e custo R$ 0,00), e o saldo inicial do cadastro foi gravado com a data de hoje, depois das saídas. Ex.: Herbicida Exemplo 480 fecha em 400 L no Kardex e 200 L na Posição; Adubo MAP Exemplo, 240.500 kg × 500 kg. Para o Gino: datar o saldo inicial na data do cadastro e calcular o saldo corrido com negativos. |
+| 50 | "Na transferência, aparece **Neste depósito: 144.000 kg**, mas a Posição mostra 72.000 kg." | Falha do sistema (11/12/2026): o saldo por depósito não desconta as saídas lançadas sem depósito (plantio, adubação, pulverização). Para o Gino: baixar essas saídas do depósito padrão ou usar o mesmo saldo da Posição. |
+| 51 | "Na transferência entre fazendas, o **custo unitário** veio zerado." | Para a semente, o custo não veio sozinho (para o adubo, veio). Informe o custo à mão. Para o Gino: trazer o custo médio do item. |
+| 52 | "Salvei a transferência e o estoque não mudou." | Normal: ela fica como **Rascunho**. O estoque só sai da origem e entra no destino ao **Emitir NF** (nota de remessa). Para desfazer, **Cancelar**. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
