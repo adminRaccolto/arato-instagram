@@ -12,6 +12,19 @@ link direto `https://raw.githubusercontent.com/adminRaccolto/arato-instagram/mai
 Windsor.ai (`instagram`, conta id 17841415277073796) publica com `create_carousel_post` / `create_image_post` etc.
 **Nada é publicado e nenhum dinheiro é gasto em anúncio sem aprovação explícita do Gino para aquele post.**
 
+## Perfil do Instagram (definido pelo Gino em 11/12/2026)
+- **Nome:** `Arato | Sistema de Gestão Agro` (o campo Nome entra na busca do Instagram: "sistema", "gestão", "agro").
+- **Bio:**
+  ```
+  🌱 Sistema de gestão para fazendas
+  📊 Custos, margem, financeiro, fiscal e LCDPR
+  🧑‍🌾 Criado por Gestores
+  ✅ Teste grátis por 14 dias
+  👇 Veja a demonstração
+  ```
+- **Link:** `https://www.arato.agr.br/demonstracao?utm_source=instagram&utm_medium=bio` · WhatsApp como botão de contato.
+- O Instagram só permite trocar o Nome 2 vezes a cada 14 dias.
+
 ## Estado atual (29/10/2026)
 - Perfil: **@arato.agr**, nome "Arato | Gestão de Fazendas", 0 posts, 0 seguidores.
 - Bio atual:
