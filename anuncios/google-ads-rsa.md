@@ -18,7 +18,7 @@ Sitelink para a demonstração: `https://www.arato.agr.br/demonstracao` (vídeo 
 11. LCDPR Por Produtor (18)
 12. Agende Uma Demonstração (23)
 13. Teste Grátis Por 14 Dias (24). Confirmado pelo Gino.
-14. Controle de Soja e Milho (24)
+14. Sistema de Gestão de Fazendas (29). Troca de 11/12 (era "Controle de Soja e Milho"), termo usado nas buscas.
 15. Fluxo de Caixa da Fazenda (25)
 
 Retirado: "Estoque e Insumos Por Talhão" (o estoque não é por talhão).
@@ -34,7 +34,10 @@ Retirado: "Estoque e Insumos Por Talhão" (o estoque não é por talhão).
 - Criada com data de início futura e PAUSADA. Ativação só com o "sim" do Gino.
 - Operação manual (sem Windsor): o Gino monta no Google Ads ou com o plugin do Chrome.
 
-## Palavras-chave (correspondência de frase "..." e exata [...])
+## Palavras-chave
+Desde 11/12/2026: grupo N1 de `anuncios/google-ads-palavras.md` (mantidas as palavras abaixo, que já estavam na campanha).
+
+### Lista original (09/12)
 sistema de gestão agrícola · software de gestão agrícola · software para fazenda · sistema para fazenda ·
 software agrícola · erp agrícola · erp agro · erp para fazenda · sistema de gestão rural · software gestão rural ·
 programa para gestão de fazenda · controle financeiro fazenda
