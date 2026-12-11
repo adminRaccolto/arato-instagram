@@ -1,0 +1,23 @@
+{
+  "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-007_nuvens_de_tempestade_sobre_milharal",
+  "pos": "50% 50%",
+  "fonte": "Fonte: Canal Rural / Resolução CGSR nº 114 (DOU) · Foto: Top Ten Alternatives (CC BY 2.0)",
+  "credito": "Top Ten Alternatives (CC BY 2.0)",
+  "data": "11/12/2026",
+  "selo": "Seguro rural",
+  "capa": "oportunidade",
+  "destaque": "R$ 85 mi",
+  "titulo": "para o seguro dos grãos de verão. *Sua lavoura está coberta?*",
+  "pontos": [
+    "Governo liberou *R$ 243,5 milhões* de subvenção ao seguro rural em dezembro. Grãos de verão (soja, milho 1ª safra, algodão): cerca de *R$ 85 milhões*.",
+    "Dezembro concentra cerca de *60%* do dinheiro previsto para o programa no ano (FGV Agro)."
+  ],
+  "clareza": "Quem sabe o *custo por hectare* de cada talhão sabe quanto vale a pena segurar.",
+  "visual": {
+    "layout": "bloco",
+    "cor": "verde",
+    "etiqueta": { "topo": "GRÃOS DE VERÃO", "valor": "R$ 85 mi", "base": "EM DEZEMBRO" },
+    "frase": "Saiu dinheiro para o seguro. *Sua safra está coberta?*",
+    "sub": "Subvenção do governo paga parte do prêmio. Vale conferir antes que acabe."
+  }
+}
