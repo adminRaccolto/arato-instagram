@@ -42,7 +42,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ✅ (layout novo; terrestre 100 ha com Herbicida Exemplo 480; aérea por drone, Aviação Exemplo) |
 | 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⛔ aguardando correção: erro de permissão ao salvar a recomendação (tabela recomendacoes). Roteiro e áudios prontos. |
 | 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⛔ aguardando correção: Pragas & Doenças com erro de permissão (monitoramento_pragas); Pluviometria recusa a fonte padrão "Pluviômetro manual" |
-| 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ⏳ |
+| 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ✅ (layout novo; colheita do Talhão 01 com um romaneio de 500 sc no Silo Boa Esperança; sem finalizar) |
 | 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
 | 22 | Máquinas no dia a dia | Abastecimento de Máquinas; Manutenções; Custos por Máquina | ⏳ |
 

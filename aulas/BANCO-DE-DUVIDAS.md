@@ -43,4 +43,6 @@
 | 34 | "Lancei a chuva no pluviômetro e não salvou." | Falha do sistema (11/12/2026): o campo **Fonte / Equipamento** vem preenchido com "Pluviômetro manual", mas o banco só aceita valores como "manual" ou "pluviometro" (check constraint leituras_pluviometricas_fonte). Para o Gino: trocar o campo livre por uma lista com os valores aceitos. |
 | 35 | "A aba Dados Climáticos mostra *Erro ao buscar dados climáticos*." | Acontece quando a fazenda não tem coordenadas GPS (usa Nova Mutum como padrão) ou quando o serviço de clima está fora do ar. Cadastre as coordenadas da fazenda. |
 
-_Atualizado em 11/12/2026 (Aulas 06 a 20, layout novo)._
+| 36 | "Cliquei em **Criar Colheita** e apareceu *Escolha o produto (grão) em Produtos cadastrados*." | O campo Produto já vem marcado com "Soja" da lista de **classificação padrão**, que não vale. Escolha o "Soja" do grupo **Produtos cadastrados**. Para o Gino: abrir o campo já no produto cadastrado (ou esconder a lista padrão). |
+
+_Atualizado em 11/12/2026 (Aulas 06 a 21, layout novo)._
