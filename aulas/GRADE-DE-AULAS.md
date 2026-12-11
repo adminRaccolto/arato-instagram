@@ -39,7 +39,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 16 | Plantio | Produção → Operações de Campo → Plantio | ✅ (layout novo; Talhão 01, Semente de Soja Exemplo, 60 kg/ha) |
 | 16b | Tratamento de sementes | Produção → Operações de Campo → Tratamento de Sementes | ⛔ aguardando correção: erro de permissão ao salvar a ordem (tratamento_sementes) |
 | 17 | Adubação e correção de solo | Adubação de Base; Correção de Solo | ✅ (layout novo; Talhão 01: calcário 2 t/ha e MAP 200 kg/ha no sulco) |
-| 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ⏳ |
+| 18 | Pulverização terrestre e aérea | Pulverização Terrestre; Aplicação Aérea | ✅ (layout novo; terrestre 100 ha com Herbicida Exemplo 480; aérea por drone, Aviação Exemplo) |
 | 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ⏳ |
 | 20 | Pragas, doenças e chuva | Pragas & Doenças; Pluviometria | ⏳ |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ⏳ |
