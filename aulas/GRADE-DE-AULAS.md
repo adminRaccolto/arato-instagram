@@ -55,7 +55,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras; Pendências de Classificação | ⏳ |
 | 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
 | 27 | Kardex e transferência entre fazendas | Comercial & Logística → Relatórios → Kardex; Estoque → Transferência entre Fazendas | ✅ `aula27-kardex-e-transferencia.mp4` (2min09). A transferência fica em rascunho (a NF de remessa não é emitida na gravação). |
-| 28 | Rastreabilidade e auditoria | Rastreabilidade do Item; Auditor Fiscal × Físico; Entradas Fiscais por Produto | ⏳ |
+| 28 | Rastreabilidade e auditoria | Rastreabilidade do Item; Auditor Fiscal × Físico; Entradas Fiscais por Produto | ✅ `aula28-rastreabilidade-e-auditoria.mp4` (2min08) |
 
 ## Bloco 4. Comercialização e logística
 | # | Aula | Telas | Status |
