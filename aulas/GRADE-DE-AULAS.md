@@ -49,7 +49,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 3. Compras, notas e estoque
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 23 | Pedido de compra | Comercial & Logística → Pedido de Compras; Relatório de Pedidos | ⏳ |
+| 23 | Pedido de compra | Comercial & Logística → Pedido de Compras | ✅ `aula23-pedido-de-compra.mp4` (2min06). Relatório de Pedidos fica para depois. |
 | 24 | Nota de fornecedor (XML e SIEG) | Documentos Fiscais → Entradas → Notas de Fornecedores (processar, lote, estornar) | ⏳ |
 | 25 | Classificação automática de notas | Documentos Fiscais → Classificação → Regras; Pendências de Classificação | ⏳ |
 | 26 | Retornos, devoluções e notas próprias | Entradas → Retornos Recebidos, Devoluções Recebidas, Notas Próprias | ⏳ |
