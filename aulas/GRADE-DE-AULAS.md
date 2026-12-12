@@ -67,8 +67,8 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 31b | Parâmetros fiscais do emitente | Configurações → Sistema → Parâmetros Fiscais (NF-e) → Fiscal — NF-e | ✅ `aula31b-parametros-fiscais.mp4` (2min03). Emitente em Homologação, sem certificado. |
 | 31 | Venda por contrato: a nota fiscal | Documentos Fiscais → Saídas → Venda por Contrato → + Nova NF-e por Contrato | ✅ `aula31-venda-por-contrato.mp4` (1min54). Termina em "Salvar e enviar ao painel" (Rascunho); não transmite. Venda Avulsa, Devoluções e Entregas Futuras ficam para depois. |
 | 32 | Remessa para armazém geral | Pessoas e Entidades (armazém com depósito vinculado); Saídas → Remessas → Grãos → Nova Remessa | ✅ `aula32-remessa-armazem-geral.mp4` (2min24). Rascunho, não transmitido. Retorno de armazém, Romaneios de Terceiros e Estoque de Grãos ficam para depois. |
-| 33 | Expedição de grãos | Expedição → Expedição de Grãos → contrato → + Nova Carga | ✅ `aula33-expedicao-de-graos.mp4`. Carga EXP-962884 (30.000 kg). Faturar pela carga, MDF-e, Cargas em Trânsito e Romaneios de Saída ficam para depois da Aula 34. |
-| 34 | Frete e transporte | Acerto de Frete (TAC); CT-e; MDF-e; Transportadoras / Veículos | ⏳ |
+| 33 | Expedição de grãos | Expedição → Expedição de Grãos → contrato → + Nova Carga | ✅ `aula33-expedicao-de-graos.mp4` (1min22). Carga EXP-962884 (30.000 kg). Faturar pela carga, MDF-e, Cargas em Trânsito e Romaneios de Saída ficam para depois da Aula 34. |
+| 34 | Transportadora, motorista e caminhão | Fretes e Transporte → Transportadoras / Veículos | ✅ `aula34-transportadora-motorista-caminhao.mp4` (2min04). Acerto de Frete (TAC), CT-e e MDF-e ficam para depois. |
 
 ## Bloco 5. Financeiro
 | # | Aula | Telas | Status |

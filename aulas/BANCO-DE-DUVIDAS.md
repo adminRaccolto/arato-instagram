@@ -87,4 +87,6 @@
 
 | 64 | "Registrei uma carga de 500 sc e o contrato continua **0 / 10.000 sc**." | A carga EXP-962884 fica como Rascunho, com NF-e pendente; o embarcado não muda ao registrar. Para o Gino: confirmar em que momento o saldo a embarcar baixa (ao faturar? ao confirmar a chegada?). |
 
+| 65 | "Cadastrei um caminhão errado e **não acho onde excluir**." | Em Cadastros de Transporte, o veículo só tem Editar. Desmarque Ativo para ele sumir da lista (com "Só ativos" marcado). Para o Gino: avaliar um botão de excluir para veículos sem movimento. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
