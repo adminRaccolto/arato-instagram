@@ -89,6 +89,8 @@
 
 | 65 | "Cadastrei um caminhão errado e **não acho onde excluir**." | Em Cadastros de Transporte, o veículo só tem Editar. Desmarque Ativo para ele sumir da lista (com "Só ativos" marcado). Para o Gino: avaliar um botão de excluir para veículos sem movimento. |
 
-| 66 | "Cliquei em **Faturar →** na carga e o Arato diz **Nenhum romaneio registrado para este contrato**." | A carga EXP-962884 (CTR-2026/006, 30.000 kg) não aparece para escolher no faturamento, nem em Rascunho nem em Em Trânsito, e Romaneios de Saída fica vazio. O botão leva só ao contrato (contrato_id), sem a carga. Para o Gino: a carga deveria virar romaneio e vir selecionada no faturamento. |
+| 66 | (resolvido com a nova Expedição, 12/12/2026) "Cliquei em **Faturar →** na carga e o Arato diz **Nenhum romaneio registrado para este contrato**." | A carga EXP-962884 (CTR-2026/006, 30.000 kg) não aparece para escolher no faturamento, nem em Rascunho nem em Em Trânsito, e Romaneios de Saída fica vazio. O botão leva só ao contrato (contrato_id), sem a carga. Para o Gino: a carga deveria virar romaneio e vir selecionada no faturamento. |
+
+| 67 | "Na NF-e emitida pela carga, a aba Transporte veio com a placa e os pesos, mas **sem a transportadora**." | A carga ROM-0001 tinha Transportes Exemplo Ltda, mas a razão social da transportadora ficou vazia na nota. Para o Gino: levar a transportadora da carga para a NF-e. |
 
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._

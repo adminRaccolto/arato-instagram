@@ -65,18 +65,12 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 30 | Compromissos e compra de terra | Compromissos em Grãos; Compra de Terra (parcelas em sacas) | ✅ `aula30-compromissos-e-compra-de-terra.mp4` (2min12). Migração de NF entre Contratos fica para depois da Aula 31 (precisa de NF faturada). |
 | 31a | Produtor pronto para emitir NF-e | Cadastros → Entidades → Produtores → Editar: CNPJ, endereço, aba Inscrições Estaduais | ✅ `aula31a-produtor-cnpj-e-ie.mp4` (1min39). Lacuna achada ao preparar a 31. |
 | 31b | Parâmetros fiscais do emitente | Configurações → Sistema → Parâmetros Fiscais (NF-e) → Fiscal — NF-e | ✅ `aula31b-parametros-fiscais.mp4` (2min03). Emitente em Homologação, sem certificado. |
-| 31 | Venda por contrato: a nota fiscal | Documentos Fiscais → Saídas → Venda por Contrato → + Nova NF-e por Contrato | ✅ `aula31-venda-por-contrato.mp4` (1min54). Termina em "Salvar e enviar ao painel" (Rascunho); não transmite. Venda Avulsa, Devoluções e Entregas Futuras ficam para depois. |
+| 31 | ~~Venda por contrato: a nota fiscal~~ (substituída pela 35) | Documentos Fiscais → Saídas → Venda por Contrato → + Nova NF-e por Contrato | ✅ `aula31-venda-por-contrato.mp4` (1min54). Termina em "Salvar e enviar ao painel" (Rascunho); não transmite. Venda Avulsa, Devoluções e Entregas Futuras ficam para depois. |
 | 32 | Remessa para armazém geral | Pessoas e Entidades (armazém com depósito vinculado); Saídas → Remessas → Grãos → Nova Remessa | ✅ `aula32-remessa-armazem-geral.mp4` (2min24). Rascunho, não transmitido. Retorno de armazém, Romaneios de Terceiros e Estoque de Grãos ficam para depois. |
-| 33 | Expedição de grãos | Expedição → Expedição de Grãos → contrato → + Nova Carga | ✅ `aula33-expedicao-de-graos.mp4` (1min22). Carga EXP-962884 (30.000 kg). Faturar pela carga, MDF-e, Cargas em Trânsito e Romaneios de Saída ficam para depois da Aula 34. |
+| 33 | ~~Expedição de grãos~~ (substituída pela 35) | Expedição → Expedição de Grãos → contrato → + Nova Carga | ✅ `aula33-expedicao-de-graos.mp4` (1min22). Carga EXP-962884 (30.000 kg). Faturar pela carga, MDF-e, Cargas em Trânsito e Romaneios de Saída ficam para depois da Aula 34. |
 | 34 | Transportadora, motorista e caminhão | Fretes e Transporte → Transportadoras / Veículos | ✅ `aula34-transportadora-motorista-caminhao.mp4` (2min04). Acerto de Frete (TAC), CT-e e MDF-e ficam para depois. |
 
-> **Mudança anunciada pelo Gino (12/12/2026), aguardando conclusão:** a Expedição de Grãos passa a ser a única tela da saída de grãos.
-> Por contrato: saldo (contratado, entregue, faturado, a entregar) e as cargas por etapa (Carregada → NF emitida → MDF-e →
-> Entregue com peso no destino → Encerrada), cada uma com um botão de próximo passo (Emitir NF-e, Emitir MDF-e, Informar peso
-> no destino, Emitir complementar). A carga é o romaneio de saída; "faturar direto com peso aproximado" vira carga com peso provisório.
-> Contratos de Grãos fica só com o comercial; Venda por Contrato (Documentos Fiscais) vira a lista das notas (DANFE, cancelar, CC-e,
-> complementar), e "+ Nova" leva à Expedição do contrato. Venda Avulsa não muda.
-> **Ao terminar:** regravar as Aulas 31 e 33 como um fluxo único pela Expedição (nota só até "Salvar e enviar ao painel").
+| 35 | Expedição e faturamento | Expedição de Grãos → Contratos a entregar → + Nova carga → Emitir NF-e | ✅ `aula35-expedicao-e-faturamento.mp4` (2min40). Dinâmica nova (12/12/2026): substitui as Aulas 31 e 33. NF-e 000003 em Rascunho, não transmitida. MDF-e, peso no destino e complementar ficam para quando houver nota autorizada. |
 
 ## Bloco 5. Financeiro
 | # | Aula | Telas | Status |
