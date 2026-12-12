@@ -70,6 +70,14 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 33 | Expedição de grãos | Expedição → Expedição de Grãos → contrato → + Nova Carga | ✅ `aula33-expedicao-de-graos.mp4` (1min22). Carga EXP-962884 (30.000 kg). Faturar pela carga, MDF-e, Cargas em Trânsito e Romaneios de Saída ficam para depois da Aula 34. |
 | 34 | Transportadora, motorista e caminhão | Fretes e Transporte → Transportadoras / Veículos | ✅ `aula34-transportadora-motorista-caminhao.mp4` (2min04). Acerto de Frete (TAC), CT-e e MDF-e ficam para depois. |
 
+> **Mudança anunciada pelo Gino (12/12/2026), aguardando conclusão:** a Expedição de Grãos passa a ser a única tela da saída de grãos.
+> Por contrato: saldo (contratado, entregue, faturado, a entregar) e as cargas por etapa (Carregada → NF emitida → MDF-e →
+> Entregue com peso no destino → Encerrada), cada uma com um botão de próximo passo (Emitir NF-e, Emitir MDF-e, Informar peso
+> no destino, Emitir complementar). A carga é o romaneio de saída; "faturar direto com peso aproximado" vira carga com peso provisório.
+> Contratos de Grãos fica só com o comercial; Venda por Contrato (Documentos Fiscais) vira a lista das notas (DANFE, cancelar, CC-e,
+> complementar), e "+ Nova" leva à Expedição do contrato. Venda Avulsa não muda.
+> **Ao terminar:** regravar as Aulas 31 e 33 como um fluxo único pela Expedição (nota só até "Salvar e enviar ao painel").
+
 ## Bloco 5. Financeiro
 | # | Aula | Telas | Status |
 |---|---|---|---|
