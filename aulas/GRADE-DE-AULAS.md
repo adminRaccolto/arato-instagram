@@ -61,7 +61,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 4. Comercialização e logística
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 29 | Contrato de grãos | Comercial & Logística → Contratos de Grãos (aditivos, novo contrato pelo saldo) | ⏳ |
+| 29 | Contrato de grãos | Comercial & Logística → Comercialização → Contratos de Grãos | ✅ `aula29-contrato-de-graos.mp4` (2min06). Aditivos e novo contrato pelo saldo ficam para depois. |
 | 30 | Compromissos, compra de terra e barter | Compromissos em Grãos; Compra de Terra; Migração de NF entre Contratos | ⏳ |
 | 31 | Venda e faturamento | Documentos Fiscais → Saídas → Venda por Contrato, Venda Avulsa, Devoluções; Entregas Futuras | ⏳ |
 | 32 | Remessas e armazém | Saídas → Remessas; Romaneios de Terceiros; Estoque de Grãos | ⏳ |

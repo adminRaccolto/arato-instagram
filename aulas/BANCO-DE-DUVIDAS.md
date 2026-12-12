@@ -69,4 +69,8 @@
 
 | 54 | "Cliquei em **Padrões Arato** e as regras entraram na hora, sem perguntar." | O botão do topo carrega as 28 regras padrão direto (sem a janela de Confirmar das outras telas). Se não queria, exclua as regras pela lista. Para o Gino: pedir confirmação antes de carregar. |
 
+| 55 | "Digitei 118,00 no preço do contrato e virou **1,1800**." | O preço tem 4 casas decimais e conta todos os dígitos: digite **1180000** para R$ 118,0000/sc. |
+| 56 | "O contrato aparece com a etiqueta **sem ciclo**." | O contrato foi salvo sem ciclo (o campo não fica na aba Principal). Para o Gino: mostrar o ciclo no contrato ou explicar onde preencher. |
+| 57 | "Apareceram **dois Agro Insumos Exemplo Ltda** no cadastro." | A importação do XML (Aula 24b) criou um segundo cadastro com o CNPJ, além do que foi criado sem CNPJ na Aula 23. Para o Gino: ao importar, procurar o fornecedor também pelo nome, ou avisar antes de criar outro. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
