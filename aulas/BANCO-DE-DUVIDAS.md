@@ -73,4 +73,6 @@
 | 56 | "O contrato aparece com a etiqueta **sem ciclo**." | O contrato foi salvo sem ciclo (o campo não fica na aba Principal). Para o Gino: mostrar o ciclo no contrato ou explicar onde preencher. |
 | 57 | "Apareceram **dois Agro Insumos Exemplo Ltda** no cadastro." | A importação do XML (Aula 24b) criou um segundo cadastro com o CNPJ, além do que foi criado sem CNPJ na Aula 23. Para o Gino: ao importar, procurar o fornecedor também pelo nome, ou avisar antes de criar outro. |
 
+| 58 | "Na compra de terra parcelada em sacas, todas as parcelas ficaram na **Safra 2026/2027**." | O ano-safra do rateio é o padrão para todas as parcelas. Ajuste cada parcela na grade (✏ Personalizar) para a safra em que ela vence. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._

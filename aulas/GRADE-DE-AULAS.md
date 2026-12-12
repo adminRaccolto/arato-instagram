@@ -62,7 +62,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 29 | Contrato de grãos | Comercial & Logística → Comercialização → Contratos de Grãos | ✅ `aula29-contrato-de-graos.mp4` (2min06). Aditivos e novo contrato pelo saldo ficam para depois. |
-| 30 | Compromissos, compra de terra e barter | Compromissos em Grãos; Compra de Terra; Migração de NF entre Contratos | ⏳ |
+| 30 | Compromissos e compra de terra | Compromissos em Grãos; Compra de Terra (parcelas em sacas) | ✅ `aula30-compromissos-e-compra-de-terra.mp4` (2min12). Migração de NF entre Contratos fica para depois da Aula 31 (precisa de NF faturada). |
 | 31 | Venda e faturamento | Documentos Fiscais → Saídas → Venda por Contrato, Venda Avulsa, Devoluções; Entregas Futuras | ⏳ |
 | 32 | Remessas e armazém | Saídas → Remessas; Romaneios de Terceiros; Estoque de Grãos | ⏳ |
 | 33 | Expedição de grãos | Expedição de Grãos; Cargas em Trânsito; Romaneios de Saída | ⏳ |
