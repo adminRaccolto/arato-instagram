@@ -36,6 +36,8 @@
 
 | 10/12/2026 | tarde (pub. 18:30) | Revenda de insumos fecha: Nutrien encerra varejo no Brasil (Canal Rural / Estadão Conteúdo) | catalogo 02-004 (United Soybean Board, CC BY 2.0) | aprovado pelo Gino ("Sim"), **publicado 18:30**: Story IG + FB + TikTok (trilha A do banco HeyGen) | Story IG 18132344974850836 · Story FB 999980462751760 · TikTok job f9ed9d5fe43c4e92b9ba471a7f325ea1 · asset fc1d1956c6ab484e980b6242052bdac5 |
 
+| 11/12/2026 | noite→manhã (pub. 06:30) | Seguro rural: R$ 243,5 mi de subvenção em dezembro, ~R$ 85 mi para grãos de verão (Canal Rural / Resolução CGSR nº 114) | catalogo 08-007 (Top Ten Alternatives, CC BY 2.0) | sem aprovação até 06:30, não publicado (Story e vídeo TikTok prontos, commit 0782cda) | |
+
 ## Grade semanal 07–13/12 (aprovada pelo Gino em 06/12: "Aprovado tudo")
 > 07/12: refeita no padrão de gancho forte a pedido do Gino (Stories re-renderizados; clones com gancho nos 2,8 s iniciais). Lembretes apontam para o commit b60f40c.
 | Quando | Peça | Onde | Status | ids |
