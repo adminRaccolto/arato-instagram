@@ -83,4 +83,6 @@
 
 | 62 | "O ambiente SEFAZ geral está em **Produção**." | Na conta Raccolto, o ambiente geral de Parâmetros Fiscais está em Produção; o emitente da aula foi configurado em Homologação. Para o Gino: confirmar se a conta de exemplo deveria ficar toda em Homologação. |
 
+| 63 | "Na remessa para armazém, o CFOP veio **6.905** (interestadual), mas o armazém é em MT." | Ao escolher a operação Remessa para Armazém / Depósito, a natureza padrão é a interestadual. Troque para "Remessa para Armazém Geral — Interna (mesma UF) (CFOP 5.905)". Para o Gino: escolher pela UF do destinatário. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
