@@ -63,7 +63,9 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 |---|---|---|---|
 | 29 | Contrato de grãos | Comercial & Logística → Comercialização → Contratos de Grãos | ✅ `aula29-contrato-de-graos.mp4` (2min06). Aditivos e novo contrato pelo saldo ficam para depois. |
 | 30 | Compromissos e compra de terra | Compromissos em Grãos; Compra de Terra (parcelas em sacas) | ✅ `aula30-compromissos-e-compra-de-terra.mp4` (2min12). Migração de NF entre Contratos fica para depois da Aula 31 (precisa de NF faturada). |
-| 31 | Venda e faturamento | Documentos Fiscais → Saídas → Venda por Contrato, Venda Avulsa, Devoluções; Entregas Futuras | ⏳ |
+| 31a | Produtor pronto para emitir NF-e | Cadastros → Entidades → Produtores → Editar: CNPJ, endereço, aba Inscrições Estaduais | ✅ `aula31a-produtor-cnpj-e-ie.mp4` (1min39). Lacuna achada ao preparar a 31. |
+| 31b | Parâmetros fiscais do emitente | Configurações → Sistema → Parâmetros Fiscais (NF-e) → Fiscal — NF-e | ✅ `aula31b-parametros-fiscais.mp4` (2min03). Emitente em Homologação, sem certificado. |
+| 31 | Venda por contrato: a nota fiscal | Documentos Fiscais → Saídas → Venda por Contrato → + Nova NF-e por Contrato | ✅ `aula31-venda-por-contrato.mp4` (1min54). Termina em "Salvar e enviar ao painel" (Rascunho); não transmite. Venda Avulsa, Devoluções e Entregas Futuras ficam para depois. |
 | 32 | Remessas e armazém | Saídas → Remessas; Romaneios de Terceiros; Estoque de Grãos | ⏳ |
 | 33 | Expedição de grãos | Expedição de Grãos; Cargas em Trânsito; Romaneios de Saída | ⏳ |
 | 34 | Frete e transporte | Acerto de Frete (TAC); CT-e; MDF-e; Transportadoras / Veículos | ⏳ |

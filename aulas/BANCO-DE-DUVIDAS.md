@@ -75,4 +75,12 @@
 
 | 58 | "Na compra de terra parcelada em sacas, todas as parcelas ficaram na **Safra 2026/2027**." | O ano-safra do rateio é o padrão para todas as parcelas. Ajuste cada parcela na grade (✏ Personalizar) para a safra em que ela vence. |
 
+| 59 | "A NF-e por contrato não salva: **Selecione o produtor e a inscrição estadual** / **Escolha um emitente com configuração fiscal correspondente ao CPF/CNPJ**." | O produtor precisa de CNPJ/CPF e de inscrição estadual (Aula 31a) e de uma configuração em Parâmetros Fiscais (NF-e) com o mesmo CNPJ (Aula 31b). Para o Gino: a mensagem poderia apontar onde corrigir. |
+
+| 60 | "Cliquei em **↺ Preencher do Cadastro** e o sistema perguntou se quero salvar." | Em Parâmetros Fiscais, o botão abre "Salvar os parâmetros conferidos?" antes de preencher, e o endereço do cadastro não veio. Para o Gino: conferir o botão. |
+
+| 61 | "A nota salva por contrato aparece no Painel com origem **manual**." | A NF-e 000001 criada pela Venda por Contrato (CTR-2026/006) aparece como "manual" no Painel de Notas. Para o Gino: conferir se a origem deveria ser "contrato". |
+
+| 62 | "O ambiente SEFAZ geral está em **Produção**." | Na conta Raccolto, o ambiente geral de Parâmetros Fiscais está em Produção; o emitente da aula foi configurado em Homologação. Para o Gino: confirmar se a conta de exemplo deveria ficar toda em Homologação. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
