@@ -56,7 +56,29 @@ pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma
 
 > ⏳ **Trilha dos vídeos** (Gino, 07/12): a trilha sintética precisa melhorar. Manter por enquanto; explorar alternativas (trilhas livres de direitos) depois.
 
-## PLANO ENXUTO (Gino, 10/12/2026; vale a partir de sex 11/12) — substitui as quantidades abaixo
+## PLANO DE ARRANQUE (Gino, 12/12/2026; vale a partir de seg 14/12) — substitui o PLANO ENXUTO
+Motivo: o @arato.agr tem 23 seguidores (Windsor, 12/12). Story só chega a quem já segue, então volume de Story não traz ninguém.
+Prioridade: Reels pensados para quem AINDA NÃO segue e semeadura com a rede do Gino (ver `planejamento/kit-semeadura.md`).
+Meta das 2 primeiras semanas (até 27/12): passar de 23 para 100 seguidores do agro e descobrir qual gancho faz o produtor compartilhar.
+
+| Peça | Quando | IG + FB | TikTok | LinkedIn |
+|---|---|---|---|---|
+| Reel "problema" (dor forte nos 2 primeiros segundos; Arato só no fim) | seg 05:30 | 1 | 1 | — |
+| Reel de gestão (clone ou narrador neutro; **imagem do Gino decidida a cada publicação**) | qua 05:30 | 1 | 1 | Gino + página |
+| Reel "resolvido na tela" (telas reais da conta de demonstração) | sex 05:30 | 1 | 1 | página |
+| Story "Reel novo no perfil" (capa do Reel do dia) | seg, qua, sex 07:00 | 3 | — | — |
+| Story de notícia (rodada seg e qua à noite) | ter e qui 06:30 | 2 | 2 | — |
+| Story leve | dom 12:00 | 1 | — | — |
+Total IG+FB: 3 Reels + 6 Stories por semana. Sábado não tem nada.
+- **Reel para não seguidor:** começa pela dor (frase na tela em até 2 s), um número real e coerente, fecha com algo que dê vontade
+  de mandar para o sócio, o pai ou o gerente ("manda para quem decide a venda na sua fazenda"). Sem pedir comentário com palavra-chave.
+- **Story "Reel novo":** só publicar DEPOIS de confirmar pelo Windsor (get_data) que o Reel está no ar. Nunca Story apontando para post que não existe.
+- **Collab:** 1 Reel por semana em collab com um parceiro que o Gino indicar (ver seção Collab). Sem parceiro indicado, sai sem collab.
+- **Saem:** carrossel semanal, Stories gancho das 05:30, Story de notícia de seg/qua/sex, CTA "comenta CUSTO", enquetes.
+- **Impulsionar post:** só depois de 3 Reels no ar, o de mais compartilhamentos e visitas ao perfil, teste pequeno, com o "sim" do Gino.
+  Anúncios de demonstração (Meta/Google) seguem à parte, no chat de anúncios.
+
+## (Histórico) PLANO ENXUTO (Gino, 10/12/2026; valeu de 11/12 a 13/12)
 Por semana, Instagram e Facebook: **14 peças** (antes 36). TikTok: **8 vídeos**. Planilha: https://claude.ai/artifact/5MLYwSGwcunsfySKw8JRFc
 | Peça | Quando | IG + FB | TikTok |
 |---|---|---|---|
