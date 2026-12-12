@@ -85,4 +85,6 @@
 
 | 63 | "Na remessa para armazém, o CFOP veio **6.905** (interestadual), mas o armazém é em MT." | Ao escolher a operação Remessa para Armazém / Depósito, a natureza padrão é a interestadual. Troque para "Remessa para Armazém Geral — Interna (mesma UF) (CFOP 5.905)". Para o Gino: escolher pela UF do destinatário. |
 
+| 64 | "Registrei uma carga de 500 sc e o contrato continua **0 / 10.000 sc**." | A carga EXP-962884 fica como Rascunho, com NF-e pendente; o embarcado não muda ao registrar. Para o Gino: confirmar em que momento o saldo a embarcar baixa (ao faturar? ao confirmar a chegada?). |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
