@@ -75,41 +75,41 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 5. Financeiro
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 35 | Contas a pagar | Financeiro → Contas a Pagar (lançar, parcelar, baixar, vincular NF) | ⏳ |
-| 36 | Contas a receber | Contas a Receber | ⏳ |
-| 37 | Adiantamentos e previsão de gastos | Adiantamentos a Fornecedores; Previsão de Gastos | ⏳ |
-| 38 | Folha de pagamento | Folha de Pagamento; Folha — Empresa; relatório da folha | ⏳ |
-| 39 | Tesouraria e aplicações | Lançamento e Operações de Tesouraria; Aplicações Financeiras | ⏳ |
-| 40 | Conciliação bancária | Conciliação Bancária; Posição Bancária | ⏳ |
-| 41 | Contratos financeiros e endividamento | Contratos Financeiros (custeio, carência); Endividamento | ⏳ |
-| 42 | Seguros e consórcios | Seguros / Apólices; Consórcios | ⏳ |
-| 43 | Fluxo de caixa e relatórios | CP/CR; Fluxo Previsto e Realizado; Gastos por Classificação; Movimentos de Tesouraria; Posição de Comercialização | ⏳ |
+| 36 | Contas a pagar | Financeiro → Contas a Pagar (lançar, parcelar, baixar, vincular NF) | ⏳ |
+| 37 | Contas a receber | Contas a Receber | ⏳ |
+| 38 | Adiantamentos e previsão de gastos | Adiantamentos a Fornecedores; Previsão de Gastos | ⏳ |
+| 39 | Folha de pagamento | Folha de Pagamento; Folha — Empresa; relatório da folha | ⏳ |
+| 40 | Tesouraria e aplicações | Lançamento e Operações de Tesouraria; Aplicações Financeiras | ⏳ |
+| 41 | Conciliação bancária | Conciliação Bancária; Posição Bancária | ⏳ |
+| 42 | Contratos financeiros e endividamento | Contratos Financeiros (custeio, carência); Endividamento | ⏳ |
+| 43 | Seguros e consórcios | Seguros / Apólices; Consórcios | ⏳ |
+| 44 | Fluxo de caixa e relatórios | CP/CR; Fluxo Previsto e Realizado; Gastos por Classificação; Movimentos de Tesouraria; Posição de Comercialização | ⏳ |
 
 ## Bloco 6. Fiscal e obrigações
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 44 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ⏳ |
-| 45 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ⏳ |
-| 46 | LCDPR | Fiscal → Obrigações → LCDPR | ⏳ |
-| 47 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ⏳ |
-| 48 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ⏳ |
-| 49 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ⏳ |
-| 50 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ⏳ |
+| 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ⏳ |
+| 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ⏳ |
+| 47 | LCDPR | Fiscal → Obrigações → LCDPR | ⏳ |
+| 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ⏳ |
+| 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ⏳ |
+| 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ⏳ |
+| 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ⏳ |
 
 ## Bloco 7. Resultados: onde a informação vira decisão
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 51 | DRE agrícola e margens | Resultados → DRE Agrícola; Margens por Safra; DRE por Empresa | ⏳ |
-| 52 | Custos totais e custo por hectare | Custos Totais; Custo / ha; Regras de Rateio | ⏳ |
-| 53 | Produtividade e aplicações por ciclo | Produtividade; Aplicações por Ciclo; Manutenção de Máquinas | ⏳ |
-| 54 | Taxas de referência e painel inicial | Configurações → Taxas de Referência; tela Início (alertas e pendências) | ⏳ |
+| 52 | DRE agrícola e margens | Resultados → DRE Agrícola; Margens por Safra; DRE por Empresa | ⏳ |
+| 53 | Custos totais e custo por hectare | Custos Totais; Custo / ha; Regras de Rateio | ⏳ |
+| 54 | Produtividade e aplicações por ciclo | Produtividade; Aplicações por Ciclo; Manutenção de Máquinas | ⏳ |
+| 55 | Taxas de referência e painel inicial | Configurações → Taxas de Referência; tela Início (alertas e pendências) | ⏳ |
 
 ## Bloco 8. Ajuda e extras
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 55 | Olívia, aprendizado e suporte | Ajuda → Aprendizado; Suporte Remoto; Olívia (assistente) | ⏳ |
-| 56 | App Campo | App mobile do operador (se a conta de teste tiver o módulo) | ⏳ |
-| 57 | Algodão (add-on) | Módulo Algodão (se habilitado na conta de teste) | ⏳ |
+| 56 | Olívia, aprendizado e suporte | Ajuda → Aprendizado; Suporte Remoto; Olívia (assistente) | ⏳ |
+| 57 | App Campo | App mobile do operador (se a conta de teste tiver o módulo) | ⏳ |
+| 58 | Algodão (add-on) | Módulo Algodão (se habilitado na conta de teste) | ⏳ |
 
 **Regras de produção:** só conta de teste; dados fictícios com selo EXEMPLO; nada publicado sem o "sim" do Gino;
 erros e estranhezas da gravação viram linha no `BANCO-DE-DUVIDAS.md`.
